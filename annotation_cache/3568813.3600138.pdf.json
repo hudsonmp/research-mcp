@@ -1,0 +1,194 @@
+{
+  "filename": "3568813.3600138.pdf",
+  "title": "From \"Ban It Till We Understand It\" to \"Resistance is Futile\":",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "researchers have discovered that AI tools can be especially effective for programming due to them being trained on billions of lines of open-source code and due to code having a more constrained logical structure than free-form natural language. These tools can generate solutions to programming assignments and exam questions and explain the contents of code.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly establishes the empirical basis for why LLMs are disruptive in CS education, grounding research into AI/LLM-assisted programming pedagogy with cited evidence across multiple prior studies.",
+      "importance": 9,
+      "rect": {
+        "x1": 494.48907470703125,
+        "y1": 535.7908935546875,
+        "x2": 558.1982421875,
+        "y2": 544.7572631835938
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) note that 'AI tools can be especially effective for programming due to them being trained on billions of lines of open-source code...These tools can generate solutions to programming assignments and exam questions and explain the contents of code.' This finding directly motivates research into how LLMs can be pedagogically scaffolded for CS learners."
+    },
+    {
+      "page": 2,
+      "text": "opinions diverged into two groups, with some wanting to resist the use of AI tools and continue teaching programming fundamentals, while others wanted to embrace AI tools by integrating them into their classes to help both students and instructors.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Captures the central pedagogical divide in CS education regarding LLM tools, directly relevant to researchers studying how to design curricula that balance foundational programming skills with AI-assisted learning.",
+      "importance": 9,
+      "rect": {
+        "x1": 125.98350524902344,
+        "y1": 372.7618713378906,
+        "x2": 275.01629638671875,
+        "y2": 381.728271484375
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) report a clear divide among instructors: 'some wanting to resist the use of AI tools and continue teaching programming fundamentals, while others wanted to embrace AI tools by integrating them into their classes.' This finding frames a critical research opportunity for developing evidence-based frameworks for AI tool integration in programming courses."
+    },
+    {
+      "page": 2,
+      "text": "our interviews occurred in early 2023, which is the first academic term where large numbers of students have access to these tools due to ChatGPT's release in late 2022. Thus, our findings capture a rare snapshot in time when computing instructors are recounting their early reactions to this fast-growing phenomenon but have not worked out any best practices yet.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly identifies the absence of best practices as of 2023, positioning this as an open and urgent research area for CS education researchers studying AI integration methodologies.",
+      "importance": 9,
+      "rect": {
+        "x1": 103.44102478027344,
+        "y1": 526.1868896484375,
+        "x2": 294.04705810546875,
+        "y2": 535.1532592773438
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) emphasize that their study captures 'a rare snapshot in time when computing instructors are recounting their early reactions to this fast-growing phenomenon but have not worked out any best practices yet.' This directly identifies a research gap that PhD students in CS education could address through longitudinal or intervention-based studies."
+    },
+    {
+      "page": 1,
+      "text": "we synthesized a diverse set of open research questions regarding how to develop, deploy, and evaluate AI coding tools for computing education.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Directly relevant to researchers in educational technology and AI-assisted CS education, as it provides a structured set of research questions spanning tool development, deployment, and evaluation—key dimensions for novel methodology research.",
+      "importance": 9,
+      "rect": {
+        "x1": 238.24949645996094,
+        "y1": 504.5478820800781,
+        "x2": 294.0453186035156,
+        "y2": 513.5142822265625
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) synthesize 'a diverse set of open research questions regarding how to develop, deploy, and evaluate AI coding tools for computing education.' This agenda is directly applicable to PhD research in LLM-assisted programming pedagogy, adaptive learning systems, and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "In the short-term, all participants were concerned about cheating, which led to immediate reactions such as weighing exam scores more, banning the use of AI, or showing students the capabilities and limitations of AI tools.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies the dominant short-term pedagogical response among instructors globally, which is critical context for researchers designing AI-integrated CS education interventions or academic integrity policies.",
+      "importance": 8,
+      "rect": {
+        "x1": 201.06820678710938,
+        "y1": 328.9268798828125,
+        "x2": 273.2051696777344,
+        "y2": 337.8932800292969
+      },
+      "snippet_for_email": "In their empirical study of 20 instructors across 9 countries, Lau & Guo (ICER '23) found that 'all participants were concerned about cheating, which led to immediate reactions such as weighing exam scores more, banning the use of AI, or showing students the capabilities and limitations of AI tools.' This consensus highlights a critical gap in practical pedagogical frameworks for AI tool integration."
+    },
+    {
+      "page": 2,
+      "text": "Participants brainstormed a range of ideas for both resisting and embracing AI in future classes, ranging from creating 'AI-proof' assignments that may deter AI tools to new kinds of assignments where students must collaborate with AI.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Highlights novel pedagogical design directions—particularly 'AI-proof' assignments and human-AI collaborative tasks—that represent concrete methodological starting points for educational technology and scaffolding research.",
+      "importance": 8,
+      "rect": {
+        "x1": 112.0562973022461,
+        "y1": 416.5978698730469,
+        "x2": 294.04534912109375,
+        "y2": 425.56427001953125
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) document that instructors envision 'creating AI-proof assignments that may deter AI tools to new kinds of assignments where students must collaborate with AI.' These emerging design patterns represent underexplored methodological territory for researchers in adaptive learning and educational technology."
+    },
+    {
+      "page": 2,
+      "text": "We have a unique and timely opportunity to develop both policies and social norms that influence how these tools may impact future generations of students.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Signals that the window for shaping educational policy around AI tools is open, making this paper highly relevant for researchers and PhD students seeking to contribute foundational work in CS education and requirement engineering for AI-integrated curricula.",
+      "importance": 8,
+      "rect": {
+        "x1": 210.54661560058594,
+        "y1": 635.77587890625,
+        "x2": 294.04705810546875,
+        "y2": 644.7422485351562
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) argue that 'we have a unique and timely opportunity to develop both policies and social norms that influence how these tools may impact future generations of students.' This framing positions current CS education research as having outsized long-term impact, particularly for PhD students entering the field now."
+    },
+    {
+      "page": 1,
+      "text": "This is the first empirical study to gather instructor perspectives about how they plan to adapt to these AI coding tools that more students will likely have access to in the future.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Establishes the novelty and primacy of this study in the CS education literature, making it a critical citation anchor for any research on instructor adaptation to LLMs in programming courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 148.0963897705078,
+        "y1": 373.0408630371094,
+        "x2": 294.21392822265625,
+        "y2": 382.00726318359375
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) note that theirs is 'the first empirical study to gather instructor perspectives about how they plan to adapt to these AI coding tools.' As the foundational empirical reference in this space, it is an essential citation for PhD research proposals addressing AI integration in CS education."
+    },
+    {
+      "page": 1,
+      "text": "one side wanting to ban them and continue teaching programming fundamentals, and the other side wanting to integrate them into courses to prepare students for future jobs.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Frames the core tension between foundational CS pedagogy and workforce-oriented AI skill development, directly relevant to curriculum design research and requirement engineering pedagogy where both conceptual grounding and tool fluency matter.",
+      "importance": 8,
+      "rect": {
+        "x1": 71.99015045166016,
+        "y1": 438.79388427734375,
+        "x2": 222.9520263671875,
+        "y2": 447.7602844238281
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) identify a central tension in CS education: 'one side wanting to ban [AI tools] and continue teaching programming fundamentals, and the other side wanting to integrate them into courses to prepare students for future jobs.' This dichotomy presents a productive research question for studies on scaffolded AI integration in both programming and software engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "we conclude this paper with a set of open research questions derived from our study findings",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The paper explicitly synthesizes open research questions from practitioner perspectives, making it a valuable roadmap for PhD students seeking dissertation topics at the intersection of AI tools and CS education.",
+      "importance": 7,
+      "rect": {
+        "x1": 75.75150299072266,
+        "y1": 668.6528930664062,
+        "x2": 294.0487060546875,
+        "y2": 677.6192626953125
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) conclude by presenting 'a set of open research questions derived from our study findings,' offering a practitioner-grounded research agenda relevant to PhD students in CS education and software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "we interviewed 20 introductory programming course instructors (9 women + 11 men) in universities across 9 countries (Australia, Botswana, Canada, Chile, China, Rwanda, Spain, Switzerland, United States) spanning all 6 populated continents.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The global, cross-cultural sampling methodology strengthens the generalizability of findings and is a model for researchers studying AI tool adoption in diverse educational contexts, including under-resourced settings relevant to accessibility and end-user programming.",
+      "importance": 7,
+      "rect": {
+        "x1": 214.8150634765625,
+        "y1": 329.2048645019531,
+        "x2": 292.4820556640625,
+        "y2": 338.1712646484375
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) employed a notably diverse sampling strategy, interviewing '20 introductory programming course instructors...in universities across 9 countries spanning all 6 populated continents.' This cross-cultural methodology provides a strong foundation for comparative studies of AI tool adoption in varied educational and socioeconomic contexts."
+    },
+    {
+      "page": 1,
+      "text": "computing education researchers have been actively discussing these topics in blog posts, a SIGCSE position paper, and workshops. Our paper complements these ongoing discussions by presenting the first empirical study of computing instructor perspectives on AI code generation and explanation tools.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Highlights that prior discourse has been largely non-empirical, identifying a methodological gap that researchers in educational technology and metacognitive scaffolding can address through rigorous empirical or design-based studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 406.0046081542969,
+        "y1": 278.4459228515625,
+        "x2": 475.6851501464844,
+        "y2": 286.416015625
+      },
+      "snippet_for_email": "Lau & Guo (ICER '23) observe that while 'computing education researchers have been actively discussing these topics in blog posts and workshops,' their work presents 'the first empirical study of computing instructor perspectives on AI code generation and explanation tools.' This gap underscores the need for more rigorous empirical and intervention-based research in this domain."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 2
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "filename": "Towards Automated Boundary Value Testing with Program Derivatives and Search.pdf",
+  "title": "arXiv:1905.11198v1  [cs.SE]  27 May 2019",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "a general and sound basis for BVA can be created by considering the information distance between test inputs and their resulting outputs. The information distance is based on Kolmogorov complexity and is thus applicable to any type of object and thereby to any type of software input.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This is the central theoretical contribution of the paper — a generalized, type-agnostic formalization of boundary value analysis using information theory. Highly relevant to software testing education as it provides a principled, teachable framework for BVA that goes beyond numeric inputs.",
+      "importance": 9,
+      "rect": {
+        "x1": 301.78814697265625,
+        "y1": 454.74688720703125,
+        "x2": 480.61688232421875,
+        "y2": 464.70947265625
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) argue that 'a general and sound basis for BVA can be created by considering the information distance between test inputs and their resulting outputs,' grounded in Kolmogorov complexity. This suggests a theoretically rigorous yet potentially automatable approach to teaching and practicing boundary value testing."
+    },
+    {
+      "page": 2,
+      "text": "we propose a further application of these information theoretic measures in software testing: searching for pairs of test inputs for automated boundary value testing based on the normalized compression distance.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies the paper's core novel contribution — using normalized compression distance to automate BVT input generation. This has implications for automated feedback systems in CS education where students submit code and need automated, meaningful test generation.",
+      "importance": 9,
+      "rect": {
+        "x1": 303.9000549316406,
+        "y1": 622.6168212890625,
+        "x2": 480.61669921875,
+        "y2": 632.5794067382812
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) propose 'searching for pairs of test inputs for automated boundary value testing based on the normalized compression distance,' a contribution that could enable automated, black-box test generation for student code submissions without requiring source code access."
+    },
+    {
+      "page": 1,
+      "text": "boundary value analysis (BVA) and testing (BVT) based on it is a classic technique in the software testing literature, and typically a mandatory part of relevant textbooks and certification programs, there has been only limited progress on how to objectively formalize and define it in a general way.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This directly identifies a gap in software testing education: BVA is widely taught but poorly formalized, creating an opportunity for pedagogical innovation. Relevant to researchers studying how to teach testing concepts more rigorously.",
+      "importance": 8,
+      "rect": {
+        "x1": 296.0296325683594,
+        "y1": 631.2255859375,
+        "x2": 480.6466064453125,
+        "y2": 641.1881713867188
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) note that BVA is 'typically a mandatory part of relevant textbooks and certification programs,' yet 'there has been only limited progress on how to objectively formalize and define it in a general way.' This gap signals an opportunity for novel curriculum and tooling research in software testing education."
+    },
+    {
+      "page": 2,
+      "text": "Since Kolmogorov complexity is not computable it may seem as though little has been gained. But by approximating it with compression algorithms it has been shown repeatedly and in various domains that these information theoretical metrics can reach state-of-the-art results.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Addresses the practical tractability of the approach by leveraging compression-based approximations — a key methodological bridge from theory to practice. Relevant to researchers designing automated or adaptive testing tools for educational platforms.",
+      "importance": 8,
+      "rect": {
+        "x1": 164.4635009765625,
+        "y1": 502.5678405761719,
+        "x2": 480.61669921875,
+        "y2": 512.5304565429688
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) show that while Kolmogorov complexity is uncomputable, 'approximating it with compression algorithms has been shown repeatedly and in various domains to reach state-of-the-art results,' making their approach practically viable for building automated boundary value testing tools in educational or industrial contexts."
+    },
+    {
+      "page": 1,
+      "text": "we don't have or don't want to access the source code and we seek relevant boundaries for testing. Thus, a black-box, boundary value testing scenario.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The black-box constraint is highly relevant to CS education contexts where instructors or automated systems assess student code without deep structural analysis — mirroring how LLMs or autograders interact with student submissions.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) explicitly frame their approach for scenarios where 'we don't have or don't want to access the source code' — a black-box setting directly analogous to automated grading or LLM-based code review in CS education, where testing must occur without full program inspection."
+    },
+    {
+      "page": 2,
+      "text": "Since software not only allow for numeric or string inputs, but frequently also complex and structured inputs, it is not obvious how BVA may be generalised or how it facilitates automated testing.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly flags the open problem of generalizing BVA to complex, structured inputs — a key research gap with implications for testing education, end-user programming tools, and AI-assisted testing systems that must handle diverse data types.",
+      "importance": 8,
+      "rect": {
+        "x1": 225.08592224121094,
+        "y1": 418.3839111328125,
+        "x2": 480.64654541015625,
+        "y2": 428.34649658203125
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) identify a critical open problem: 'since software frequently also [takes] complex and structured inputs, it is not obvious how BVA may be generalised or how it facilitates automated testing.' This gap presents a rich PhD-level research opportunity at the intersection of testing theory, AI, and educational tooling."
+    },
+    {
+      "page": 1,
+      "text": "By combining program derivatives with search, we thus propose a practical as well as theoretically interesting technique for automated boundary value (analysis and) testing.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Summarizes the paper's dual contribution — both practical automation and theoretical grounding — making it relevant to researchers seeking to bridge software testing theory with deployable educational technology for teaching testing concepts.",
+      "importance": 8,
+      "rect": {
+        "x1": 163.1110076904297,
+        "y1": 467.7971496582031,
+        "x2": 412.0181884765625,
+        "y2": 476.7635498046875
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) conclude by positioning their contribution as 'practical as well as theoretically interesting' — a rare combination that makes it attractive both as a foundation for CS education research on teaching testing and as a basis for building automated testing support tools in learning environments."
+    },
+    {
+      "page": 2,
+      "text": "software developers frequently introduce faults at domain borders, for example the common 'off-by-one' errors. Identifying boundaries in the input domain and adding test cases to detect faults at such boundaries is thus often an effective testing strategy.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Grounds the theoretical work in a well-known, concrete programming error pattern (off-by-one), making it directly relevant to CS education contexts where such errors are frequently encountered by students learning to test code.",
+      "importance": 7,
+      "rect": {
+        "x1": 377.70306396484375,
+        "y1": 214.15098571777344,
+        "x2": 465.89202880859375,
+        "y2": 224.11358642578125
+      },
+      "snippet_for_email": "As Feldt & Dobslaw (2019) observe, 'software developers frequently introduce faults at domain borders, for example the common off-by-one errors,' reinforcing why automated BVA tooling could be particularly valuable in educational settings where novice programmers exhibit these fault patterns most frequently."
+    },
+    {
+      "page": 3,
+      "text": "A derivative in standard, mathematical calculus measures the sensitivity to change of... We argue that this, very general, idea is close to what we want to do in boundary value analysis. We need something akin to a derivative for a software program.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The analogy between mathematical derivatives and program behavior change is a powerful conceptual scaffold for teaching boundary value analysis. This metaphor has direct value as a worked example or conceptual bridge in software testing education and curriculum design.",
+      "importance": 7,
+      "rect": {
+        "x1": 178.18197631835938,
+        "y1": 607.31591796875,
+        "x2": 452.6417236328125,
+        "y2": 617.2785034179688
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) draw a compelling analogy: 'a derivative in standard mathematical calculus measures the sensitivity to change... we need something akin to a derivative for a software program.' This conceptual scaffold could serve as a powerful pedagogical device for introducing BVA to CS students with calculus backgrounds."
+    },
+    {
+      "page": 1,
+      "text": "Coupling it with search-based software engineering is thus required and we discuss how program derivatives can be used as and within fitness functions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Introduces search-based software engineering as the automation mechanism, specifically fitness functions derived from program derivatives. Relevant to researchers interested in AI/automated methods for software testing and how such methods could be integrated into educational testing tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 309.94476318359375,
+        "y1": 412.6181945800781,
+        "x2": 392.937744140625,
+        "y2": 421.5845947265625
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) propose 'coupling program derivatives with search-based software engineering' and discuss 'how program derivatives can be used as and within fitness functions' — an approach with clear implications for integrating AI-driven test generation into educational programming environments."
+    },
+    {
+      "page": 1,
+      "text": "Jeng and Forgacs then proposed a semi-automated approach in which a dynamic search for test inputs is combined with algebraic manipulation of the boundary conditions in order to more efficiently generate test data for BVT.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Describes a prior semi-automated BVT methodology that combines search with algebraic manipulation — a precursor to the paper's own approach and relevant context for researchers exploring automated or AI-assisted testing tools for educational use.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) trace the lineage of semi-automated BVT, noting that earlier work 'combined dynamic search for test inputs with algebraic manipulation of boundary conditions.' Their new approach extends this toward full automation, which has direct implications for LLM-assisted or AI-driven testing education tools."
+    },
+    {
+      "page": 2,
+      "text": "only recently did Zhao et al. consider string inputs and showed how to generate test data to better find problems at borders in code with string predicates. Their basic idea is to introduce a specific string distance metric that is adapted to how strings are typically compared.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Highlights that handling non-numeric, complex input types in BVA remains an open and recently emerging area. This gap is particularly relevant to end-user programming and accessibility contexts where inputs are often strings or structured data rather than numbers.",
+      "importance": 6,
+      "rect": {
+        "x1": 213.10093688964844,
+        "y1": 370.5629577636719,
+        "x2": 305.7531433105469,
+        "y2": 380.5255432128906
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) note that handling string inputs in BVA was only 'recently' addressed, and complex structured inputs remain unsolved. This ongoing gap is relevant to researchers working on end-user programming and accessibility, where diverse, non-numeric input types are common."
+    },
+    {
+      "page": 1,
+      "text": "This brief note does not allow a deeper, empirical investigation but we use a simple illustrative example throughout to introduce the main ideas.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Acknowledges the lack of empirical validation as a limitation, signaling an open opportunity for empirical studies — including studies in educational settings — that could validate the approach's effectiveness for teaching or automating BVT.",
+      "importance": 6,
+      "rect": {
+        "x1": 163.1110076904297,
+        "y1": 445.8801574707031,
+        "x2": 452.2863464355469,
+        "y2": 454.8465576171875
+      },
+      "snippet_for_email": "Feldt & Dobslaw (2019) acknowledge that 'this brief note does not allow a deeper, empirical investigation,' explicitly leaving room for future work. This creates a direct PhD research opportunity to empirically evaluate program-derivative-based BVT in real educational or industrial software testing contexts."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

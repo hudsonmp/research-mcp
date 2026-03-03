@@ -1,0 +1,239 @@
+{
+  "filename": "1-s2.0-S0747563214004634-main.pdf",
+  "title": "computational",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "it is proposed that a constructionism-based problem-solving learning environment, with information processing, scaffolding and reflection activities, could be designed to foster computational practices and computational perspectives.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This synthesized instructional design recommendation — combining constructionism, scaffolding, and reflection — directly informs the design of novel educational technology systems including LLM-augmented or adaptive programming environments.",
+      "importance": 9,
+      "rect": {
+        "x1": 295.146728515625,
+        "y1": 422.63104248046875,
+        "x2": 503.3876953125,
+        "y2": 429.9002990722656
+      },
+      "snippet_for_email": "Lye & Koh (2014) conclude that 'a constructionism-based problem-solving learning environment, with information processing, scaffolding and reflection activities, could be designed to foster computational practices and computational perspectives,' providing a theoretical grounding for next-generation AI-assisted CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "we propose that more K-12 intervention studies centering on computational practices and computational perspectives could be conducted in the regular classroom.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a significant gap in classroom-based empirical research on higher-order computational thinking dimensions, opening opportunities for PhD-level intervention studies using novel tools such as LLMs or adaptive scaffolding systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 467.6717834472656,
+        "y1": 365.2576904296875,
+        "x2": 562.5261840820312,
+        "y2": 372.5269470214844
+      },
+      "snippet_for_email": "Lye & Koh (2014) explicitly identify that 'more K-12 intervention studies centering on computational practices and computational perspectives could be conducted in the regular classroom,' signaling a research gap directly addressable through AI-assisted educational technology research."
+    },
+    {
+      "page": 1,
+      "text": "students could be asked to verbalize their thought process using think aloud protocol while programming and their on-screen programming activity could be captured and analyzed.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Proposes think-aloud protocol and screen capture as methods for studying metacognitive processes during programming, highly relevant to metacognitive scaffolding research and studying how learners interact with LLM-assisted coding tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 457.6914367675781,
+        "y1": 384.3632507324219,
+        "x2": 526.1022338867188,
+        "y2": 391.63250732421875
+      },
+      "snippet_for_email": "Lye & Koh (2014) recommend that 'students could be asked to verbalize their thought process using think aloud protocol while programming and their on-screen programming activity could be captured and analyzed,' a methodology well-suited to studying metacognitive engagement in AI-assisted programming environments."
+    },
+    {
+      "page": 2,
+      "text": "Explore more studies in computational practices and computational perspectives",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly flags under-researched dimensions of computational thinking as priority areas, which aligns with PhD research opportunities in studying debugging, iterative testing, and collaborative programming — areas now transformable through LLM integration.",
+      "importance": 8,
+      "rect": {
+        "x1": 79.31401824951172,
+        "y1": 86.61190795898438,
+        "x2": 357.61541748046875,
+        "y2": 93.88115692138672
+      },
+      "snippet_for_email": "Lye & Koh (2014) call for researchers to 'Explore more studies in computational practices and computational perspectives,' identifying a sustained gap in the literature that new PhD research — particularly involving AI/LLM tools — is well-positioned to address."
+    },
+    {
+      "page": 1,
+      "text": "Programming is more than just coding, for, it exposes students to computational thinking which involves problem-solving using computer science concepts like abstraction and decomposition. Even for non-computing majors, computational thinking is applicable and useful in their daily lives.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Establishes the foundational argument that programming education extends beyond syntax to higher-order problem-solving skills, directly relevant to CS education research and end-user programming accessibility for non-majors.",
+      "importance": 7,
+      "rect": {
+        "x1": 207.0991973876953,
+        "y1": 288.72210693359375,
+        "x2": 481.0504455566406,
+        "y2": 295.9913635253906
+      },
+      "snippet_for_email": "Lye & Koh (2014) argue that 'Programming is more than just coding, for, it exposes students to computational thinking which involves problem-solving using computer science concepts like abstraction and decomposition. Even for non-computing majors, computational thinking is applicable and useful in their daily lives.' This framing is directly relevant to our work on broadening CS education access."
+    },
+    {
+      "page": 1,
+      "text": "The three dimensions of computational thinking are computational concepts, computational practices and computational perspectives.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Defines a three-dimensional taxonomy for computational thinking that can serve as a framework for designing and evaluating CS education interventions, including those involving LLMs or scaffolded programming tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 488.8738708496094,
+        "y1": 307.88433837890625,
+        "x2": 562.5599365234375,
+        "y2": 315.1535949707031
+      },
+      "snippet_for_email": "Lye & Koh (2014) establish that 'The three dimensions of computational thinking are computational concepts, computational practices and computational perspectives.' This taxonomy provides a useful framework for structuring research on AI-assisted programming education."
+    },
+    {
+      "page": 2,
+      "text": "Examining the programming process",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Points to the programming process itself (not just outcomes) as an under-examined area, directly relevant to research on how students debug, test, and iteratively refine code — key behaviors observable in LLM-assisted programming sessions.",
+      "importance": 7,
+      "rect": {
+        "x1": 79.31400299072266,
+        "y1": 96.19302368164062,
+        "x2": 205.90338134765625,
+        "y2": 103.46227264404297
+      },
+      "snippet_for_email": "Lye & Koh (2014) identify 'Examining the programming process' as a key research priority, suggesting that process-level data collection — now feasible with LLM interaction logs and screen capture — represents a promising avenue for CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Constructing programs with scaffold",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Identifies scaffolded program construction as an active intervention approach in reviewed studies, directly relevant to research on worked examples, hints, and adaptive scaffolding in programming education — including LLM-generated scaffolds.",
+      "importance": 7,
+      "rect": {
+        "x1": 117.01519775390625,
+        "y1": 672.3629150390625,
+        "x2": 242.2395477294922,
+        "y2": 679.6322021484375
+      },
+      "snippet_for_email": "Lye & Koh (2014) document 'Constructing programs with scaffold' as a key intervention approach, providing empirical precedent for research into AI-generated scaffolding and worked examples in programming education contexts."
+    },
+    {
+      "page": 2,
+      "text": "Explore more classroom-based interventions",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Highlights the need to move CS education research from lab or elective settings into authentic classroom contexts, which is a critical ecological validity concern for researchers designing LLM-assisted or adaptive learning interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 79.31393432617188,
+        "y1": 77.03085327148438,
+        "x2": 232.48533630371094,
+        "y2": 84.30010223388672
+      },
+      "snippet_for_email": "Lye & Koh (2014) call for researchers to 'Explore more classroom-based interventions,' underscoring the ecological validity gap between controlled studies and real classroom deployment — a challenge central to scaling AI-assisted CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "Through an analysis of 27 available intervention studies, this paper presents the current trends of empirical research in the development of computational thinking through programming and suggests possible research and instructional implications.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The systematic review of 27 intervention studies provides a methodological baseline for PhD researchers designing empirical studies in CS education, and highlights what counts as rigorous evidence in this field.",
+      "importance": 6,
+      "rect": {
+        "x1": 258.862060546875,
+        "y1": 346.095458984375,
+        "x2": 531.2943115234375,
+        "y2": 353.3647155761719
+      },
+      "snippet_for_email": "In their systematic review of 27 intervention studies, Lye & Koh (2014) map 'current trends of empirical research in the development of computational thinking through programming,' offering a methodological benchmark for new CS education research designs."
+    },
+    {
+      "page": 1,
+      "text": "Predetermined categories based on both past and recent programming studies could be used to guide the analysis of the qualitative data.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Suggests a structured qualitative coding approach for analyzing programming behavior, relevant to researchers developing evaluation frameworks for LLM-assisted code review or debugging education studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 403.37677001953125,
+        "y1": 403.5254821777344,
+        "x2": 562.5438232421875,
+        "y2": 410.79473876953125
+      },
+      "snippet_for_email": "Lye & Koh (2014) propose that 'Predetermined categories based on both past and recent programming studies could be used to guide the analysis of the qualitative data,' offering a replicable qualitative analysis strategy for CS education intervention research."
+    },
+    {
+      "page": 1,
+      "text": "In recent years, the availability of free and user-friendly programming languages has fuelled the interest of researchers and educators to explore how computational thinking can be introduced in K-12 contexts.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Connects end-user programming accessibility (e.g., Scratch) to broadened participation in CS education, relevant to research on lowering barriers to programming through accessible tools including LLM-based coding assistants.",
+      "importance": 6,
+      "rect": {
+        "x1": 242.59048461914062,
+        "y1": 326.9898986816406,
+        "x2": 519.0641479492188,
+        "y2": 334.2591552734375
+      },
+      "snippet_for_email": "Lye & Koh (2014) note that 'the availability of free and user-friendly programming languages has fuelled the interest of researchers and educators to explore how computational thinking can be introduced in K-12 contexts,' a trend now extending to LLM-powered programming tools."
+    },
+    {
+      "page": 2,
+      "text": "Authentic problem",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Recommends authentic problem contexts as a core instructional element, which is foundational to requirements elicitation pedagogy and software engineering education where students must engage with real-world problem specifications.",
+      "importance": 6,
+      "rect": {
+        "x1": 79.31401824951172,
+        "y1": 124.87960815429688,
+        "x2": 143.7107696533203,
+        "y2": 132.14886474609375
+      },
+      "snippet_for_email": "Lye & Koh (2014) identify 'Authentic problem' design as a core instructional implication for K-12 programming education, a principle equally applicable to requirements engineering pedagogy and project-based software engineering courses at higher education levels."
+    },
+    {
+      "page": 1,
+      "text": "Reflection",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Reflection is positioned as both a documented intervention approach and a recommended instructional component, directly supporting metacognitive scaffolding research in STEM education and programming pedagogy.",
+      "importance": 6,
+      "rect": {
+        "x1": 117.01519775390625,
+        "y1": 653.2573852539062,
+        "x2": 150.9830780029297,
+        "y2": 660.5266723632812
+      },
+      "snippet_for_email": "Lye & Koh (2014) identify 'Reflection' as both an observed intervention strategy and a recommended instructional design component, providing empirical grounding for metacognitive scaffolding research in programming and STEM education contexts."
+    },
+    {
+      "page": 2,
+      "text": "Analyzing qualitative data",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Dedicates a research implication section to qualitative data analysis methodology, signaling that process-level qualitative inquiry (e.g., coding think-aloud transcripts or LLM interaction logs) is both necessary and methodologically challenging in this field.",
+      "importance": 5,
+      "rect": {
+        "x1": 79.31400299072266,
+        "y1": 105.71743774414062,
+        "x2": 169.11410522460938,
+        "y2": 112.98668670654297
+      },
+      "snippet_for_email": "Lye & Koh (2014) dedicate a section to 'Analyzing qualitative data' as a methodological implication, reinforcing that rich process-level analysis — applicable to LLM interaction transcripts and debugging sessions — remains an important and underdeveloped area in CS education research."
+    }
+  ],
+  "total_annotations": 15,
+  "categories": {
+    "KEY_FINDING": 1,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 5,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

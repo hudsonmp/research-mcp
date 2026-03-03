@@ -1,0 +1,209 @@
+{
+  "filename": "eeg-measure-cog-load.pdf",
+  "title": "Electroencephalography",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "cognitive load plays a key role in CLT research...Application of physiological methods, in particular electroencephalography (EEG), offers new and promising approaches to educational psychology research.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The identification of EEG as a promising but underexplored approach opens a clear research gap for CS education researchers seeking objective, real-time measures of student cognitive load during programming, debugging, or requirements engineering tasks.",
+      "importance": 9,
+      "rect": {
+        "x1": 46.77442932128906,
+        "y1": 434.0185546875,
+        "x2": 196.1457061767578,
+        "y2": 443.483154296875
+      },
+      "snippet_for_email": "Antonenko et al. (2010) identify EEG as offering 'new and promising approaches to educational psychology research,' pointing to an underexplored methodological frontier for PhD researchers in CS education seeking objective cognitive load measures during complex software engineering learning tasks."
+    },
+    {
+      "page": 1,
+      "text": "EEG is identified as a physiological index that can serve as an online, continuous measure of cognitive load detecting subtle fluctuations in instantaneous load, which can help explain effects of instructional interventions when measures of overall cognitive load fail to reflect such differences",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is directly relevant to metacognitive scaffolding in STEM education — EEG-based continuous cognitive load measurement could inform adaptive learning systems that dynamically adjust instructional difficulty in CS education contexts such as programming or debugging tasks.",
+      "importance": 8,
+      "rect": {
+        "x1": 364.8729553222656,
+        "y1": 253.67530822753906,
+        "x2": 392.5588073730469,
+        "y2": 263.139892578125
+      },
+      "snippet_for_email": "Antonenko et al. (2010) identify EEG as 'a physiological index that can serve as an online, continuous measure of cognitive load detecting subtle fluctuations in instantaneous load, which can help explain effects of instructional interventions when measures of overall cognitive load fail to reflect such differences.' This suggests real-time cognitive monitoring could enhance adaptive learning platforms in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Extraneous load, on the other hand, is the unnecessary mental burden that is caused by cognitively inappropriate design and presentation of information; in other words, cognitive processes that induce extraneous load do not contribute to learning.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Minimizing extraneous load is a core design challenge for educational technology interfaces; this is especially relevant for end-user programming environments and AI coding assistants where poor interface design may hinder rather than support learning.",
+      "importance": 8,
+      "rect": {
+        "x1": 315.4413146972656,
+        "y1": 424.7244873046875,
+        "x2": 392.5967102050781,
+        "y2": 434.1890869140625
+      },
+      "snippet_for_email": "Antonenko et al. (2010) warn that extraneous load is 'the unnecessary mental burden caused by cognitively inappropriate design,' a critical concern when designing LLM-based coding tutors or end-user programming tools where interface complexity must not impede learning."
+    },
+    {
+      "page": 2,
+      "text": "Instantaneous load reflects the dynamics of cognitive load, which fluctuates every moment from the beginning to the end of performing a task or set of tasks.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The concept of instantaneous cognitive load is foundational for building adaptive learning systems that can dynamically adjust scaffolding in real time; this is a research gap for AI-driven CS education tools that currently rely on post-hoc or aggregate performance measures.",
+      "importance": 8,
+      "rect": {
+        "x1": 98.25146484375,
+        "y1": 608.0149536132812,
+        "x2": 329.8965759277344,
+        "y2": 617.4795532226562
+      },
+      "snippet_for_email": "Antonenko et al. (2010) establish that 'instantaneous load reflects the dynamics of cognitive load, which fluctuates every moment,' suggesting that future adaptive LLM tutoring systems in CS education should aim for moment-to-moment load sensing rather than relying solely on post-task assessments."
+    },
+    {
+      "page": 3,
+      "text": "Mental effort is defined as 'the aspect of cognitive load that refers to the cognitive capacity that is actually allocated to accommodate the demands imposed by the task; thus, it can be considered to reflect the actual cognitive load'",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This operational definition of mental effort as actual cognitive load is essential for researchers designing studies on LLM-assisted programming education, where distinguishing perceived effort from actual load can reveal whether AI scaffolds genuinely reduce cognitive burden or merely shift it.",
+      "importance": 8,
+      "rect": {
+        "x1": 197.86155700683594,
+        "y1": 287.2415771484375,
+        "x2": 272.0271301269531,
+        "y2": 296.7061767578125
+      },
+      "snippet_for_email": "Antonenko et al. (2010) define mental effort as 'the cognitive capacity actually allocated to accommodate task demands,' a distinction critical for evaluating whether LLM-based programming tutors genuinely reduce cognitive load or simply redistribute it in ways not captured by self-report."
+    },
+    {
+      "page": 1,
+      "text": "Researchers working in the context of cognitive load theory (CLT) have been concerned with analyzing the effects of cognitive load on learning and devising strategies and tools to help learners maintain an optimal level of load in various learning contexts.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Maintaining optimal cognitive load is foundational to scaffolding design in CS education, including worked examples for programming and requirement engineering pedagogy where novices face high intrinsic load from interacting concepts.",
+      "importance": 7,
+      "rect": {
+        "x1": 46.77256774902344,
+        "y1": 388.20989990234375,
+        "x2": 285.7309875488281,
+        "y2": 397.67449951171875
+      },
+      "snippet_for_email": "Antonenko et al. (2010) note that CLT researchers focus on 'devising strategies and tools to help learners maintain an optimal level of load in various learning contexts,' which directly informs scaffold design for AI-assisted programming education and requirements elicitation training."
+    },
+    {
+      "page": 2,
+      "text": "Only 7±2 information elements can be held in working memory, and the number decreases when information has to be not only remembered but also processed (i.e., when elements interrelate and have to be combined).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This working memory constraint is critical for designing LLM-based tutoring systems and requirements engineering pedagogy, where learners must simultaneously process multiple interacting concepts such as elicitation, specification, and validation.",
+      "importance": 7,
+      "rect": {
+        "x1": 207.3262481689453,
+        "y1": 126.85438537597656,
+        "x2": 392.5721130371094,
+        "y2": 136.31898498535156
+      },
+      "snippet_for_email": "Antonenko et al. (2010) remind us that 'only 7±2 information elements can be held in working memory...when elements interrelate and have to be combined,' a constraint that must inform the design of AI tutoring scaffolds for complex CS tasks like code review and requirements specification."
+    },
+    {
+      "page": 2,
+      "text": "information that has already been learned, that is, stored in long-term memory in the form of cognitive schemata, reduces working memory load because a schema can be handled in working memory as a single information element.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Schema formation is the theoretical basis for worked examples and fading scaffolds in CS education; this supports the pedagogical rationale for using LLMs to provide adaptive hints that build schemas progressively in programming or testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 264.3580322265625,
+        "y1": 218.47178649902344,
+        "x2": 392.5881652832031,
+        "y2": 227.93638610839844
+      },
+      "snippet_for_email": "Antonenko et al. (2010) explain that 'information stored in long-term memory in the form of cognitive schemata reduces working memory load,' providing theoretical grounding for worked-example and scaffolding strategies in LLM-assisted CS education research."
+    },
+    {
+      "page": 2,
+      "text": "Germane load occurs when information presentation is designed to encourage assimilation or accommodation of new concepts and appropriately challenge the learner.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Germane load optimization is a key design principle for adaptive learning systems and metacognitive scaffolding in STEM; this is relevant to designing LLM prompts or feedback mechanisms that appropriately challenge students learning software testing or requirements engineering.",
+      "importance": 7,
+      "rect": {
+        "x1": 241.06002807617188,
+        "y1": 367.463623046875,
+        "x2": 392.5494384765625,
+        "y2": 376.92822265625
+      },
+      "snippet_for_email": "Antonenko et al. (2010) define germane load as occurring 'when information presentation is designed to encourage assimilation or accommodation of new concepts and appropriately challenge the learner,' a principle directly applicable to designing adaptive AI tutors for CS education."
+    },
+    {
+      "page": 3,
+      "text": "Most CLT research applies subjective rating scales to assess cognitive load (Paas et al. 1994, 2003a, b, 2008), such as an adapted version of the NASA-Task Load Index (NASA-TLX; Hart and Staveland 1988) or the 9-point symmetrical category mental effort rating scale",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Identifying subjective scales as the dominant existing methodology contextualizes EEG as a novel complementary approach; this is a research gap opportunity for PhD students studying cognitive load in CS education tasks like requirements elicitation or AI-assisted code review.",
+      "importance": 7,
+      "rect": {
+        "x1": 316.5713806152344,
+        "y1": 241.43284606933594,
+        "x2": 392.5436706542969,
+        "y2": 250.89744567871094
+      },
+      "snippet_for_email": "Antonenko et al. (2010) note that 'most CLT research applies subjective rating scales to assess cognitive load,' highlighting a methodological gap that EEG — and potentially other physiological measures — could fill in CS education research contexts such as programming and requirements engineering."
+    },
+    {
+      "page": 2,
+      "text": "learning the grammar of a foreign language is more intrinsically complex than learning individual words because grammar involves the interaction of several information units (e.g., subject, predicate, and object), while vocabulary can be learned as a sequence of single information elements.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This analogy maps well onto software engineering education: learning to write formal requirements specifications or debug complex programs involves high element interactivity, justifying worked-example and scaffolding approaches studied in CS education research.",
+      "importance": 6,
+      "rect": {
+        "x1": 145.7581024169922,
+        "y1": 161.2108917236328,
+        "x2": 392.5285949707031,
+        "y2": 170.6754913330078
+      },
+      "snippet_for_email": "By analogy, Antonenko et al. (2010) illustrate that tasks with interacting elements impose higher intrinsic load, directly justifying scaffolded, step-by-step instructional designs for complex CS tasks such as requirements elicitation or multi-step debugging with LLM support."
+    },
+    {
+      "page": 2,
+      "text": "if the teacher uses a diagram to explain a new grammar rule but places the diagram far from the examples that illustrate the use of this rule, the learners' extraneous load may be increased due to split attention",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The split-attention effect has direct implications for instructional design of code review tools and requirement specification interfaces, where separating related information (e.g., code and feedback from an LLM) may impose harmful extraneous load on novice learners.",
+      "importance": 6,
+      "rect": {
+        "x1": 274.3942565917969,
+        "y1": 459.08099365234375,
+        "x2": 392.57293701171875,
+        "y2": 468.54559326171875
+      },
+      "snippet_for_email": "Antonenko et al. (2010) illustrate that split attention increases extraneous load, a finding with direct implications for designing integrated LLM feedback interfaces in CS education where code and AI-generated explanations must be co-located to minimize cognitive burden."
+    },
+    {
+      "page": 3,
+      "text": "Peak load is the maximum value of instantaneous load while executing a task...Accumulated load is the total amount of load that the learner experiences during a task.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Distinguishing peak from accumulated load is methodologically important for software testing education research, where specific debugging or test design steps may impose transient peak loads that aggregate measures would obscure, creating a research opportunity for EEG-informed studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 46.7716064453125,
+        "y1": 92.44105529785156,
+        "x2": 282.3274841308594,
+        "y2": 101.90565490722656
+      },
+      "snippet_for_email": "Antonenko et al. (2010) distinguish peak load from accumulated load during task execution, a methodological nuance relevant to PhD researchers studying cognitive demands of software testing and debugging education, where certain subtasks may impose disproportionate transient load."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "filename": "kaosAI.pdf",
+  "title": "Teaching Requirements Engineering for AI: A Goal-Oriented Approach",
+  "annotations": [
+    {
+      "page": 3,
+      "text": "there is a gap in the literature regarding the practical implementation of GORE in educational settings and its effectiveness in teaching future software engineers how to elicit RE for AI-based systems.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly identifies an open research gap in RE pedagogy concerning AI-based systems, making this a prime target for PhD-level investigation into requirements engineering education methodologies.",
+      "importance": 10,
+      "rect": {
+        "x1": 148.07904052734375,
+        "y1": 185.10586547851562,
+        "x2": 294.04638671875,
+        "y2": 194.072265625
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) identify that 'there is a gap in the literature regarding the practical implementation of GORE in educational settings and its effectiveness in teaching future software engineers how to elicit RE for AI-based systems.' This gap represents a direct PhD research opportunity at the intersection of RE pedagogy and AI education."
+    },
+    {
+      "page": 1,
+      "text": "Requirements Engineering for AI-based systems (RE4AI) presents unique challenges due to the inherent volatility and complexity of AI technologies, necessitating the development of specialized methodologies. It is crucial to prepare upcoming software engineers with the abilities to specify high-quality requirements for AI-based systems.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Directly frames the intersection of AI systems and requirements engineering pedagogy, establishing why specialized teaching approaches are needed. This is highly relevant to researchers studying RE pedagogy and software engineering education at the undergraduate/graduate level.",
+      "importance": 9,
+      "rect": {
+        "x1": 102.64399719238281,
+        "y1": 135.58599853515625,
+        "x2": 225.88400268554688,
+        "y2": 151.01800537109375
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) argue that 'Requirements Engineering for AI-based systems (RE4AI) presents unique challenges due to the inherent volatility and complexity of AI technologies, necessitating the development of specialized methodologies.' This framing suggests significant pedagogical opportunity for RE courses that explicitly address AI system contexts."
+    },
+    {
+      "page": 2,
+      "text": "GORE is particularly effective in capturing high-level requirements, such as user expectations and system necessity. However, it is less effective for detailed planning, such as ensuring privacy and handling errors.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding has direct implications for requirements engineering pedagogy, indicating that GORE-based instruction succeeds for elicitation but requires supplementary scaffolding for non-functional and safety-related concerns like privacy and error handling.",
+      "importance": 9,
+      "rect": {
+        "x1": 185.5501708984375,
+        "y1": 345.20587158203125,
+        "x2": 294.04718017578125,
+        "y2": 354.1722717285156
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) found that 'GORE is particularly effective in capturing high-level requirements, such as user expectations and system necessity. However, it is less effective for detailed planning, such as ensuring privacy and handling errors.' This finding has direct curriculum design implications for RE courses targeting AI systems."
+    },
+    {
+      "page": 2,
+      "text": "GORE shows significant potential for enhancing requirements elicitation in AI-based systems. While generally effective, the approach could benefit from additional support and resources to address identified challenges.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Explicitly calls for additional instructional supports and resources, opening a direct research agenda for scaffolding design, worked examples, and adaptive learning tools within RE education for AI systems.",
+      "importance": 9,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 465.7538757324219,
+        "x2": 277.8156433105469,
+        "y2": 474.72027587890625
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) conclude that GORE 'could benefit from additional support and resources to address identified challenges,' signaling a clear future research direction for educational technology researchers focused on scaffolding and adaptive learning in RE instruction."
+    },
+    {
+      "page": 1,
+      "text": "The majority of students were able to apply the KAOS methodology correctly or with minor inadequacies, indicating its usability and effectiveness in educational settings.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Provides empirical validation that a formal GORE method (KAOS) is teachable and applicable at the undergraduate level, offering a baseline result for researchers designing RE pedagogy interventions or comparing instructional approaches.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) report that 'the majority of students were able to apply the KAOS methodology correctly or with minor inadequacies, indicating its usability and effectiveness in educational settings.' This empirical result supports KAOS as a viable pedagogical tool for introductory software engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "challenges such as determining goal refinement stopping criteria and managing diagram complexity were also noted.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies specific cognitive and methodological pain points students encounter with GORE, directly informing the design of scaffolding strategies and worked examples to support learners in RE courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 443.83587646484375,
+        "x2": 294.0431823730469,
+        "y2": 452.8022766113281
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) note that student 'challenges such as determining goal refinement stopping criteria and managing diagram complexity were also noted.' These findings point to precise locations where metacognitive scaffolding or adaptive learning supports could be introduced in RE instruction."
+    },
+    {
+      "page": 2,
+      "text": "AI systems require consideration of non-functional requirements such as transparency, ethics, and fairness, which are not typically addressed in traditional RE. Addressing these requirements thoroughly is crucial for maintaining software quality, as failure to do so can lead to ethical issues and degrade user trust in the system.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Highlights non-functional AI requirements (transparency, fairness, ethics) as an underserved area in traditional RE education, representing an opportunity for novel curriculum design and accessibility-focused RE teaching approaches.",
+      "importance": 8,
+      "rect": {
+        "x1": 357.68389892578125,
+        "y1": 502.91387939453125,
+        "x2": 509.21502685546875,
+        "y2": 511.8802795410156
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) argue that 'AI systems require consideration of non-functional requirements such as transparency, ethics, and fairness, which are not typically addressed in traditional RE.' This gap presents a clear curriculum opportunity for researchers developing next-generation RE or responsible AI engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "Students identified several benefits of GORE, including its goal-oriented nature and structured approach, which facilitated the management of complex requirements.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Student-reported benefits confirm that structured, goal-oriented framing aids in managing cognitive complexity in RE tasks, aligning with metacognitive scaffolding research showing that structured frameworks reduce extraneous cognitive load in STEM learners.",
+      "importance": 8,
+      "rect": {
+        "x1": 131.09732055664062,
+        "y1": 410.9588623046875,
+        "x2": 295.0300598144531,
+        "y2": 419.9252624511719
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) report that 'students identified several benefits of GORE, including its goal-oriented nature and structured approach, which facilitated the management of complex requirements.' This learner-centered finding is consistent with metacognitive scaffolding theory and supports goal-oriented frameworks in STEM education design."
+    },
+    {
+      "page": 2,
+      "text": "We conducted an empirical study in an introductory software engineering class, combining presentations, practical exercises, and a survey to assess students' experience using GORE.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Describes a mixed-methods empirical approach combining instruction, hands-on practice, and survey evaluation — a replicable methodology relevant to researchers designing novel educational technology studies in CS and SE education.",
+      "importance": 7,
+      "rect": {
+        "x1": 119.62406158447266,
+        "y1": 312.3288879394531,
+        "x2": 269.22705078125,
+        "y2": 321.2952880859375
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) describe their approach: 'We conducted an empirical study in an introductory software engineering class, combining presentations, practical exercises, and a survey to assess students' experience using GORE.' This methodology is directly replicable for researchers evaluating RE or AI-focused instructional interventions."
+    },
+    {
+      "page": 2,
+      "text": "AI systems add another layer of complexity due to their data-driven nature, continuous learning, and adaptability, which directly impact the quality of the resulting software. Poorly defined requirements for AI systems can result in unpredictable behaviors and hinder quality assurance efforts.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Connects requirements engineering quality directly to software testing and quality assurance challenges in AI systems, linking RE pedagogy to software testing education as poorly specified requirements cascade into testing failures.",
+      "importance": 7,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 393.3248596191406,
+        "x2": 556.6253662109375,
+        "y2": 402.291259765625
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) note that 'AI systems add another layer of complexity due to their data-driven nature, continuous learning, and adaptability, which directly impact the quality of the resulting software. Poorly defined requirements for AI systems can result in unpredictable behaviors and hinder quality assurance efforts.' This connection between RE quality and testing outcomes is relevant to software testing education research."
+    },
+    {
+      "page": 2,
+      "text": "Goal-Oriented Requirements Engineering (GORE) emerges as a promising approach to address these complexities. GORE focuses on identifying and modeling the goals that a system needs to achieve, providing a structured way to capture both functional and non-functional requirements.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Positions GORE as a structured, goal-driven methodology applicable to AI RE education, relevant to researchers interested in structured pedagogical frameworks and requirement specification techniques for complex software systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 175.28236389160156,
+        "y1": 279.4518737792969,
+        "x2": 254.27943420410156,
+        "y2": 288.41827392578125
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) position GORE as a promising structured approach, noting it 'focuses on identifying and modeling the goals that a system needs to achieve, providing a structured way to capture both functional and non-functional requirements.' This structured nature makes GORE a strong candidate for scaffolded RE instruction research."
+    },
+    {
+      "page": 3,
+      "text": "Existing research has identified several benefits of GORE in AI-based systems, such as improved traceability, better management of conflicting requirements, and enhanced stakeholder communication.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Traceability, conflict management, and stakeholder communication are core competencies in both RE education and software validation — connecting this work to testing education and requirements validation pedagogy research interests.",
+      "importance": 7,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 108.3938980102539,
+        "x2": 281.3867492675781,
+        "y2": 117.36029815673828
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) note that 'existing research has identified several benefits of GORE in AI-based systems, such as improved traceability, better management of conflicting requirements, and enhanced stakeholder communication.' These competencies directly map to learning objectives in RE elicitation, specification, and validation courses."
+    },
+    {
+      "page": 2,
+      "text": "this research aims to explore two research questions: (RQ1) 'How effective is GORE in facilitating the elicitation of requirements for AI-based systems?' and (RQ2) 'What are the perceived benefits and challenges of using GORE in the context of AI-based systems according to undergradua",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The dual research question structure — effectiveness plus perceived experience — models a rigorous mixed-methods framing for educational research, offering a template for PhD students designing studies at the intersection of RE pedagogy and AI.",
+      "importance": 6,
+      "rect": {
+        "x1": 163.06163024902344,
+        "y1": 268.4928894042969,
+        "x2": 240.3155517578125,
+        "y2": 277.45928955078125
+      },
+      "snippet_for_email": "Batista et al. (SBQS 2024) structure their inquiry around both effectiveness and student perception: 'How effective is GORE in facilitating the elicitation of requirements for AI-based systems?' and perceived benefits/challenges. This dual RQ design offers a replicable framework for RE education researchers."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 5,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 1
+  }
+}

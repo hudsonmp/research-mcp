@@ -1,0 +1,161 @@
+{
+  "advisor": {
+    "name": "Tongshuang Sherry Wu",
+    "s2_author_id": "35232494",
+    "h_index": 24
+  },
+  "potential_students": [
+    {
+      "name": "Hua Shen",
+      "s2_author_id": "145028030",
+      "h_index": 12,
+      "citation_count": 723,
+      "paper_count": 36,
+      "papers_with_advisor": 5,
+      "collaboration_years": [
+        2022,
+        2023,
+        2023,
+        2023,
+        2023
+      ],
+      "collaboration_span": 2,
+      "shared_paper_titles": [
+        "ConvXAI : Delivering Heterogeneous AI Explanations via Conversations to Support Human-AI Scientific Writing",
+        "Parachute: Evaluating Interactive Human-LM Co-writing Systems",
+        "ConvXAI : Delivering Heterogeneous AI Explanations via Conversations to Support Human-AI Scientific Writing",
+        "ScatterShot: Interactive In-context Example Curation for Text Transformation",
+        "Are Shortest Rationales the Best Explanations for Human Understanding?"
+      ],
+      "url": "https://www.semanticscholar.org/author/145028030",
+      "confidence": "high",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Amanda Bertsch",
+      "s2_author_id": "2138301112",
+      "h_index": 9,
+      "citation_count": 696,
+      "paper_count": 19,
+      "papers_with_advisor": 3,
+      "collaboration_years": [
+        2023,
+        2023,
+        2023
+      ],
+      "collaboration_span": 1,
+      "shared_paper_titles": [
+        "Bridging the Gap: A Survey on Integrating (Human) Feedback for Natural Language Generation",
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs",
+        "Prompt2Model: Generating Deployable Models from Natural Language Instructions"
+      ],
+      "url": "https://www.semanticscholar.org/author/2138301112",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Vijay Viswanathan",
+      "s2_author_id": "2061499362",
+      "h_index": 11,
+      "citation_count": 419,
+      "paper_count": 16,
+      "papers_with_advisor": 3,
+      "collaboration_years": [
+        2023,
+        2023,
+        2023
+      ],
+      "collaboration_span": 1,
+      "shared_paper_titles": [
+        "Large Language Models Enable Few-Shot Clustering",
+        "DataFinder: Scientific Dataset Recommendation from Natural Language Descriptions",
+        "Prompt2Model: Generating Deployable Models from Natural Language Instructions"
+      ],
+      "url": "https://www.semanticscholar.org/author/2061499362",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Jordan Taylor",
+      "s2_author_id": "2219650178",
+      "h_index": 9,
+      "citation_count": 256,
+      "paper_count": 16,
+      "papers_with_advisor": 2,
+      "collaboration_years": [
+        2023,
+        2023
+      ],
+      "collaboration_span": 1,
+      "shared_paper_titles": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs",
+        "Seeing Seeds Beyond Weeds: Green Teaming Generative AI for Beneficial Uses"
+      ],
+      "url": "https://www.semanticscholar.org/author/2219650178",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Chenyang Yang",
+      "s2_author_id": "2154172827",
+      "h_index": 7,
+      "citation_count": 328,
+      "paper_count": 14,
+      "papers_with_advisor": 2,
+      "collaboration_years": [
+        2022,
+        2023
+      ],
+      "collaboration_span": 2,
+      "shared_paper_titles": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs",
+        "Capabilities for Better ML Engineering"
+      ],
+      "url": "https://www.semanticscholar.org/author/2154172827",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Mo Yu",
+      "s2_author_id": "2110318482",
+      "h_index": 9,
+      "citation_count": 515,
+      "paper_count": 9,
+      "papers_with_advisor": 2,
+      "collaboration_years": [
+        2022,
+        2022
+      ],
+      "collaboration_span": 1,
+      "shared_paper_titles": [
+        "Fantastic Questions and Where to Find Them: FairytaleQA \u2013 An Authentic Dataset for Narrative Comprehension",
+        "StoryBuddy: A Human-AI Collaborative Chatbot for Parent-Child Interactive Storytelling with Flexible Parental Involvement"
+      ],
+      "url": "https://www.semanticscholar.org/author/2110318482",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    },
+    {
+      "name": "Zheng Zhang",
+      "s2_author_id": "2148906676",
+      "h_index": 10,
+      "citation_count": 688,
+      "paper_count": 11,
+      "papers_with_advisor": 2,
+      "collaboration_years": [
+        2022,
+        2022
+      ],
+      "collaboration_span": 1,
+      "shared_paper_titles": [
+        "Fantastic Questions and Where to Find Them: FairytaleQA \u2013 An Authentic Dataset for Narrative Comprehension",
+        "StoryBuddy: A Human-AI Collaborative Chatbot for Parent-Child Interactive Storytelling with Flexible Parental Involvement"
+      ],
+      "url": "https://www.semanticscholar.org/author/2148906676",
+      "confidence": "medium",
+      "detection_method": "co-authorship"
+    }
+  ],
+  "student_count": 7,
+  "analyzed_at": "2026-02-18T12:00:49.559291"
+}

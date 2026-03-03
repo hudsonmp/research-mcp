@@ -1,0 +1,209 @@
+{
+  "filename": "its-test-cases.pdf",
+  "title": "Introductory",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "relatively simple error models can correct on average 64% of all incorrect submissions in our benchmark set.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This quantified result demonstrates the viability of automated feedback for introductory programming, directly relevant to AI/LLM-assisted CS education and automated code review research. The 64% correction rate establishes a performance baseline for future systems.",
+      "importance": 9,
+      "rect": {
+        "x1": 93.3427734375,
+        "y1": 388.140380859375,
+        "x2": 293.0963439941406,
+        "y2": 397.10638427734375
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) report that 'relatively simple error models can correct on average 64% of all incorrect submissions in our benchmark set.' This suggests automated feedback generation via program synthesis is a promising direction for scalable CS education research."
+    },
+    {
+      "page": 1,
+      "text": "we present an automated technique to provide feedback for introductory programming assignments. The approach leverages program synthesis technology to automatically determine minimal fixes to the student's solution that will make it match the behavior of a reference solution written by the instructor.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The minimal-fix synthesis methodology is a precursor to modern AI-based code correction and constitutes a novel educational technology approach. Researchers in adaptive learning and scaffolding can draw on this as a formal basis for hint generation.",
+      "importance": 9,
+      "rect": {
+        "x1": 382.4063415527344,
+        "y1": 523.6337280273438,
+        "x2": 556.1045532226562,
+        "y2": 532.5997314453125
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) present an approach that 'leverages program synthesis technology to automatically determine minimal fixes to the student's solution that will make it match the behavior of a reference solution.' This methodology offers a rigorous foundation for adaptive feedback in programming education."
+    },
+    {
+      "page": 1,
+      "text": "feedback of failing test cases is however not ideal; especially for beginner programmers who find it difficult to map the failing test cases to errors in their code.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a core pedagogical problem in software testing education: test-case feedback alone is insufficient for novice learners. This gap motivates research into richer, more explanatory feedback mechanisms relevant to both testing education and metacognitive scaffolding.",
+      "importance": 8,
+      "rect": {
+        "x1": 356.59881591796875,
+        "y1": 254.64144897460938,
+        "x2": 502.32318115234375,
+        "y2": 263.6074523925781
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) identify that 'feedback of failing test cases is however not ideal; especially for beginner programmers who find it difficult to map the failing test cases to errors in their code.' This gap remains a productive area for CS education and educational technology research."
+    },
+    {
+      "page": 1,
+      "text": "the teaching assistants are required to manually go through each student submission and provide qualitative feedback describing exactly what is wrong with the submission and how to correct it. This manual feedback by teaching assistants is simply prohibitive for the number of students in the online class setting.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage frames the scalability crisis in personalized programming feedback, motivating automated and AI-driven approaches. It is directly relevant to researchers studying LLMs for code review and automated grading in large-scale CS courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 338.11993408203125,
+        "y1": 324.3805236816406,
+        "x2": 556.1099853515625,
+        "y2": 333.3465270996094
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) note that 'manual feedback by teaching assistants is simply prohibitive for the number of students in the online class setting,' underscoring the urgent need for automated, scalable feedback systems—a gap now being revisited with LLM-based approaches."
+    },
+    {
+      "page": 2,
+      "text": "when the system encounters an incorrect solution by a student, it symbolically explores the space of all possible combinations of corrections allowed by the error model and finds a correct solution requiring a minimal set of corrections.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The minimal-correction search over a symbolic space is a form of adaptive scaffolding, offering the least-invasive hint possible. This connects to metacognitive scaffolding research where minimal guidance preserves student learning agency.",
+      "importance": 8,
+      "rect": {
+        "x1": 155.30685424804688,
+        "y1": 307.41534423828125,
+        "x2": 236.69129943847656,
+        "y2": 316.38134765625
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) describe a system that 'finds a correct solution requiring a minimal set of corrections,' operationalizing a minimal-hint scaffolding principle. This approach is directly relevant to metacognitive scaffolding research in STEM education and adaptive learning system design."
+    },
+    {
+      "page": 1,
+      "text": "We introduce a simple language for describing error models in terms of correction rules, and formally define a rule-directed translation strategy that reduces the problem of finding minimal corrections in an incorrect program to the problem of synthesizing a correct program from a sketch.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The formal reduction of feedback generation to program synthesis from sketches is a rigorous methodological contribution. PhD students in CS education and software engineering can build on this framework for more expressive or LLM-guided feedback systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 65.95497131347656,
+        "y1": 318.4023132324219,
+        "x2": 293.0907287597656,
+        "y2": 327.3683166503906
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) introduce 'a rule-directed translation strategy that reduces the problem of finding minimal corrections in an incorrect program to the problem of synthesizing a correct program from a sketch.' This formal methodology offers a rigorous foundation for next-generation AI-assisted programming tutors."
+    },
+    {
+      "page": 2,
+      "text": "Errors are predictable. In a homework assignment, everyone is solving the same problem after having attended the same lectures, so errors tend to follow predictable patterns. This makes it possible to use a model-based feedback approach, where the potential fixes are guided by a model of the kinds of errors students typically make.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The observation that student errors are systematically predictable within instructional contexts underpins error-model-driven feedback and has direct implications for requirement specification pedagogy and the design of scaffolded learning environments.",
+      "importance": 7,
+      "rect": {
+        "x1": 66.95099639892578,
+        "y1": 73.08845520019531,
+        "x2": 293.0963439941406,
+        "y2": 82.13631439208984
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) observe that student errors 'tend to follow predictable patterns,' enabling model-based feedback. This insight is foundational for designing adaptive learning systems and intelligent tutoring systems in CS education research."
+    },
+    {
+      "page": 2,
+      "text": "The tool also provides an error model language that can be used to write an error model: a very high level description of potential corrections to errors that students might make in the solution.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The introduction of a domain-specific error model language is a novel educational technology contribution, analogous to requirement specification languages. This is relevant to both requirements engineering pedagogy and end-user programming accessibility research.",
+      "importance": 7,
+      "rect": {
+        "x1": 191.6460723876953,
+        "y1": 277.5273132324219,
+        "x2": 263.03338623046875,
+        "y2": 286.4933166503906
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) introduce 'an error model language that can be used to write an error model: a very high level description of potential corrections to errors that students might make.' This lightweight specification approach has implications for requirements engineering education and accessible tool design."
+    },
+    {
+      "page": 1,
+      "text": "The complete specification is known. An important challenge in automatic debugging is that there is no way to know whether a fix is addressing the root cause of a problem, or simply masking it and potentially introducing new errors.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This distinguishes automated educational feedback from general automated debugging, a nuance critical for software testing education research. Understanding when a full specification is available versus partial is a key design consideration for testing pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) note that in educational feedback contexts 'the complete specification is known,' distinguishing the problem from general automated debugging. This specification-completeness assumption is a key design parameter for researchers in software testing and requirements engineering education."
+    },
+    {
+      "page": 1,
+      "text": "peer-feedback has some inherent limitations, such as the time it takes to receive quality feedback and the potential for inaccuracies in feedback, especially when a majority of the students are themselves struggling to learn the material.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage articulates why peer feedback is insufficient as a standalone mechanism, pointing toward automated and AI-assisted alternatives. It is relevant to researchers designing metacognitive scaffolding and collaborative learning systems in CS education.",
+      "importance": 6,
+      "rect": {
+        "x1": 417.6931457519531,
+        "y1": 483.7826843261719,
+        "x2": 493.26751708984375,
+        "y2": 492.7486877441406
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) highlight that 'peer-feedback has some inherent limitations, such as the time it takes to receive quality feedback and the potential for inaccuracies,' motivating the need for automated systems—a finding increasingly addressed through LLM-based tutoring research."
+    },
+    {
+      "page": 2,
+      "text": "The tool can reason about the semantic equivalence of student programs with reference implementations written in a fairly large subset of Python, so the instructor does not need to learn a new formalism to write specifications.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The design decision to use Python as the specification language rather than a formal notation reduces instructor burden and increases accessibility—a principle directly applicable to end-user programming and requirements specification tool design research.",
+      "importance": 6,
+      "rect": {
+        "x1": 81.56147766113281,
+        "y1": 247.63931274414062,
+        "x2": 228.9536590576172,
+        "y2": 256.6053161621094
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) emphasize that 'the instructor does not need to learn a new formalism to write specifications,' using Python itself as the reference. This accessibility-first design principle is instructive for researchers building educational tools and end-user programming environments."
+    },
+    {
+      "page": 1,
+      "text": "We have evaluated our system on thousands of real student attempts obtained from the Introduction to Programming course at MIT (6.00) and MITx (6.00x).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Large-scale evaluation on real student data from both residential and MOOC contexts strengthens external validity. Researchers designing empirical CS education studies can reference this as a model for ecological validity in programming education research.",
+      "importance": 6,
+      "rect": {
+        "x1": 173.51681518554688,
+        "y1": 358.25335693359375,
+        "x2": 293.0964050292969,
+        "y2": 367.2193603515625
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) validate their approach on 'thousands of real student attempts obtained from the Introduction to Programming course at MIT (6.00) and MITx (6.00x),' providing strong ecological validity—a methodological benchmark for empirical CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Several education initiatives such as EdX, Coursera, and Udacity are racing to provide online courses on various college-level subjects ranging from computer science to psychology. These courses, also called massive open online courses (MOOC), are typically taken by thousands of students worldwide, and present many interesting scalability challenges.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This contextualizes the research within the MOOC and large-scale CS education landscape, directly relevant to PhD students investigating educational technology scalability, end-user programming accessibility, and LLM-based instructional systems.",
+      "importance": 5,
+      "rect": {
+        "x1": 83.81192779541016,
+        "y1": 514.7423706054688,
+        "x2": 293.0964050292969,
+        "y2": 523.7083740234375
+      },
+      "snippet_for_email": "Singh et al. (PLDI 2013) situate their work within the MOOC context, noting that platforms like EdX and Coursera 'present many interesting scalability challenges.' This framing remains highly relevant to current research on AI-assisted CS education at scale."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 6,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "evaluation_date": "2026-02-18",
+  "evaluator_agent": "EVALUATOR",
+  "methodology": "Selected 3 professors from enriched_researchers.json (ranks 1, 11, 15). Performed WebSearch and WebFetch against official faculty pages, lab pages, and secondary sources. Compared results against database entries.",
+  "professors_evaluated": [
+    {
+      "name": "Tongshuang Wu",
+      "rank_in_db": 1,
+      "institution_in_db": "Carnegie Mellon University",
+      "website_found": "https://www.cs.cmu.edu/~sherryw/",
+      "lab_page_found": "https://www.cs.cmu.edu/~sherryw/group.html",
+      "hcii_page_found": "https://hcii.cmu.edu/people/sherry-tongshuang-wu",
+      "lab_name": "WInE Lab (Writing In and with an Evolving... [exact expansion not confirmed])",
+      "title_on_website": "Daniel P. Siewiorek Assistant Professor of Human-Computer Interaction",
+      "email_in_db": null,
+      "email_on_website": "sherryw@cs.cmu.edu",
+      "email_correct": false,
+      "email_notes": "No email field exists in the database record at all. Email is publicly listed as sherryw@cs.cmu.edu on official pages.",
+      "affiliation_in_db": "Carnegie Mellon University",
+      "affiliation_on_website": "Carnegie Mellon University, HCII and LTI (joint appointment)",
+      "affiliation_correct": true,
+      "affiliation_notes": "Affiliation is correct at the university level but incomplete - she holds a joint appointment in both the Human-Computer Interaction Institute (HCII) and the Language Technologies Institute (LTI). The DB records only the university name.",
+      "phd_students_in_db": [
+        "Hua Shen",
+        "Amanda Bertsch",
+        "Vijay Viswanathan",
+        "Qianou Ma"
+      ],
+      "phd_students_on_website": [
+        "Chenyang Yang",
+        "Vijay Viswanathan",
+        "Qianou Ma (Christina Ma)",
+        "Xinran Zhao",
+        "Jessie Mindel",
+        "Zheyuan Zhang"
+      ],
+      "missing_students": [
+        "Chenyang Yang",
+        "Xinran Zhao",
+        "Jessie Mindel",
+        "Zheyuan Zhang"
+      ],
+      "extra_students_in_db": [
+        "Hua Shen",
+        "Amanda Bertsch"
+      ],
+      "extra_students_notes": "Hua Shen and Amanda Bertsch appear to be frequent collaborators but are NOT listed as PhD advisees on Wu's official group page. Hua Shen is now an Assistant Professor at NYU Shanghai. Amanda Bertsch appears to be a PhD student advised elsewhere (likely at LTI under different primary advisor). The detection algorithm incorrectly classified frequent co-authors as PhD students.",
+      "confirmed_students_correctly_in_db": [
+        "Vijay Viswanathan",
+        "Qianou Ma"
+      ],
+      "papers_in_db": [
+        "Is AI the better programming partner? Human-Human Pair Programming vs. Human-AI pAIr Programming"
+      ],
+      "recent_papers_on_website": [
+        "Evaluating Mathematical Reasoning Beyond Accuracy (AAAI 2025)",
+        "SPHERE: An Evaluation Card for Human-AI Systems (ACL Findings 2025)",
+        "Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis (ArXiv 2025)",
+        "Better Synthetic Data by Retrieving and Transforming Existing Datasets (ACL Findings 2024)",
+        "Fact-and-Reflection (FaR) Improves Confidence Calibration of Large Language Models (ACL Findings 2024)"
+      ],
+      "missing_papers": [
+        "Evaluating Mathematical Reasoning Beyond Accuracy (AAAI 2025)",
+        "SPHERE: An Evaluation Card for Human-AI Systems (ACL Findings 2025)",
+        "Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis (ArXiv 2025)",
+        "Better Synthetic Data by Retrieving and Transforming Existing Datasets (ACL Findings 2024)",
+        "Fact-and-Reflection (FaR) Improves Confidence Calibration of Large Language Models (ACL Findings 2024)"
+      ],
+      "paper_notes": "The DB records only the 1 paper that linked this researcher to the corpus. None of her 5 most recent publications (2024-2025) are stored in the database. Her publication list extends to high-impact venues: ACL, AAAI, TOCHI, NeurIPS, CHI.",
+      "s2_data_quality": "The s2_citation_count (4813) and s2_h_index (24) appear plausible for her profile. However, s2_paper_count of 40 is lower than what her personal publication page shows (50+ papers visible). The s2_author_id (35232494) may be mapping to a partial record.",
+      "data_quality_score": 42,
+      "failures": [
+        "CRITICAL: No email address stored in database record",
+        "CRITICAL: 4 current PhD students missing from database (Chenyang Yang, Xinran Zhao, Jessie Mindel, Zheyuan Zhang)",
+        "MAJOR: 2 people in DB incorrectly classified as PhD students (Hua Shen, Amanda Bertsch are collaborators, not advisees)",
+        "MAJOR: 5 most recent papers (2024-2025) not present in database",
+        "MINOR: Dual institutional affiliation (HCII + LTI) not captured",
+        "MINOR: Lab name (WInE Lab) not recorded",
+        "MINOR: Title (Daniel P. Siewiorek Assistant Professor) not recorded"
+      ],
+      "recommendations": [
+        "Add email field: sherryw@cs.cmu.edu",
+        "Add missing PhD students: Chenyang Yang, Xinran Zhao, Jessie Mindel, Zheyuan Zhang",
+        "Remove incorrectly labeled students: Hua Shen (now NYU Shanghai faculty), Amanda Bertsch (collaborator, not advisee)",
+        "Update affiliation to capture joint appointment: 'Carnegie Mellon University (HCII / LTI)'",
+        "Backfill 5 recent papers from publications page at https://www.cs.cmu.edu/~sherryw/publications.html",
+        "Add lab_name field with value 'WInE Lab'",
+        "Fix PhD student detection algorithm to cross-reference official group/lab pages instead of relying solely on co-authorship frequency"
+      ]
+    },
+    {
+      "name": "Stephen MacNeil",
+      "rank_in_db": 11,
+      "institution_in_db": "UNC Charlotte",
+      "website_found": "https://stevemacn.github.io/",
+      "lab_page_found": "https://stevemacn.github.io/people/",
+      "temple_directory": "https://cst.temple.edu/directory/stephen-macneil",
+      "title_on_website": "Assistant Professor of Computer and Information Sciences, Temple University",
+      "email_in_db": null,
+      "email_on_website": "stephen.macneil@temple.edu",
+      "email_correct": false,
+      "email_notes": "No email field in DB. Actual email is stephen.macneil@temple.edu (Temple University). Phone: 215-204-8199. Office: SERC 322.",
+      "affiliation_in_db": "UNC Charlotte",
+      "affiliation_on_website": "Temple University (College of Science and Technology, Department of Computer and Information Sciences)",
+      "affiliation_correct": false,
+      "affiliation_notes": "CRITICAL ERROR: The database records his institution as 'UNC Charlotte'. This is wrong. UNC Charlotte is where MacNeil completed his own PhD (advised by Dr. Celine Latulipe). He joined Temple University as an Assistant Professor and has been there since at least 2021. He is NOT affiliated with UNC Charlotte as faculty.",
+      "phd_students_in_db": [
+        "Ziheng Huang",
+        "Seth Bernstein",
+        "Andrew Tran",
+        "Joanne Kim"
+      ],
+      "phd_students_on_website": [
+        "Rahad Arman Nabid",
+        "Cynthia Zastudil",
+        "Ian Applebaum",
+        "Mounika Ravi Hospet"
+      ],
+      "missing_students": [
+        "Rahad Arman Nabid",
+        "Cynthia Zastudil",
+        "Ian Applebaum",
+        "Mounika Ravi Hospet"
+      ],
+      "extra_students_in_db": [
+        "Ziheng Huang",
+        "Seth Bernstein",
+        "Andrew Tran",
+        "Joanne Kim"
+      ],
+      "extra_students_notes": "All 4 students in DB are incorrect classifications. Ziheng Huang appears to be a UCSD-affiliated collaborator, not MacNeil's PhD student. Seth Bernstein, Andrew Tran, and Joanne Kim are frequent co-authors on computing education papers but appear to be graduate/undergraduate collaborators at Temple or other institutions, not formal PhD advisees. The algorithm co-authorship inference produced a completely wrong PhD student list. All 4 of MacNeil's actual PhD students (Nabid, Zastudil, Applebaum, Hospet) are missing entirely.",
+      "confirmed_students_correctly_in_db": [],
+      "papers_in_db": [
+        "Comparing Code Explanations Created by Students and Large Language Models",
+        "Prompt Middleware: Mapping Prompts for Large Language Models to UI Affordances",
+        "The Implications of Large Language Models for CS Teachers and Students",
+        "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book",
+        "Automatically Generating CS Learning Materials with Large Language Models"
+      ],
+      "recent_papers_on_website": [
+        "Beyond the Benefits: A Systematic Review of the Harms and Consequences of Generative AI in Computing Education (Koli Calling 2024)",
+        "Like a Nesting Doll: Analyzing Recursion Analogies Generated by CS Students Using LLMs (ITiCSE 2024)",
+        "Generative AI Access, Usage, and Perceptions: An Empirical Comparison of Computing Students In The United States and Bangladesh (ICER 2025)",
+        "The Evolving Usage of GenAI by Computing Students (2024-2025)",
+        "LLM-itation is the Sincerest Form of Data: Generating Synthetic Buggy Code Submissions for Computing Education (2024-2025)"
+      ],
+      "missing_papers": [
+        "Beyond the Benefits: A Systematic Review of the Harms and Consequences of Generative AI in Computing Education (Koli Calling 2024)",
+        "Like a Nesting Doll: Analyzing Recursion Analogies Generated by CS Students Using LLMs (ITiCSE 2024)",
+        "Generative AI Access, Usage, and Perceptions: An Empirical Comparison of Computing Students In The United States and Bangladesh (ICER 2025)",
+        "The Evolving Usage of GenAI by Computing Students (2024-2025)",
+        "LLM-itation is the Sincerest Form of Data: Generating Synthetic Buggy Code Submissions for Computing Education (2024-2025)"
+      ],
+      "paper_notes": "The 5 papers stored in DB are from 2022-2023 and were found via co-authorship analysis. All 5 most recent papers (2024-2025) are missing from the DB. DB papers may still be valid publications but are not current.",
+      "s2_data_quality": "The s2_author_id (1564555946) has s2_h_index of 17 and s2_citation_count 1205, which appears plausible. However the s2_paper_count of 41 seems low given his CV shows a much longer publication list with 50+ papers. Also note: s2_enriched is flagged true but the underlying author ID may not be resolving to the most current Semantic Scholar record for this person.",
+      "data_quality_score": 15,
+      "failures": [
+        "CRITICAL: Institution recorded as 'UNC Charlotte' is WRONG - correct institution is Temple University",
+        "CRITICAL: No email address stored in database record",
+        "CRITICAL: All 4 PhD students in DB are INCORRECT - none are actual advisees",
+        "CRITICAL: All 4 actual PhD students (Nabid, Zastudil, Applebaum, Hospet) are MISSING from DB",
+        "MAJOR: 5 most recent papers (2024-2025) not present in database",
+        "MAJOR: The confusion between MacNeil's PhD institution (UNC Charlotte) and his current employer (Temple University) suggests the data pipeline confused where he studied vs. where he works"
+      ],
+      "recommendations": [
+        "URGENT: Correct institution to 'Temple University' immediately",
+        "URGENT: Add email field: stephen.macneil@temple.edu",
+        "URGENT: Remove all 4 incorrectly classified PhD students (Ziheng Huang, Seth Bernstein, Andrew Tran, Joanne Kim)",
+        "URGENT: Add actual PhD students: Rahad Arman Nabid, Cynthia Zastudil, Ian Applebaum, Mounika Ravi Hospet",
+        "Backfill 5 recent papers from https://stevemacn.github.io/ publications list",
+        "Fix data pipeline: distinguish between an author's PhD institution and their current employer",
+        "Add lab_name field: 'Temple HCI Lab'",
+        "Cross-reference faculty directory pages (not just Semantic Scholar) to confirm institutional affiliation"
+      ]
+    },
+    {
+      "name": "Stephen H. Edwards",
+      "rank_in_db": 15,
+      "institution_in_db": "Virginia Tech",
+      "website_found": "https://people.cs.vt.edu/~edwards/",
+      "lab_page_found": "https://website.cs.vt.edu/people/faculty/stephen-edwards.html",
+      "title_on_website": "Professor and Associate Department Head for Undergraduate Studies",
+      "email_in_db": null,
+      "email_on_website": "edwards@cs.vt.edu",
+      "email_correct": false,
+      "email_notes": "No email field in DB. Actual email is edwards@cs.vt.edu. Phone: (540) 231-5723. Office: Torgersen Hall RM 3160.",
+      "affiliation_in_db": "Virginia Tech",
+      "affiliation_on_website": "Virginia Tech, Department of Computer Science",
+      "affiliation_correct": true,
+      "affiliation_notes": "Institution is correct. He has been at Virginia Tech since 1996. Title is 'Professor' (not 'Associate Professor' as ResearchGate lists), and he is also Associate Department Head for Undergraduate Studies.",
+      "phd_students_in_db": [
+        "Ayaan M. Kazerouni"
+      ],
+      "phd_students_on_website": [],
+      "missing_students": [],
+      "extra_students_in_db": [
+        "Ayaan M. Kazerouni"
+      ],
+      "extra_students_notes": "Ayaan M. Kazerouni appears to have already graduated and is now an Assistant Professor of Computer Science and Software Engineering at California Polytechnic State University (Cal Poly SLO). He is no longer a PhD student. His collaboration years in DB are 2019-2021, confirming this is a historical relationship. The DB is treating a graduated former student as a current PhD student. No current PhD students were found on Edwards's faculty page or affiliated pages. His most recent collaborations appear to be with Rifat Sabbir Mansur (Visiting Faculty, not a PhD student he is advising) and Clifford A. Shaffer.",
+      "confirmed_students_correctly_in_db": [],
+      "papers_in_db": [
+        "Fast and accurate incremental feedback for students software tests using selective mutation analysis",
+        "Exploring the Bug Investigation Techniques of Intermediate Student Programmers",
+        "ProgSnap2: A Flexible Format for Programming Process Data",
+        "Assessing Incremental Testing Practices and Their Impact on Project Outcomes",
+        "The Relationship Between Voluntary Practice of Short Programming Exercises and Exam Performance"
+      ],
+      "recent_papers_on_website": [
+        "Hidden Cost of Mutation Testing on Auto-Grader (SIGCSE Virtual/Technical Reports 2025)",
+        "Mutating Matters: Analyzing the Influence of Mutation Testing in Programming Courses (SIGCSE Virtual 2024)",
+        "BOF: Grading for Equity in Computer Science Courses (SIGCSE 2025)",
+        "\"I Didn't Sign Up for This\": Cultural Change in Alternative Grading Systems (ICER 2025)",
+        "Turn up the heat! Using heat maps to visualize suspicious code (ICSE-SEET 2020)"
+      ],
+      "missing_papers": [
+        "Hidden Cost of Mutation Testing on Auto-Grader (2025)",
+        "Mutating Matters: Analyzing the Influence of Mutation Testing in Programming Courses (2024)",
+        "BOF: Grading for Equity in Computer Science Courses (2025)",
+        "\"I Didn't Sign Up for This\": Cultural Change in Alternative Grading Systems (ICER 2025)"
+      ],
+      "paper_notes": "The 5 papers in DB appear to be from 2019-2021 and are accurate historical publications. However, 4 recent papers from 2024-2025 are missing. The DB has not been updated with his most recent work.",
+      "s2_data_quality": "s2_h_index of 36 and s2_citation_count 4688 with s2_paper_count 178 are plausible for a professor active since the mid-1990s. The s2_author_id (1781540) appears to be a stable identifier for him.",
+      "data_quality_score": 38,
+      "failures": [
+        "CRITICAL: No email address stored in database record",
+        "MAJOR: The only PhD student listed (Ayaan M. Kazerouni) is no longer a student - he graduated and is now a faculty member at Cal Poly SLO",
+        "MAJOR: No current PhD students are recorded (his page shows none advertised currently, but this should be explicitly flagged as unverified rather than showing a stale graduated student)",
+        "MODERATE: 4 papers from 2024-2025 missing from database",
+        "MINOR: Title stored as generic 'institution' without capturing his role as Associate Department Head"
+      ],
+      "recommendations": [
+        "Add email field: edwards@cs.vt.edu",
+        "Mark Ayaan M. Kazerouni as 'graduated/alumni' with current position: Assistant Professor at Cal Poly SLO",
+        "Set phd_students list to empty array or add note that no current PhD students were confirmed as of 2026-02-18",
+        "Add 4 missing recent papers: mutation testing work (2024-2025), grading equity paper (2025), ICER 2025 paper",
+        "Add a 'student_status' field to distinguish current students from alumni",
+        "Periodically re-scrape faculty pages to detect when PhD students graduate"
+      ]
+    }
+  ],
+  "overall_quality_score": 32,
+  "overall_quality_notes": "Average of individual scores: (42 + 15 + 38) / 3 = 31.7, rounded to 32. The database has serious structural problems: no email fields at all, stale or fabricated PhD student lists, and at least one complete institutional error. The PhD student inference algorithm is the largest source of failure.",
+  "critical_failures": [
+    "No email addresses stored for any researcher in enriched_researchers.json - the email field does not exist at all in the schema",
+    "Stephen MacNeil's institution is recorded as 'UNC Charlotte' but he is actually at Temple University - this appears to be a data pipeline error where his PhD institution was confused for his current employer",
+    "PhD student detection algorithm produces false positives: frequent co-authors are being labeled as PhD students without verification against faculty group pages",
+    "4 of Tongshuang Wu's actual current PhD students (Chenyang Yang, Xinran Zhao, Jessie Mindel, Zheyuan Zhang) are entirely missing",
+    "All 4 of Stephen MacNeil's actual PhD students (Nabid, Zastudil, Applebaum, Hospet) are missing and replaced with incorrect entries",
+    "Ayaan M. Kazerouni is listed as a current PhD student under Stephen H. Edwards but graduated years ago and is now a faculty member elsewhere",
+    "Recent papers (2024-2025) are missing for all 3 evaluated professors - publication data is stale"
+  ],
+  "required_fixes": [
+    "Add 'email' field to the enriched_researchers schema and populate from official faculty directory pages",
+    "Correct Stephen MacNeil's institution from 'UNC Charlotte' to 'Temple University'",
+    "Replace MacNeil's PhD student list entirely: remove [Ziheng Huang, Seth Bernstein, Andrew Tran, Joanne Kim] and add [Rahad Arman Nabid, Cynthia Zastudil, Ian Applebaum, Mounika Ravi Hospet]",
+    "Add 4 missing PhD students for Tongshuang Wu: Chenyang Yang, Xinran Zhao, Jessie Mindel, Zheyuan Zhang",
+    "Remove Hua Shen and Amanda Bertsch from Wu's PhD student list (they are collaborators, not advisees)",
+    "Mark Ayaan M. Kazerouni as alumni/graduated under Edwards, not current student",
+    "Add 'student_status' field: 'current' | 'graduated' | 'unknown'",
+    "Refresh paper data for all 3 professors to include 2024-2025 publications",
+    "Add 'detection_source' field to PhD students indicating whether entry was inferred from co-authorship or scraped from a faculty group page"
+  ],
+  "algorithm_improvements_needed": [
+    "PhD student detection must cross-reference official lab/group pages (e.g., faculty_url/group.html, lab websites) as primary source, using co-authorship frequency as a secondary signal only",
+    "Institution detection must distinguish between 'institution where PhD was completed' and 'current employer' - these are conflated for MacNeil and likely other researchers",
+    "Add a staleness check: PhD students whose collaboration_years ended 2+ years ago should be flagged for review and not assumed to be current students",
+    "Add graduated student detection: if a listed PhD student now appears as 'Assistant Professor' or 'faculty' in web results, mark them as alumni",
+    "Co-authorship threshold of 3+ shared papers is too low and yields too many false positives for active collaborators who are not advisees - consider requiring 5+ papers AND collaboration spanning 3+ years AND affiliation at the same institution",
+    "Add institution verification step: after identifying a researcher's institution from Semantic Scholar, verify against an official university faculty directory page",
+    "Add periodic refresh pipeline: publication data should be updated at least annually - current data appears frozen at 2022-2023 for most entries",
+    "Add confidence scoring for institution: if institution is inferred from Semantic Scholar metadata without cross-referencing a faculty page, flag as low confidence",
+    "Consider using official faculty directory APIs or structured scraping of department pages rather than relying on Semantic Scholar alone for affiliation"
+  ]
+}

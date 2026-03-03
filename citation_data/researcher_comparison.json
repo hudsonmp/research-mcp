@@ -1,0 +1,248 @@
+{
+  "semantic_top_15": [
+    {
+      "rank": 1,
+      "name": "Open Access Support",
+      "semantic_score": 5.537,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 2,
+      "name": "Carnegie Mellon University",
+      "semantic_score": 5.37,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 3,
+      "name": "Total Citations",
+      "semantic_score": 3.942,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 4,
+      "name": "Total Downloads",
+      "semantic_score": 3.942,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 5,
+      "name": "Stanford University",
+      "semantic_score": 3.209,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 6,
+      "name": "Harvard University",
+      "semantic_score": 2.304,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 7,
+      "name": "Tongshuang Wu",
+      "semantic_score": 1.97,
+      "citation_rank": 1,
+      "rank_change": "+-6"
+    },
+    {
+      "rank": 8,
+      "name": "Federal University",
+      "semantic_score": 1.454,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Kenneth Koedinger",
+      "semantic_score": 1.251,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Chenyang Yang",
+      "semantic_score": 1.134,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 11,
+      "name": "La Jolla",
+      "semantic_score": 0.982,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 12,
+      "name": "Daniel Zingaro",
+      "semantic_score": 0.924,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 13,
+      "name": "Leo Porter",
+      "semantic_score": 0.924,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 14,
+      "name": "North Carolina State",
+      "semantic_score": 0.883,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    },
+    {
+      "rank": 15,
+      "name": "University College Dublin",
+      "semantic_score": 0.881,
+      "citation_rank": null,
+      "rank_change": "NEW"
+    }
+  ],
+  "citation_top_15": [
+    {
+      "rank": 1,
+      "name": "Tongshuang Wu",
+      "citation_count": 11,
+      "semantic_rank": 7,
+      "rank_change": "+6"
+    },
+    {
+      "rank": 2,
+      "name": "Paul Denny",
+      "citation_count": 63,
+      "semantic_rank": 36,
+      "rank_change": "+34"
+    },
+    {
+      "rank": 3,
+      "name": "Brett A. Becker",
+      "citation_count": 33,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 4,
+      "name": "James Prather",
+      "citation_count": 41,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 5,
+      "name": "Andrew Luxton-Reilly",
+      "citation_count": 34,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 6,
+      "name": "Juho Leinonen",
+      "citation_count": 29,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 7,
+      "name": "James Finnie-Ansley",
+      "citation_count": 20,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 8,
+      "name": "Sami Sarsa",
+      "citation_count": 19,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 9,
+      "name": "Philip J. Guo",
+      "citation_count": 12,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 10,
+      "name": "Dastyni Loksa",
+      "citation_count": 16,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 11,
+      "name": "Stephen MacNeil",
+      "citation_count": 11,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 12,
+      "name": "Eddie Antonio Santos",
+      "citation_count": 14,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 13,
+      "name": "Axel van Lamsweerde",
+      "citation_count": 0,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 14,
+      "name": "Juha Sorva",
+      "citation_count": 11,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    },
+    {
+      "rank": 15,
+      "name": "Stephen H. Edwards",
+      "citation_count": 11,
+      "semantic_rank": null,
+      "rank_change": "DROPPED"
+    }
+  ],
+  "new_in_semantic": [
+    "Open Access Support",
+    "Carnegie Mellon University",
+    "Total Citations",
+    "Total Downloads",
+    "Stanford University",
+    "Harvard University",
+    "Federal University",
+    "Kenneth Koedinger",
+    "Chenyang Yang",
+    "La Jolla",
+    "Daniel Zingaro",
+    "Leo Porter",
+    "North Carolina State",
+    "University College Dublin"
+  ],
+  "dropped_from_citation": [
+    "Paul Denny",
+    "Brett A. Becker",
+    "James Prather",
+    "Andrew Luxton-Reilly",
+    "Juho Leinonen",
+    "James Finnie-Ansley",
+    "Sami Sarsa",
+    "Philip J. Guo",
+    "Dastyni Loksa",
+    "Stephen MacNeil",
+    "Eddie Antonio Santos",
+    "Axel van Lamsweerde",
+    "Juha Sorva",
+    "Stephen H. Edwards"
+  ]
+}

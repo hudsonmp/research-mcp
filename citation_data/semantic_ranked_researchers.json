@@ -1,0 +1,1744 @@
+{
+  "total_researchers": 50,
+  "ranking_method": "semantic_similarity",
+  "ranked_at": "2026-02-18T12:57:01.524872",
+  "researchers": [
+    {
+      "rank": 1,
+      "name": "Open Access Support",
+      "semantic_score": 5.537,
+      "avg_similarity": 0.395,
+      "paper_count": 14,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "requirements",
+        "programming",
+        "education"
+      ],
+      "top_papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.4810773006715621,
+          "final_score": 0.4810773006715621,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "conversational-programming.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+          "similarity": 0.45915249395535024,
+          "final_score": 0.45915249395535024,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "turing-tarpit.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3411764.3445571",
+          "similarity": 0.4506848384612695,
+          "final_score": 0.4506848384612695,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "requirementEngineeringRoadmap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/336512.336523",
+          "similarity": 0.4303821287958784,
+          "final_score": 0.4303821287958784,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.40) across 14 paper(s) in requirements, programming, education",
+      "note_alignments": []
+    },
+    {
+      "rank": 2,
+      "name": "Carnegie Mellon University",
+      "semantic_score": 5.37,
+      "avg_similarity": 0.413,
+      "paper_count": 13,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "requirements",
+        "education"
+      ],
+      "top_papers": [
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.44852638326943833,
+          "final_score": 0.44852638326943833,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.44852638326943833,
+          "final_score": 0.44852638326943833,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.41) across 13 paper(s) in AI/LLM, requirements, education",
+      "note_alignments": []
+    },
+    {
+      "rank": 3,
+      "name": "Total Citations",
+      "semantic_score": 3.942,
+      "avg_similarity": 0.394,
+      "paper_count": 10,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "requirements"
+      ],
+      "top_papers": [
+        {
+          "filename": "conversational-programming.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+          "similarity": 0.45915249395535024,
+          "final_score": 0.45915249395535024,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "turing-tarpit.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3411764.3445571",
+          "similarity": 0.4506848384612695,
+          "final_score": 0.4506848384612695,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "requirementEngineeringRoadmap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/336512.336523",
+          "similarity": 0.4303821287958784,
+          "final_score": 0.4303821287958784,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "skillGap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/2591062.2591159",
+          "similarity": 0.4251545868534459,
+          "final_score": 0.4251545868534459,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.39) across 10 paper(s) in education, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 4,
+      "name": "Total Downloads",
+      "semantic_score": 3.942,
+      "avg_similarity": 0.394,
+      "paper_count": 10,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "requirements"
+      ],
+      "top_papers": [
+        {
+          "filename": "conversational-programming.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+          "similarity": 0.45915249395535024,
+          "final_score": 0.45915249395535024,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "turing-tarpit.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3411764.3445571",
+          "similarity": 0.4506848384612695,
+          "final_score": 0.4506848384612695,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "requirementEngineeringRoadmap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/336512.336523",
+          "similarity": 0.4303821287958784,
+          "final_score": 0.4303821287958784,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "skillGap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/2591062.2591159",
+          "similarity": 0.4251545868534459,
+          "final_score": 0.4251545868534459,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.39) across 10 paper(s) in education, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 5,
+      "name": "Stanford University",
+      "semantic_score": 3.209,
+      "avg_similarity": 0.357,
+      "paper_count": 9,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "requirements",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "ai-teachable-agent.pdf",
+          "title": "Teach AI How to Code: Using Large Language Models as",
+          "similarity": 0.4073434613926029,
+          "final_score": 0.4073434613926029,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "GPTeach.pdf",
+          "title": "GPTeach: Interactive TA Training with GPT-based Students",
+          "similarity": 0.39012176396377557,
+          "final_score": 0.39012176396377557,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "GPTeach.pdf",
+          "title": "GPTeach: Interactive TA Training with GPT-based Students",
+          "similarity": 0.39012176396377557,
+          "final_score": 0.39012176396377557,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "GPTeach.pdf",
+          "title": "GPTeach: Interactive TA Training with GPT-based Students",
+          "similarity": 0.39012176396377557,
+          "final_score": 0.39012176396377557,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "ai24_1054_v2.pdf",
+          "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
+          "similarity": 0.32631847776487805,
+          "final_score": 0.32631847776487805,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.36) across 9 paper(s) in AI/LLM, requirements, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 6,
+      "name": "Harvard University",
+      "semantic_score": 2.304,
+      "avg_similarity": 0.461,
+      "paper_count": 5,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "chainforge.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3613904.3642016",
+          "similarity": 0.3606825308529664,
+          "final_score": 0.3606825308529664,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 5 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 7,
+      "name": "Tongshuang Wu",
+      "semantic_score": 1.97,
+      "avg_similarity": 0.394,
+      "paper_count": 5,
+      "citation_count": 11,
+      "institution": "Carnegie Mellon University",
+      "research_areas": [
+        "AI/LLM education",
+        "interactive systems"
+      ],
+      "top_papers": [
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.44852638326943833,
+          "final_score": 0.44852638326943833,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "seed-paper-2-weaver-cmu.pdf",
+          "title": "Beyond Testers\u2019 Biases:",
+          "similarity": 0.3733952632174002,
+          "final_score": 0.3733952632174002,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.36647238844248986,
+          "final_score": 0.36647238844248986,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "prompt-underspecification.pdf",
+          "title": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+          "similarity": 0.34591516439874,
+          "final_score": 0.34591516439874,
+          "year": "2022",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": "35232494",
+      "h_index": 24,
+      "s2_citation_count": 4813,
+      "why_relevant": "High semantic match (avg: 0.39) across 5 paper(s) in AI/LLM, programming, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 8,
+      "name": "Federal University",
+      "semantic_score": 1.454,
+      "avg_similarity": 0.364,
+      "paper_count": 4,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "programming",
+        "education",
+        "requirements"
+      ],
+      "top_papers": [
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        },
+        {
+          "filename": "POPT_A_Problem-Oriented_Programming_and_Testing_approach_for_novice_students.pdf",
+          "title": "POPT: A Problem-Oriented Programming and Testing approach for novice students",
+          "similarity": 0.335588915001915,
+          "final_score": 0.335588915001915,
+          "year": "2013",
+          "is_priority": false
+        },
+        {
+          "filename": "POPT_A_Problem-Oriented_Programming_and_Testing_approach_for_novice_students.pdf",
+          "title": "POPT: A Problem-Oriented Programming and Testing approach for novice students",
+          "similarity": 0.335588915001915,
+          "final_score": 0.335588915001915,
+          "year": "2013",
+          "is_priority": false
+        },
+        {
+          "filename": "cltEndUserProgramming.pdf",
+          "title": "Cognitive Load Theory in Computing Education Research: A Review",
+          "similarity": 0.32973004904267533,
+          "final_score": 0.32973004904267533,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.36) across 4 paper(s) in programming, education, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 9,
+      "name": "Kenneth Koedinger",
+      "semantic_score": 1.251,
+      "avg_similarity": 0.417,
+      "paper_count": 3,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.44852638326943833,
+          "final_score": 0.44852638326943833,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.36647238844248986,
+          "final_score": 0.36647238844248986,
+          "year": "2023",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.42) across 3 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 10,
+      "name": "Chenyang Yang",
+      "semantic_score": 1.134,
+      "avg_similarity": 0.378,
+      "paper_count": 3,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming",
+        "requirements"
+      ],
+      "top_papers": [
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "prompt-programming.pdf",
+          "title": "Understanding Prompt Programming Tasks and Questions",
+          "similarity": 0.35248088730762794,
+          "final_score": 0.35248088730762794,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "prompt-underspecification.pdf",
+          "title": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+          "similarity": 0.34591516439874,
+          "final_score": 0.34591516439874,
+          "year": "2022",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.38) across 3 paper(s) in AI/LLM, programming, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 11,
+      "name": "La Jolla",
+      "semantic_score": 0.982,
+      "avg_similarity": 0.491,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming",
+        "requirements"
+      ],
+      "top_papers": [
+        {
+          "filename": "3568813.3600138.pdf",
+          "title": "From \"Ban It Till We Understand It\" to \"Resistance is Futile\":  How University Programming Instructors Plan to Adapt as More Students Use AI Code Generation and Explanation Tools such as ChatGPT and GitHub Copilot",
+          "similarity": 0.4912185946052479,
+          "final_score": 0.4912185946052479,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "3568813.3600138.pdf",
+          "title": "From \"Ban It Till We Understand It\" to \"Resistance is Futile\":  How University Programming Instructors Plan to Adapt as More Students Use AI Code Generation and Explanation Tools such as ChatGPT and GitHub Copilot",
+          "similarity": 0.4912185946052479,
+          "final_score": 0.4912185946052479,
+          "year": "2023",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 2 paper(s) in AI/LLM, programming, requirements",
+      "note_alignments": []
+    },
+    {
+      "rank": 12,
+      "name": "Daniel Zingaro",
+      "semantic_score": 0.924,
+      "avg_similarity": 0.462,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs1-llm.pdf",
+          "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+          "similarity": 0.5162938509438569,
+          "final_score": 0.5162938509438569,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "problem-decomp-assesment.pdf",
+          "title": "Assessing Problem Decomposition in CS1 for the GenAI Era",
+          "similarity": 0.4077670556201729,
+          "final_score": 0.4077670556201729,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 2 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 13,
+      "name": "Leo Porter",
+      "semantic_score": 0.924,
+      "avg_similarity": 0.462,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs1-llm.pdf",
+          "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+          "similarity": 0.5162938509438569,
+          "final_score": 0.5162938509438569,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "problem-decomp-assesment.pdf",
+          "title": "Assessing Problem Decomposition in CS1 for the GenAI Era",
+          "similarity": 0.4077670556201729,
+          "final_score": 0.4077670556201729,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 2 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 14,
+      "name": "North Carolina State",
+      "semantic_score": 0.883,
+      "avg_similarity": 0.442,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "3626253.3635592.pdf",
+          "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+          "similarity": 0.44172102002841906,
+          "final_score": 0.44172102002841906,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "3626253.3635592.pdf",
+          "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+          "similarity": 0.44172102002841906,
+          "final_score": 0.44172102002841906,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 15,
+      "name": "University College Dublin",
+      "semantic_score": 0.881,
+      "avg_similarity": 0.44,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.4810773006715621,
+          "final_score": 0.4810773006715621,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "metacognitiveScaffolding.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3287324.3287374",
+          "similarity": 0.39954699864345594,
+          "final_score": 0.39954699864345594,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 16,
+      "name": "Abilene Christian University",
+      "semantic_score": 0.881,
+      "avg_similarity": 0.44,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.4810773006715621,
+          "final_score": 0.4810773006715621,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "metacognitiveScaffolding.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3287324.3287374",
+          "similarity": 0.39954699864345594,
+          "final_score": 0.39954699864345594,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 17,
+      "name": "Hua Shen",
+      "semantic_score": 0.802,
+      "avg_similarity": 0.401,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.36647238844248986,
+          "final_score": 0.36647238844248986,
+          "year": "2023",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.40) across 2 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 18,
+      "name": "Ann Arbor",
+      "semantic_score": 0.754,
+      "avg_similarity": 0.377,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38782114964006253,
+          "final_score": 0.38782114964006253,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.36647238844248986,
+          "final_score": 0.36647238844248986,
+          "year": "2023",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.38) across 2 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 19,
+      "name": "Ton de Jong",
+      "semantic_score": 0.74,
+      "avg_similarity": 0.37,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "requirements",
+        "education"
+      ],
+      "top_papers": [
+        {
+          "filename": "1-s2.0-S1747938X23000295-main.pdf",
+          "title": "Let's talk evidence \u2013 The case for combining inquiry-based and direct instruction",
+          "similarity": 0.3838485903704329,
+          "final_score": 0.3838485903704329,
+          "year": "2023",
+          "is_priority": false
+        },
+        {
+          "filename": "1-s2.0-S1747938X24000320-main.pdf",
+          "title": "Beyond inquiry or direct instruction: Pressing issues for designing impactful science learning opportunities",
+          "similarity": 0.3563028172518382,
+          "final_score": 0.3563028172518382,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.37) across 2 paper(s) in requirements, education",
+      "note_alignments": []
+    },
+    {
+      "rank": 20,
+      "name": "United States",
+      "semantic_score": 0.715,
+      "avg_similarity": 0.358,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "ai-teachable-agent.pdf",
+          "title": "Teach AI How to Code: Using Large Language Models as",
+          "similarity": 0.4073434613926029,
+          "final_score": 0.4073434613926029,
+          "year": "2024",
+          "is_priority": false
+        },
+        {
+          "filename": "test-first-re.pdf",
+          "title": "A Model of How Students Engineer Test Cases With Feedback",
+          "similarity": 0.3080329948583911,
+          "final_score": 0.3080329948583911,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.36) across 2 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 21,
+      "name": "San Luis Obispo",
+      "semantic_score": 0.616,
+      "avg_similarity": 0.308,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "test-first-re.pdf",
+          "title": "A Model of How Students Engineer Test Cases With Feedback",
+          "similarity": 0.3080329948583911,
+          "final_score": 0.3080329948583911,
+          "year": "2025",
+          "is_priority": false
+        },
+        {
+          "filename": "test-first-re.pdf",
+          "title": "A Model of How Students Engineer Test Cases With Feedback",
+          "similarity": 0.3080329948583911,
+          "final_score": 0.3080329948583911,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.31) across 2 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 22,
+      "name": "Mounika Padala",
+      "semantic_score": 0.516,
+      "avg_similarity": 0.516,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs1-llm.pdf",
+          "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+          "similarity": 0.5162938509438569,
+          "final_score": 0.5162938509438569,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.52) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 23,
+      "name": "Christine Alvarado",
+      "semantic_score": 0.516,
+      "avg_similarity": 0.516,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs1-llm.pdf",
+          "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+          "similarity": 0.5162938509438569,
+          "final_score": 0.5162938509438569,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.52) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 24,
+      "name": "Jamie Gorson Benario",
+      "semantic_score": 0.516,
+      "avg_similarity": 0.516,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs1-llm.pdf",
+          "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+          "similarity": 0.5162938509438569,
+          "final_score": 0.5162938509438569,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.52) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 25,
+      "name": "Carter Zenke",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 26,
+      "name": "Charlie Liu",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 27,
+      "name": "Yale University",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 28,
+      "name": "New Haven",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 29,
+      "name": "Andrew Holmes",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 30,
+      "name": "Patrick Thornton",
+      "semantic_score": 0.486,
+      "avg_similarity": 0.486,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "cs50-ai-harvard.pdf",
+          "title": "Teaching CS50 with AI",
+          "similarity": 0.4858686247122708,
+          "final_score": 0.4858686247122708,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.49) across 1 paper(s) in education, AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 31,
+      "name": "Programming Is Hard",
+      "semantic_score": 0.481,
+      "avg_similarity": 0.481,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.4810773006715621,
+          "final_score": 0.4810773006715621,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.48) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 32,
+      "name": "Least It Used",
+      "semantic_score": 0.481,
+      "avg_similarity": 0.481,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.4810773006715621,
+          "final_score": 0.4810773006715621,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.48) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 33,
+      "name": "Runlong Ye",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 34,
+      "name": "Xiaoning Wang",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 35,
+      "name": "Microsoft Research",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 36,
+      "name": "Paul Denny",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 63,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "AI-assisted programming",
+        "code generation"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": "2381355363",
+      "h_index": 2,
+      "s2_citation_count": 26,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 37,
+      "name": "The University",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 38,
+      "name": "Michelle Craig",
+      "semantic_score": 0.464,
+      "avg_similarity": 0.464,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.46417766389724235,
+          "final_score": 0.46417766389724235,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 39,
+      "name": "Conversational Programmers",
+      "semantic_score": 0.459,
+      "avg_similarity": 0.459,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "conversational-programming.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+          "similarity": 0.45915249395535024,
+          "final_score": 0.45915249395535024,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 40,
+      "name": "Simon Fraser University",
+      "semantic_score": 0.459,
+      "avg_similarity": 0.459,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "conversational-programming.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+          "similarity": 0.45915249395535024,
+          "final_score": 0.45915249395535024,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 41,
+      "name": "Marian Daun",
+      "semantic_score": 0.459,
+      "avg_similarity": 0.459,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "education",
+        "requirements",
+        "tools"
+      ],
+      "top_papers": [
+        {
+          "filename": "req-eng-education.pdf",
+          "title": "A systematic literature review of requirements engineering education",
+          "similarity": 0.4592732259622886,
+          "final_score": 0.4592732259622886,
+          "year": "2022",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.46) across 1 paper(s) in education, requirements, tools",
+      "note_alignments": []
+    },
+    {
+      "rank": 42,
+      "name": "Teaching Requirements Engineering",
+      "semantic_score": 0.454,
+      "avg_similarity": 0.454,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.45) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 43,
+      "name": "Oriented Approach",
+      "semantic_score": 0.454,
+      "avg_similarity": 0.454,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "kaosAI.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+          "similarity": 0.4535354830436649,
+          "final_score": 0.4535354830436649,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.45) across 1 paper(s)",
+      "note_alignments": []
+    },
+    {
+      "rank": 44,
+      "name": "Muntasir Hoq",
+      "semantic_score": 0.442,
+      "avg_similarity": 0.442,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "3626253.3635592.pdf",
+          "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+          "similarity": 0.44172102002841906,
+          "final_score": 0.44172102002841906,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 45,
+      "name": "Bita Akram",
+      "semantic_score": 0.442,
+      "avg_similarity": 0.442,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "3626253.3635592.pdf",
+          "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+          "similarity": 0.44172102002841906,
+          "final_score": 0.44172102002841906,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 46,
+      "name": "Narges Norouzi",
+      "semantic_score": 0.442,
+      "avg_similarity": 0.442,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM",
+        "programming"
+      ],
+      "top_papers": [
+        {
+          "filename": "3626253.3635592.pdf",
+          "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+          "similarity": 0.44172102002841906,
+          "final_score": 0.44172102002841906,
+          "year": "2024",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM, programming",
+      "note_alignments": []
+    },
+    {
+      "rank": 47,
+      "name": "Weirui Peng",
+      "semantic_score": 0.436,
+      "avg_similarity": 0.436,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 48,
+      "name": "Columbia University",
+      "semantic_score": 0.436,
+      "avg_similarity": 0.436,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 49,
+      "name": "New York",
+      "semantic_score": 0.436,
+      "avg_similarity": 0.436,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [
+        "AI/LLM"
+      ],
+      "top_papers": [
+        {
+          "filename": "rope.pdf",
+          "title": "What Should We Engineer in Prompts? Training Humans in",
+          "similarity": 0.4355793444173803,
+          "final_score": 0.4355793444173803,
+          "year": "2025",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.44) across 1 paper(s) in AI/LLM",
+      "note_alignments": []
+    },
+    {
+      "rank": 50,
+      "name": "Imperial College London",
+      "semantic_score": 0.43,
+      "avg_similarity": 0.43,
+      "paper_count": 1,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "research_areas": [],
+      "top_papers": [
+        {
+          "filename": "requirementEngineeringRoadmap.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/336512.336523",
+          "similarity": 0.4303821287958784,
+          "final_score": 0.4303821287958784,
+          "year": "2026",
+          "is_priority": false
+        }
+      ],
+      "s2_author_id": null,
+      "h_index": null,
+      "s2_citation_count": null,
+      "why_relevant": "High semantic match (avg: 0.43) across 1 paper(s)",
+      "note_alignments": []
+    }
+  ]
+}

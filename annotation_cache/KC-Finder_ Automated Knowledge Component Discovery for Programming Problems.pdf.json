@@ -1,0 +1,209 @@
+{
+  "filename": "KC-Finder_ Automated Knowledge Component Discovery for Programming Problems.pdf",
+  "title": "KC-Finder: Automated Knowledge",
+  "annotations": [
+    {
+      "page": 3,
+      "text": "we also found that the discovered KCs were no more predictive of student success than random, laying the groundwork to explore how to satisfy both learning theory and predictive performance.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This is a critical research gap: current KC discovery methods that conform to learning curves fail at predictive validity. This directly motivates PhD research on combining interpretable AI with robust student modeling, particularly for CS education and debugging support systems.",
+      "importance": 10,
+      "rect": {
+        "x1": 380.53125,
+        "y1": 177.0,
+        "x2": 541.499267578125,
+        "y2": 189.0
+      },
+      "snippet_for_email": "Critically, Shi et al. (KC-Finder) report that 'the discovered KCs were no more predictive of student success than random, laying the groundwork to explore how to satisfy both learning theory and predictive performance.' This unresolved tension represents a high-priority research gap for PhD students working on AI-driven CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "This paper introduces an entirely data-driven approach for (i) discovering KCs and (ii) demonstrating KCs, using students' actual code submissions. Our system is based on two expected properties of KCs: (i) generate learning curves following the power law of practice, and (ii) are predictive of response correctness.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This describes a novel automated methodology for discovering knowledge components in programming education using deep learning, directly relevant to adaptive learning and educational technology research. The dual-criteria approach (learning curves + predictive correctness) offers a rigorous framework for CS education researchers.",
+      "importance": 9,
+      "rect": {
+        "x1": 312.814453125,
+        "y1": 337.5,
+        "x2": 528.4304809570312,
+        "y2": 349.5
+      },
+      "snippet_for_email": "According to Shi et al. (KC-Finder), 'This paper introduces an entirely data-driven approach for (i) discovering KCs and (ii) demonstrating KCs, using students' actual code submissions...based on two expected properties of KCs: (i) generate learning curves following the power law of practice, and (ii) are predictive of response correctness.' This suggests a principled, automated methodology for modeling student skill acquisition in programming courses."
+    },
+    {
+      "page": 2,
+      "text": "We propose the KC-Finder algorithm which takes as input sequence data describing students' code submissions on a series of practice problems, and that outputs: (i) a set of candidate KCs; (ii) a Q-matrix mapping these KCs to individual practice problems where they are relevant; and (iii) a detector that can estimate, for a given student attempt on a problem, confidence values describing which of the relevant KCs were demonstrated correctly",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The KC-Finder pipeline—from raw code submissions to interpretable Q-matrices and per-KC confidence scores—represents a novel educational technology methodology with clear applications to automated code review, debugging feedback, and requirements specification assessment.",
+      "importance": 9,
+      "rect": {
+        "x1": 385.119140625,
+        "y1": 609.0,
+        "x2": 514.47021484375,
+        "y2": 621.0
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) propose an algorithm that 'takes as input sequence data describing students' code submissions...and outputs: (i) a set of candidate KCs; (ii) a Q-matrix mapping these KCs to individual practice problems...and (iii) a detector that can estimate...confidence values describing which of the relevant KCs were demonstrated correctly.' This pipeline offers a replicable architecture for intelligent tutoring in programming and potentially requirements engineering education."
+    },
+    {
+      "page": 2,
+      "text": "in domains such as programming where there exists heterogeneity in viable solution paths, simply knowing which skills are relevant to a given problem is often insufficient – we also want to know when each of those individual skills is successfully demonstrated in student practice, and when it is not.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This heterogeneity problem in programming solutions is directly relevant to end-user programming research and to LLM-based code review systems, which must handle multiple valid implementations. It also frames a key challenge for automated requirements validation assessment.",
+      "importance": 9,
+      "rect": {
+        "x1": 107.255859375,
+        "y1": 143.25,
+        "x2": 498.8758850097656,
+        "y2": 155.25
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) identify that 'in domains such as programming where there exists heterogeneity in viable solution paths, simply knowing which skills are relevant to a given problem is often insufficient.' This challenge is equally pressing for end-user programming accessibility tools and LLM-based code review systems where solution diversity is high."
+    },
+    {
+      "page": 2,
+      "text": "rather than viewing success on a problem as a binary outcome (correct/incorrect), it would be helpful if a model could detect how successful a student's attempt is along the dimensions of each of the problem-relevant skills (e.g., loop correctness, iteration correctness, etc.)",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This fine-grained skill detection insight is highly relevant to software testing education and AI/LLM-based code review, where feedback granularity matters. It also aligns with metacognitive scaffolding goals of making learners aware of specific competency gaps.",
+      "importance": 8,
+      "rect": {
+        "x1": 57.75,
+        "y1": 261.0,
+        "x2": 445.97406005859375,
+        "y2": 273.0
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) argue that 'rather than viewing success on a problem as a binary outcome (correct/incorrect), it would be helpful if a model could detect how successful a student's attempt is along the dimensions of each of the problem-relevant skills.' This insight has direct implications for AI-driven code review and adaptive scaffolding systems in CS education."
+    },
+    {
+      "page": 2,
+      "text": "if a student attempts a problem that requires the use of multiple skills (e.g. conditionals, iteration, logic, etc.), it is helpful to know which of these skills they have demonstrated successfully. This can aid us (i) better understand how students struggle and learn, and (ii) adapt teaching to individual student's needs by offering personalized help and instruction.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing directly connects to adaptive learning and metacognitive scaffolding research in STEM education, and is relevant to PhD research on personalizing CS education through intelligent tutoring systems or LLM-based feedback tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 156.41400146484375,
+        "y1": 194.25,
+        "x2": 512.718017578125,
+        "y2": 206.25
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) note that knowing 'which of these skills [students] have demonstrated successfully...can aid us (i) better understand how students struggle and learn, and (ii) adapt teaching to individual student's needs by offering personalized help and instruction.' This directly motivates research into adaptive scaffolding and personalized CS education platforms."
+    },
+    {
+      "page": 2,
+      "text": "We introduce a loss function inspired by learning curve analysis to train a deep learning model whose predictions conform to idealized learning curve",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This novel loss function design—embedding learning theory directly into model training—is a methodological contribution relevant to researchers developing adaptive learning systems and educational technology grounded in cognitive science.",
+      "importance": 8,
+      "rect": {
+        "x1": 484.2890625,
+        "y1": 693.0,
+        "x2": 548.3121337890625,
+        "y2": 705.0
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) describe how they 'introduce a loss function inspired by learning curve analysis to train a deep learning model whose predictions conform to idealized learning curve.' This theory-informed deep learning design principle could be extended to other SE education domains, including requirements elicitation skill modeling."
+    },
+    {
+      "page": 3,
+      "text": "our findings suggest that the KCs discovered by our data-driven approach induce learning curves conforming to the power law of practice. The discovered KCs are sometimes (but not always) meaningful and non-obvious to domain experts.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The mixed interpretability result—KCs conforming to learning theory but not always interpretable—is an important finding for researchers designing explainable AI tools for CS education, and opens questions about the role of human expert validation.",
+      "importance": 8,
+      "rect": {
+        "x1": 122.42999267578125,
+        "y1": 143.25,
+        "x2": 513.3660278320312,
+        "y2": 155.25
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) find that 'the KCs discovered by our data-driven approach induce learning curves conforming to the power law of practice. The discovered KCs are sometimes (but not always) meaningful and non-obvious to domain experts.' This tension between statistical validity and interpretability is a critical open problem for AI in CS education research."
+    },
+    {
+      "page": 2,
+      "text": "this goal is distinct from that of predictive student modeling (i.e., knowledge tracing), which in programming tasks predicts students' binary submission correctness; instead, we are concerned with detecting more fine-grained evidence of knowledge being demonstrated during practice",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The explicit distinction between binary knowledge tracing and fine-grained KC demonstration detection positions this work as a novel methodological contribution to educational technology, with implications for formative assessment design in programming and requirements engineering courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 105.0780029296875,
+        "y1": 361.5,
+        "x2": 476.0580139160156,
+        "y2": 373.5
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) clarify that their goal 'is distinct from that of predictive student modeling (i.e., knowledge tracing)...instead, we are concerned with detecting more fine-grained evidence of knowledge being demonstrated during practice.' This finer granularity offers new possibilities for formative feedback systems in CS and SE education."
+    },
+    {
+      "page": 1,
+      "text": "Modeling new learning domains is a common task for researchers and educators which often involves identifying a set of domain-relevant skills, and determining when (e.g., in which problems) students practice each individual skill.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing is directly applicable to requirements engineering pedagogy, where mapping skills (elicitation, specification, validation) to practice problems is an open challenge for curriculum designers and educational technology researchers.",
+      "importance": 7,
+      "rect": {
+        "x1": 57.75,
+        "y1": 651.0,
+        "x2": 365.3580322265625,
+        "y2": 663.0
+      },
+      "snippet_for_email": "As Shi et al. (KC-Finder) observe, 'Modeling new learning domains is a common task for researchers and educators which often involves identifying a set of domain-relevant skills, and determining when...students practice each individual skill.' This framework is readily transferable to requirements engineering education, where skill taxonomies are underdeveloped."
+    },
+    {
+      "page": 1,
+      "text": "the benefit of such approaches is that they can alleviate the need for expert authoring (e.g., via cognitive task analysis), and can reveal skills and problem relationships that may be counter-intuitive to the domain experts (e.g., due to blind spots)",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The claim that data-driven KC discovery can surface non-obvious skill-problem relationships is a significant finding for curriculum design and has implications for how LLMs might be used to assist instructors in identifying hidden learning gaps in CS courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 101.859375,
+        "y1": 720.75,
+        "x2": 477.7594299316406,
+        "y2": 732.75
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) highlight that data-driven approaches 'can alleviate the need for expert authoring...and can reveal skills and problem relationships that may be counter-intuitive to the domain experts (e.g., due to blind spots).' This motivates LLM-assisted curriculum analysis tools as a PhD research direction."
+    },
+    {
+      "page": 1,
+      "text": "Our evaluation on data from 351 students in an introductory Java course shows that the learned KCs can generate reasonable learning curves and predict code submission correctness. At the same time, some KCs can be interpreted to identify programming skills.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Validation on real student data from an introductory programming course provides empirical grounding for the methodology, making findings generalizable and relevant to researchers designing AI tools for teaching programming and debugging in undergraduate CS courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 144.75,
+        "y1": 421.5,
+        "x2": 537.030029296875,
+        "y2": 433.5
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) validate their approach 'on data from 351 students in an introductory Java course,' showing 'the learned KCs can generate reasonable learning curves and predict code submission correctness' while 'some KCs can be interpreted to identify programming skills.' This empirical grounding makes the methodology credible for adoption in CS education research."
+    },
+    {
+      "page": 2,
+      "text": "With a defined Q-matrix, researchers and educators can leverage student modeling techniques such as knowledge tracing to assess what exact skills the student knows and doesn't know and can provide personalized problems recommendations that target the student's specific knowledge gaps",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The Q-matrix to personalized recommendation pipeline is directly relevant to adaptive learning system design for both CS education and requirements engineering pedagogy, and represents a concrete application path for PhD research in educational technology.",
+      "importance": 7,
+      "rect": {
+        "x1": 149.16796875,
+        "y1": 64.5,
+        "x2": 544.9195556640625,
+        "y2": 76.5
+      },
+      "snippet_for_email": "Shi et al. (KC-Finder) explain that 'with a defined Q-matrix, researchers and educators can leverage student modeling techniques such as knowledge tracing to assess what exact skills the student knows and doesn't know and can provide personalized problems recommendations.' This pipeline is immediately applicable to adaptive scaffolding research in SE education."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

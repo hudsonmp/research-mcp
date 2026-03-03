@@ -1,0 +1,209 @@
+{
+  "filename": "Cognitive Science - 2004 - Hmelo‐Silver - Comparing expert and novice understanding of a complex system from the.pdf",
+  "title": "Comparing expert and novice understanding",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Novices' representations focused on perceptually available, static components of the system, whereas experts integrated structural, functional, and behavioral elements.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly parallels how novice programmers focus on syntax/surface features while experts reason about system behavior and function — highly relevant to CS education research on debugging and code comprehension.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) found that 'Novices' representations focused on perceptually available, static components of the system, whereas experts integrated structural, functional, and behavioral elements.' This has direct implications for scaffolding design in programming education."
+    },
+    {
+      "page": 3,
+      "text": "Chi, DeLeeuw, Chiu, and Lavancher (1994) asked students to read a passage about the circulatory system. They found that most of the functional aspects of the system were implicit and difficult for students to infer. Only students who engaged in a large amount of self-explanation were able to make those inferences.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Self-explanation as a metacognitive strategy is directly relevant to metacognitive scaffolding in STEM education and suggests LLMs could be used to prompt self-explanation during code review or requirements validation exercises.",
+      "importance": 9,
+      "rect": {
+        "x1": 117.91513061523438,
+        "y1": 168.9193878173828,
+        "x2": 450.7774963378906,
+        "y2": 183.53855895996094
+      },
+      "snippet_for_email": "Citing Hmelo-Silver & Pfeffer (2004): 'Only students who engaged in a large amount of self-explanation were able to make those inferences' about functional system aspects — supporting LLM-driven self-explanation prompting in CS pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "Structure–Behavior–Function (SBF) theory was used as a framework for analysis... SBF seems to be a particularly promising mode of analysis for this domain because it focuses on causal understandings of the relationships among different aspects of the system.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The SBF framework offers a transferable analytical methodology for CS education researchers studying how students understand software systems, requirements, and program behavior — directly applicable to requirements engineering pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 332.5363464355469,
+        "y1": 394.27471923828125,
+        "x2": 450.7723693847656,
+        "y2": 407.5648498535156
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) demonstrate that 'Structure–Behavior–Function (SBF) theory... focuses on causal understandings of the relationships among different aspects of the system,' offering a rigorous framework adaptable to software system comprehension research."
+    },
+    {
+      "page": 2,
+      "text": "processing all the simultaneous events and interactions pose a substantial load on working memory because of the mental simulation process and rule-based inferences needed to construct a complete mental model",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This cognitive load finding is highly relevant to designing scaffolded programming and software testing education, especially when using LLMs as tutors to reduce extraneous load during debugging tasks.",
+      "importance": 8,
+      "rect": {
+        "x1": 160.48150634765625,
+        "y1": 569.9771728515625,
+        "x2": 443.5521545410156,
+        "y2": 584.5963745117188
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) identify that 'processing all the simultaneous events and interactions pose a substantial load on working memory... needed to construct a complete mental model,' motivating scaffolded LLM-assisted approaches in CS education."
+    },
+    {
+      "page": 3,
+      "text": "students tended towards very simple causal explanations of complex phenomena. When students reasoned about effects, they missed the connectedness within the system and the complex causal relationships.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This gap between novice and expert causal reasoning maps onto software testing education, where students often test surface behaviors rather than understanding deeper functional dependencies and edge cases.",
+      "importance": 8,
+      "rect": {
+        "x1": 288.4148254394531,
+        "y1": 117.11445617675781,
+        "x2": 450.77752685546875,
+        "y2": 131.73362731933594
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) found that 'students tended towards very simple causal explanations of complex phenomena... missed the connectedness within the system,' a pattern mirrored in novice software testing behaviors."
+    },
+    {
+      "page": 1,
+      "text": "representations ranged from focusing on structures with minimal understanding of behaviors and functions to representations that included behaviors and functions",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This spectrum of understanding provides a framework for adaptive learning systems that could assess student mental models in CS education and tailor LLM-generated feedback accordingly.",
+      "importance": 8,
+      "rect": {
+        "x1": 337.51971435546875,
+        "y1": 442.09515380859375,
+        "x2": 450.7784729003906,
+        "y2": 455.3852844238281
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) show that student 'representations ranged from focusing on structures with minimal understanding of behaviors and functions to representations that included behaviors and functions,' suggesting a rubric for adaptive CS education tools."
+    },
+    {
+      "page": 2,
+      "text": "Invisible, dynamic phenomena pose considerable barriers to understanding",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is highly relevant to end-user programming and accessibility research, where hidden computational processes create barriers for non-expert users trying to understand or modify system behavior.",
+      "importance": 8,
+      "rect": {
+        "x1": 285.0765686035156,
+        "y1": 544.07470703125,
+        "x2": 443.5467529296875,
+        "y2": 558.6939086914062
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) identify that 'invisible, dynamic phenomena pose considerable barriers to understanding' — directly informing end-user programming tool design and accessibility research in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Making connections among different levels of a complex system places added demands on working memory. This is particularly true because many systems are characterized by complex causality; in other words, there may be many intermediate steps that intervene between cause and effect",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This cognitive constraint directly motivates worked examples and scaffolding approaches in programming education, particularly for teaching debugging and software testing where causal chains between bug and failure can be long.",
+      "importance": 8,
+      "rect": {
+        "x1": 112.43113708496094,
+        "y1": 608.8308715820312,
+        "x2": 443.5543518066406,
+        "y2": 623.4500732421875
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) explain that 'making connections among different levels of a complex system places added demands on working memory... many intermediate steps that intervene between cause and effect,' justifying scaffolded worked examples in debugging pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "Making sense of a complex system is a difficult task because it requires one to think abstractly and often challenges current beliefs regarding phenomena.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing is directly applicable to requirements engineering education, where students must reason abstractly about system behaviors and stakeholder needs rather than concrete implementations.",
+      "importance": 7,
+      "rect": {
+        "x1": 279.9407653808594,
+        "y1": 334.4991760253906,
+        "x2": 366.05743408203125,
+        "y2": 347.789306640625
+      },
+      "snippet_for_email": "As Hmelo-Silver & Pfeffer (2004) note, 'Making sense of a complex system is a difficult task because it requires one to think abstractly and often challenges current beliefs regarding phenomena' — a challenge central to teaching requirements elicitation."
+    },
+    {
+      "page": 1,
+      "text": "complex systems may also have emergent properties that may not be fully predictable from the behavior of individual components",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Emergent system properties are a core challenge in both requirements engineering (capturing non-obvious system behaviors) and software testing education (testing for unexpected interactions), making this a relevant theoretical anchor.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) note that 'complex systems may also have emergent properties that may not be fully predictable from the behavior of individual components,' a key challenge addressed in requirements validation pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "this study suggests that the SBF framework can be one useful formalism for understanding complex systems",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The paper presents SBF as a promising but preliminary formalism, opening research opportunities for PhD students to apply and validate SBF-based pedagogical frameworks in CS education and software engineering contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 42.58689880371094,
+        "y1": 489.91558837890625,
+        "x2": 379.8655700683594,
+        "y2": 503.2057189941406
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) conclude that 'the SBF framework can be one useful formalism for understanding complex systems,' leaving open significant opportunities for its application in CS education research."
+    },
+    {
+      "page": 1,
+      "text": "The study included participants from middle school children to preservice teachers to aquarium experts. Individual interviews were conducted to elicit participants' mental models of aquaria. Their verbal responses and pictorial representations were analyzed using an SBF-based coding scheme.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The multi-expertise-level interview methodology and coding scheme offer a transferable research design for studying how CS students at different levels (novice, intermediate, expert) represent software system requirements and behaviors.",
+      "importance": 7,
+      "rect": {
+        "x1": 265.3148193359375,
+        "y1": 406.2298278808594,
+        "x2": 450.7784729003906,
+        "y2": 419.51995849609375
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) employed a cross-expertise interview methodology 'from middle school children to preservice teachers to aquarium experts,' providing a replicable design for CS education studies of programming expertise development."
+    },
+    {
+      "page": 2,
+      "text": "one needs to envision how genes, individuals, populations, and species interrelate... The levels are interdependent with each other.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Multi-level interdependence reasoning is a core skill in software architecture and requirements engineering; this passage supports using SBF-style frameworks to teach students to reason across abstraction levels in software systems.",
+      "importance": 6,
+      "rect": {
+        "x1": 398.4266357421875,
+        "y1": 375.70867919921875,
+        "x2": 443.5444641113281,
+        "y2": 390.3278503417969
+      },
+      "snippet_for_email": "Hmelo-Silver & Pfeffer (2004) describe how understanding requires envisioning multi-level interdependencies — a direct analog to software architecture comprehension that researchers in CS education could leverage."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 6,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

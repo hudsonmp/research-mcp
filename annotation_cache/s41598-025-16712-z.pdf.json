@@ -1,0 +1,194 @@
+{
+  "filename": "s41598-025-16712-z.pdf",
+  "title": "AI literacy predicts computational",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "participant bias—empirical studies focus mainly on university students or teachers, leaving upper‑secondary learners, especially those in smaller cities, under‑examined; (b) conceptual isolation—AI literacy and CT are typically investigated separately, with little modelling of their interaction",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a clear research gap relevant to CS education researchers and PhD students: the lack of integrated models connecting AI literacy and computational thinking for non-university populations, opening opportunities for novel educational interventions.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Guan et al. (2025) identify that 'empirical studies focus mainly on university students or teachers, leaving upper-secondary learners...under-examined' and that 'AI literacy and CT are typically investigated separately, with little modelling of their interaction.' This gap presents a strong PhD research opportunity in CS education."
+    },
+    {
+      "page": 1,
+      "text": "artificial intelligence literacy is moderately positively correlated with some dimensions of computational thinking. This study provides empirical support for the rational planning of AI courses in the basic education stage, strengthening the cultivation of students' computational thinking and optimizing teaching practice.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly supports research on AI/LLMs in CS education by demonstrating empirical links between AI literacy and computational thinking, relevant for designing AI-integrated curricula at secondary and tertiary levels.",
+      "importance": 8,
+      "rect": {
+        "x1": 420.3156433105469,
+        "y1": 409.40399169921875,
+        "x2": 539.5386962890625,
+        "y2": 420.1319885253906
+      },
+      "snippet_for_email": "According to Guan et al. (2025), 'artificial intelligence literacy is moderately positively correlated with some dimensions of computational thinking,' providing empirical support for AI course planning in basic education. This suggests structured AI literacy instruction may scaffold computational thinking development."
+    },
+    {
+      "page": 2,
+      "text": "using CFA‑validated three‑factor AI‑literacy and five‑factor CT scales, and specifies a 3 × 5 SEM with a Common Latent Factor to provide theoretical support and practical guidance for AI education and the cultivation of computational thinking",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The 3×5 SEM methodology with CFA validation represents a rigorous novel approach to measuring multi-dimensional AI literacy and CT interactions, offering a replicable framework for CS education and educational technology researchers.",
+      "importance": 8,
+      "rect": {
+        "x1": 336.7676696777344,
+        "y1": 288.1408996582031,
+        "x2": 556.2039794921875,
+        "y2": 300.2818908691406
+      },
+      "snippet_for_email": "Guan et al. (2025) employ 'CFA-validated three-factor AI-literacy and five-factor CT scales' within 'a 3×5 SEM with a Common Latent Factor,' offering a methodologically rigorous framework that could be adapted for assessing AI/LLM-mediated learning outcomes in CS education research."
+    },
+    {
+      "page": 2,
+      "text": "AI literacy equips learners to understand and use intelligent technologies, while computational thinking (CT) underpins algorithmic problem‑solving. A closer review, however, reveals four persistent gaps",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This summary of the literature identifies the precise intersection of AI literacy and CT that is under-theorized, creating a rich area for PhD dissertation topics in CS education and software engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 516.3993530273438,
+        "y1": 178.140869140625,
+        "x2": 556.2145385742188,
+        "y2": 190.28187561035156
+      },
+      "snippet_for_email": "Guan et al. (2025) establish that while 'AI literacy equips learners to understand and use intelligent technologies' and 'CT underpins algorithmic problem-solving,' four persistent gaps remain in the literature—presenting well-scoped PhD research opportunities in CS and software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "parental education and daily use of AI tools significantly affect students' AI knowledge and skills, while factors such as gender and family location have different degrees of positive or negative effects on creativity, algorithmic thinking, and critical thinking.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Daily AI tool use influencing algorithmic thinking is directly relevant to research on end-user programming, accessibility, and how informal AI interactions scaffold CS competencies.",
+      "importance": 7,
+      "rect": {
+        "x1": 174.25648498535156,
+        "y1": 387.40399169921875,
+        "x2": 396.39996337890625,
+        "y2": 398.1319885253906
+      },
+      "snippet_for_email": "Guan et al. (2025) found that 'daily use of AI tools significantly affect students' AI knowledge and skills,' while gender and location differentially affect algorithmic and critical thinking. This has implications for equitable AI literacy and end-user programming education design."
+    },
+    {
+      "page": 2,
+      "text": "measurement and methodological limits—many instruments rely only on EFA, without follow-up CFA or SEM validation and rarely address common-method variance",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Highlights a methodological gap in educational technology research, directly relevant to researchers developing novel assessment methodologies for AI literacy and computational thinking in STEM education.",
+      "importance": 7,
+      "rect": {
+        "x1": 374.9930419921875,
+        "y1": 228.140869140625,
+        "x2": 425.91412353515625,
+        "y2": 240.28187561035156
+      },
+      "snippet_for_email": "Guan et al. (2025) note that 'many instruments rely only on EFA, without follow-up CFA or SEM validation and rarely address common-method variance,' pointing to a critical methodological weakness in current AI literacy and CT assessment that future research must address."
+    },
+    {
+      "page": 2,
+      "text": "Wing (2006) proposed the concept of computational thinking for the first time, and defined it as the application of computer science principles to problem-solving. Computational thinking covers core competencies such as problem solving, algorithmic thinking, abstract modelling",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Grounding CT in Wing's foundational definition is directly relevant to software testing education, requirements engineering pedagogy, and programming instruction, all of which rely on algorithmic thinking and abstract modelling.",
+      "importance": 7,
+      "rect": {
+        "x1": 271.4060974121094,
+        "y1": 108.140869140625,
+        "x2": 556.252685546875,
+        "y2": 120.28186798095703
+      },
+      "snippet_for_email": "Guan et al. (2025) ground their study in Wing's (2006) definition that computational thinking covers 'problem solving, algorithmic thinking, abstract modelling,' competencies directly mapped to requirements engineering and software testing education—domains where structured CT instruction can have high impact."
+    },
+    {
+      "page": 2,
+      "text": "contextual variables such as family background and AI‑tool use are rarely incorporated.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap signals an opportunity for researchers in educational technology and end-user programming to study how socioeconomic and environmental contexts mediate AI literacy and computational thinking development.",
+      "importance": 6,
+      "rect": {
+        "x1": 216.81329345703125,
+        "y1": 248.140869140625,
+        "x2": 505.5188903808594,
+        "y2": 260.2818603515625
+      },
+      "snippet_for_email": "According to Guan et al. (2025), 'contextual variables such as family background and AI-tool use are rarely incorporated' in existing AI literacy and CT research, suggesting that future studies on adaptive learning and accessibility in CS education should account for these variables."
+    },
+    {
+      "page": 1,
+      "text": "Xu (2021) conducted a systematic evaluation of 63 AI-STEM empirical studies from 2011 to 2021, pointing out that AI can be applied in diverse ways in STEM education and shows great potential in terms of information, media, and environment",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This reference to a systematic review of AI-STEM studies provides direct grounding for researchers working on AI/LLMs in CS and STEM education, confirming the broad evidence base for AI's role in educational contexts.",
+      "importance": 6,
+      "rect": {
+        "x1": 469.1508483886719,
+        "y1": 575.5748901367188,
+        "x2": 556.2529296875,
+        "y2": 587.7158813476562
+      },
+      "snippet_for_email": "Guan et al. (2025) cite that AI 'shows great potential in terms of information, media, and environment' across 63 AI-STEM empirical studies, contextualizing the growing evidence base for AI tools—including LLMs—as pedagogical instruments in CS and STEM education."
+    },
+    {
+      "page": 2,
+      "text": "the promotion of computational thinking education in China started late, mainly focusing on the stage of higher education, and research at the basic education level remains in its infancy",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap in CT education at the K-12 level has direct implications for CS education researchers exploring how to extend LLM-assisted programming tools, scaffolding, and adaptive learning to earlier educational stages.",
+      "importance": 6,
+      "rect": {
+        "x1": 155.90550231933594,
+        "y1": 168.140869140625,
+        "x2": 445.4579772949219,
+        "y2": 180.28187561035156
+      },
+      "snippet_for_email": "Guan et al. (2025) observe that 'research at the basic education level remains in its infancy' for computational thinking, identifying an underexplored space where AI-assisted pedagogies, including LLM-based coding tools and metacognitive scaffolding, could make significant contributions."
+    },
+    {
+      "page": 2,
+      "text": "Constructivist Learning Theory holds that the acquisition of knowledge is mainly achieved by the individual as a learner in a specific economic, social and cultural context",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Constructivist theory underpins scaffolding and worked-example methodologies in educational technology; this theoretical foundation aligns with metacognitive scaffolding research in STEM and CS education.",
+      "importance": 5,
+      "rect": {
+        "x1": 155.90550231933594,
+        "y1": 440.1408996582031,
+        "x2": 444.2537841796875,
+        "y2": 452.2818908691406
+      },
+      "snippet_for_email": "Guan et al. (2025) anchor their framework in Constructivist Learning Theory, noting that 'the acquisition of knowledge is mainly achieved by the individual as a learner in a specific economic, social and cultural context,' supporting the theoretical basis for scaffolded and context-sensitive AI literacy instruction."
+    },
+    {
+      "page": 1,
+      "text": "Relmasira et al.'s (2023) experimental study in Indonesia showed that classroom interventions based on AI literacy models were effective in promoting students' understanding of AI",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Evidence that structured AI literacy interventions improve understanding supports the design of LLM-based pedagogical tools and requirement engineering curricula that integrate AI concepts explicitly.",
+      "importance": 5,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Guan et al. (2025) reference experimental evidence that 'classroom interventions based on AI literacy models were effective in promoting students' understanding of AI,' lending support to designing structured, intervention-based pedagogies for LLM-assisted CS and requirements engineering courses."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 5,
+    "FUTURE_WORK": 0
+  }
+}

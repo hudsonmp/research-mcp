@@ -1,0 +1,209 @@
+{
+  "filename": "hypocompass.pdf",
+  "title": "arXiv:2310.05292v1  [cs.HC]  8 Oct 2023",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "HypoCompass is an interactive, LLM-augmented intelligent tutoring system that explicitly trains students in hypothesis construction, i.e., forming hypotheses about the source of error — a major roadblock to students' debugging success",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly addresses AI/LLMs in CS education by presenting a novel ITS that uses LLMs to scaffold a specific, underexplored debugging sub-skill. Highly relevant to researchers studying LLM-based programming tutors and software testing education.",
+      "importance": 10,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Ma et al. (2023) describe HypoCompass as 'an interactive, LLM-augmented intelligent tutoring system that explicitly trains students in hypothesis construction, i.e., forming hypotheses about the source of error — a major roadblock to students' debugging success.' This suggests a tractable LLM-based approach to teaching a neglected but critical debugging competency."
+    },
+    {
+      "page": 2,
+      "text": "we adopt the teachable agent framework: we have the LLM-agent play the role of students who wrote diverse buggy solutions to a given programming problem, such that human novices (i.e., system users) act as Teaching Assistants (TAs) to guide the LLM-agent through the debugging process.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The learning-by-teaching design using LLM agents as simulated students is a novel methodological contribution relevant to adaptive learning, scaffolding, and metacognitive scaffolding research in STEM education. This framework could be adapted beyond debugging.",
+      "importance": 10,
+      "rect": {
+        "x1": 547.4515991210938,
+        "y1": 382.7724914550781,
+        "x2": 558.2027587890625,
+        "y2": 391.7880554199219
+      },
+      "snippet_for_email": "In HypoCompass, Ma et al. (2023) 'adopt the teachable agent framework: we have the LLM-agent play the role of students who wrote diverse buggy solutions...such that human novices act as Teaching Assistants (TAs) to guide the LLM-agent through the debugging process.' This methodology offers a transferable scaffold for metacognitive skill-building in CS education."
+    },
+    {
+      "page": 1,
+      "text": "In a pre-to-post test setup, 10 novices improved their performances by 17%, with a reduced completion time of 13%.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Provides empirical evidence that LLM-augmented tutoring systems can produce measurable learning gains in debugging, directly supporting research on LLMs in CS education and educational technology effectiveness.",
+      "importance": 9,
+      "rect": {
+        "x1": 369.6053771972656,
+        "y1": 680.988037109375,
+        "x2": 558.369140625,
+        "y2": 689.8643188476562
+      },
+      "snippet_for_email": "Ma et al. (2023) report that 'in a pre-to-post test setup, 10 novices improved their performances by 17%, with a reduced completion time of 13%,' offering early empirical validation for LLM-based intelligent tutoring in CS1 debugging contexts."
+    },
+    {
+      "page": 2,
+      "text": "The tension between the human-LLM co-programming popularity and the risk associated with overreliance gives rise to the necessity of training developers in debugging, testing, and reviewing code skills.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Directly frames the motivation for research at the intersection of AI/LLMs in CS education and software testing education, and links to the broader challenge of code review skills in an LLM-augmented development environment.",
+      "importance": 9,
+      "rect": {
+        "x1": 200.0323944091797,
+        "y1": 437.5374450683594,
+        "x2": 294.0412902832031,
+        "y2": 446.59307861328125
+      },
+      "snippet_for_email": "Ma et al. (2023) argue that 'the tension between the human-LLM co-programming popularity and the risk associated with overreliance gives rise to the necessity of training developers in debugging, testing, and reviewing code skills.' This framing strongly justifies research into LLM-aware CS pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "HypoCompass relies on LLMs for generating rich training materials guided by learning principles and presents them in a learning-by-teaching environment, where LLMs act as students who write bugs and attempt to fix them, and human novices focus on debugging in the role of a Teaching Assistant.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Describes the core pedagogical architecture combining LLM-generated content with role-reversal learning, a novel approach at the intersection of metacognitive scaffolding and adaptive learning relevant to multiple research interests.",
+      "importance": 9,
+      "rect": {
+        "x1": 470.1659851074219,
+        "y1": 604.1504516601562,
+        "x2": 558.2017822265625,
+        "y2": 613.1927490234375
+      },
+      "snippet_for_email": "Ma et al. (2023) describe how 'HypoCompass relies on LLMs for generating rich training materials guided by learning principles...where LLMs act as students who write bugs...and human novices focus on debugging in the role of a Teaching Assistant,' a design pattern with broad implications for metacognitive scaffolding in STEM education."
+    },
+    {
+      "page": 2,
+      "text": "Can we train students to better debug code written by themselves and their AI pair programmers, by providing explicit and scaffolded debugging instructions with minimal costs to instructor time?",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Poses the central research question bridging LLMs in CS education, scaffolded instruction methodology, and the practical constraint of instructor scalability — a question highly generative for PhD-level research proposals.",
+      "importance": 9,
+      "rect": {
+        "x1": 194.57699584960938,
+        "y1": 610.79296875,
+        "x2": 294.0429382324219,
+        "y2": 619.7727661132812
+      },
+      "snippet_for_email": "Ma et al. (2023) pose the driving question: 'Can we train students to better debug code written by themselves and their AI pair programmers, by providing explicit and scaffolded debugging instructions with minimal costs to instructor time?' — a question with direct implications for scalable, LLM-assisted CS pedagogy research."
+    },
+    {
+      "page": 2,
+      "text": "Despite the importance of debugging, in practice, there is still a lack of explicit debugging instruction at schools. In an interview conducted by Perscheid et al., none of the professional developers recalled receiving formal instructions on debugging.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a well-documented but persistent gap in software engineering education — the absence of formal debugging pedagogy — motivating both CS education research and software testing education initiatives.",
+      "importance": 8,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 481.46636962890625,
+        "x2": 294.0440673828125,
+        "y2": 490.3968505859375
+      },
+      "snippet_for_email": "Ma et al. (2023) highlight a critical gap: 'Despite the importance of debugging, in practice, there is still a lack of explicit debugging instruction at schools...none of the professional developers recalled receiving formal instructions on debugging.' This gap represents a ripe area for PhD-level investigation in CS and SE education."
+    },
+    {
+      "page": 2,
+      "text": "Educators express particular concern about novice students falling prey to these confirmation biases since they are less prepared to critically assess the generated code.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Points to an open problem in end-user programming and CS education: novices lack metacognitive strategies to critically evaluate LLM output, suggesting rich opportunities for scaffolding and requirement validation pedagogy research.",
+      "importance": 8,
+      "rect": {
+        "x1": 257.67181396484375,
+        "y1": 404.73077392578125,
+        "x2": 294.0479431152344,
+        "y2": 413.69268798828125
+      },
+      "snippet_for_email": "Ma et al. (2023) note that 'educators express particular concern about novice students falling prey to these confirmation biases since they are less prepared to critically assess the generated code,' highlighting a metacognitive scaffolding challenge especially relevant to novice and end-user programming researchers."
+    },
+    {
+      "page": 2,
+      "text": "LLMs can easily generate large amounts of text including test cases, bugs, bug explanations and hints, with reasonable performance if carefully prompted. Therefore, it is possible to automate the creation of tailored instructional materials, thereby providing deliberate debugging practice while requiring minimal instructor effort.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Demonstrates a practical LLM-based pipeline for generating software testing educational content at scale, directly relevant to software testing education and novel methodologies in educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 391.5229187011719,
+        "y1": 174.6580352783203,
+        "x2": 558.2050170898438,
+        "y2": 183.53433227539062
+      },
+      "snippet_for_email": "Ma et al. (2023) show that 'LLMs can easily generate large amounts of text including test cases, bugs, bug explanations and hints...it is possible to automate the creation of tailored instructional materials, thereby providing deliberate debugging practice while requiring minimal instructor effort,' pointing toward scalable, LLM-driven CS curricula."
+    },
+    {
+      "page": 2,
+      "text": "it remains challenging to develop an effective and engaging learning environment where we can take advantage of LLMs without hindering student learning.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Articulates a foundational open problem for researchers designing LLM-based educational tools: balancing LLM capability with pedagogical safety and engagement, relevant to all listed research interests.",
+      "importance": 8,
+      "rect": {
+        "x1": 376.60821533203125,
+        "y1": 240.3467559814453,
+        "x2": 558.2022705078125,
+        "y2": 249.30868530273438
+      },
+      "snippet_for_email": "Ma et al. (2023) acknowledge that 'it remains challenging to develop an effective and engaging learning environment where we can take advantage of LLMs without hindering student learning,' framing a key open problem for PhD research in AI-augmented CS education."
+    },
+    {
+      "page": 2,
+      "text": "Several factors contribute to the limited teaching of debugging (especially in CS1, the introductory Computer Science classes), such as a shortage of time and resources to create tailored debugging materials and assessments.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a scalability problem in CS education that motivates LLM-based automation of instructional material generation, a key research direction for educational technology and adaptive learning researchers.",
+      "importance": 7,
+      "rect": {
+        "x1": 267.8012390136719,
+        "y1": 514.3468017578125,
+        "x2": 294.0407409667969,
+        "y2": 523.272705078125
+      },
+      "snippet_for_email": "Ma et al. (2023) attribute limited debugging instruction to 'a shortage of time and resources to create tailored debugging materials and assessments,' motivating LLM-driven automation of pedagogical content — a promising direction for edtech research."
+    },
+    {
+      "page": 1,
+      "text": "students need to first compile a test suite for auto-grading, then assist multiple LLM-simulated student agents in an Office Hour Queue. Each LLM-agent acts as a novice seeking help with a buggy solution.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The test suite compilation step embeds software testing education within the debugging tutor, while the office-hours simulation models authentic software engineering workflows — relevant to both testing education and requirement elicitation pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "In HypoCompass, Ma et al. (2023) have 'students...first compile a test suite for auto-grading, then assist multiple LLM-simulated student agents in an Office Hour Queue,' embedding authentic test-case design practice within a scalable, LLM-driven tutoring environment."
+    },
+    {
+      "page": 2,
+      "text": "Even GPT-4, the most advanced LLM to date, still makes mistakes 17% of the time in coding tasks for introductory and intermediate programming courses.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Quantifies the reliability gap of current LLMs in CS education contexts, establishing empirical grounding for why debugging and critical code review skills remain essential — directly relevant to AI/LLMs in CS education research.",
+      "importance": 7,
+      "rect": {
+        "x1": 179.57839965820312,
+        "y1": 328.0728454589844,
+        "x2": 294.0454406738281,
+        "y2": 336.96270751953125
+      },
+      "snippet_for_email": "Ma et al. (2023) report that 'even GPT-4, the most advanced LLM to date, still makes mistakes 17% of the time in coding tasks for introductory and intermediate programming courses,' underscoring the continued importance of human debugging competency alongside AI tools."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 0
+  }
+}

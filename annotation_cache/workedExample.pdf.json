@@ -1,0 +1,209 @@
+{
+  "filename": "workedExample.pdf",
+  "title": "An Experimental Evaluation of Worked Example Strategies",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "students working through faded worked examples significantly performed better on the algorithmic performance compared to students working through traditional worked examples. Although there was no significant difference found on the level of cognitive load between groups, faded worked examples were found to be a better approach in terms of instructional efficiency",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This central finding directly supports scaffolding research in CS education, showing faded worked examples improve algorithmic performance — highly relevant to designing LLM-based tutoring systems that gradually reduce hints and scaffolding for programming learners.",
+      "importance": 10,
+      "rect": {
+        "x1": 64.62694549560547,
+        "y1": 285.5248107910156,
+        "x2": 392.5972595214844,
+        "y2": 298.3213195800781
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) report that 'students working through faded worked examples significantly performed better on the algorithmic performance compared to students working through traditional worked examples... faded worked examples were found to be a better approach in terms of instructional efficiency.' This has direct implications for adaptive scaffolding design in CS education tools."
+    },
+    {
+      "page": 2,
+      "text": "fading technique, which incrementally omits steps from the solution, requiring learners to complete increasingly larger portions independently. These are referred to as faded worked examples. For instance, a student might first examine a complete algorithm for calculating a rectangle's perimeter, then solve a similar problem where one or two steps are omitted",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The fading methodology described here maps directly onto how LLM-based coding tutors could be designed — progressively withholding solution steps to build learner autonomy, a key consideration for AI-assisted programming instruction and metacognitive scaffolding research.",
+      "importance": 9,
+      "rect": {
+        "x1": 46.70069885253906,
+        "y1": 367.9786376953125,
+        "x2": 354.865478515625,
+        "y2": 380.775146484375
+      },
+      "snippet_for_email": "In their 2025 study, Tepgeç & Demiraslan Çevik describe a 'fading technique, which incrementally omits steps from the solution, requiring learners to complete increasingly larger portions independently.' This pedagogical structure offers a compelling blueprint for LLM-driven adaptive programming tutors."
+    },
+    {
+      "page": 2,
+      "text": "most prior research has emphasized learning gains while neglecting instructional efficiency—the balance between performance outcomes and mental effort. Especially in cognitively demanding domains like programming, the cost of learning is just as important as the outcome.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap is highly actionable for PhD researchers: evaluating AI/LLM tutoring tools not just by learning outcomes but by instructional efficiency (performance-to-effort ratio) is an underexplored dimension in CS education research.",
+      "importance": 9,
+      "rect": {
+        "x1": 99.46275329589844,
+        "y1": 511.9786376953125,
+        "x2": 337.3996887207031,
+        "y2": 524.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) identify that 'most prior research has emphasized learning gains while neglecting instructional efficiency—the balance between performance outcomes and mental effort.' This opens a clear PhD research direction for evaluating LLM-based tutors on efficiency, not just effectiveness."
+    },
+    {
+      "page": 3,
+      "text": "earlier research has predominantly utilized paper-based or simplified digital environments. In contrast, contemporary learners engage with dynamic web-based platforms that incorporate design features such as subgoal labeling, color coding, and instructional annotations. The effectiveness of worked example strategies in these enriched environments remains underexplored",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap directly motivates research into LLM-powered, feature-rich web-based learning environments for programming, and suggests that prior worked example findings may not generalize to modern AI-augmented educational technology platforms.",
+      "importance": 9,
+      "rect": {
+        "x1": 368.34283447265625,
+        "y1": 67.97864532470703,
+        "x2": 394.9808044433594,
+        "y2": 80.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) note that 'the effectiveness of worked example strategies in these enriched environments remains underexplored,' as 'earlier research has predominantly utilized paper-based or simplified digital environments.' This creates a compelling research opening for LLM-integrated CS education platforms."
+    },
+    {
+      "page": 2,
+      "text": "limited focus on algorithm instruction specifically, despite its foundational role in programming education. Although algorithms are often introduced early via pseudo-code or flowcharts, few studies have evaluated which worked example format best supports the development of algorithmic thinking",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Algorithmic thinking is a prerequisite for both software testing and requirements engineering; this gap signals opportunity for PhD research combining worked example strategies with algorithm education in richer, AI-augmented environments.",
+      "importance": 8,
+      "rect": {
+        "x1": 196.7611846923828,
+        "y1": 559.9786376953125,
+        "x2": 394.9025573730469,
+        "y2": 572.775146484375
+      },
+      "snippet_for_email": "The authors highlight a 'limited focus on algorithm instruction specifically, despite its foundational role in programming education... few studies have evaluated which worked example format best supports the development of algorithmic thinking' (Tepgeç & Demiraslan Çevik, 2025). This gap is ripe for doctoral investigation."
+    },
+    {
+      "page": 3,
+      "text": "Many programming errors stem not from syntax mistakes but from failures in planning or structuring algorithms before implementation.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This insight bridges programming education with requirements engineering pedagogy and software testing education — errors in planning parallel failures in requirements elicitation and test case design, suggesting instructional interventions should target pre-implementation reasoning.",
+      "importance": 8,
+      "rect": {
+        "x1": 133.8354949951172,
+        "y1": 55.97864532470703,
+        "x2": 394.9752502441406,
+        "y2": 68.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) argue that 'many programming errors stem not from syntax mistakes but from failures in planning or structuring algorithms before implementation.' This finding has direct implications for requirements engineering education and software testing pedagogy research."
+    },
+    {
+      "page": 2,
+      "text": "superficial learning strategies such as trial-and-error or code-copying behaviors, which undermine conceptual understanding",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Code-copying behavior is especially critical in the LLM era where students can generate code via ChatGPT; this passage motivates research into scaffolded AI interactions that prevent shallow learning and promote genuine programming comprehension.",
+      "importance": 8,
+      "rect": {
+        "x1": 195.0366973876953,
+        "y1": 175.9786376953125,
+        "x2": 394.91094970703125,
+        "y2": 188.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) warn against 'superficial learning strategies such as trial-and-error or code-copying behaviors, which undermine conceptual understanding.' In the LLM era, this concern extends directly to AI-generated code use in CS education — a critical research area."
+    },
+    {
+      "page": 2,
+      "text": "fading progression facilitates the transition from guided observation to autonomous problem solving",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This principle of guided-to-autonomous progression is foundational for end-user programming accessibility research and for LLM tutor design where the AI should adaptively reduce its assistance as learner competency grows.",
+      "importance": 8,
+      "rect": {
+        "x1": 46.70069885253906,
+        "y1": 427.9786376953125,
+        "x2": 355.78607177734375,
+        "y2": 440.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) demonstrate that 'fading progression facilitates the transition from guided observation to autonomous problem solving' — a principle directly applicable to designing accessible end-user programming tools and adaptive LLM-based code tutors."
+    },
+    {
+      "page": 1,
+      "text": "research compares faded worked examples against traditional worked examples in a specifically developed web-based learning environment. Programming performances of students and perceived cognitive load levels were measured to assess the instructional efficiency of each approach.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The dual-metric evaluation framework (performance + cognitive load = instructional efficiency) provides a replicable methodology for PhD researchers assessing AI tutoring tools, adaptive learning systems, or novel pedagogies in software engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 251.52999877929688,
+        "y1": 239.52481079101562,
+        "x2": 332.6124267578125,
+        "y2": 252.32131958007812
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) measure both 'programming performances of students and perceived cognitive load levels to assess the instructional efficiency of each approach' in a custom web-based environment — a rigorous dual-metric methodology adaptable for evaluating LLM-based CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "programming requires the simultaneous acquisition of abstract syntactic rules and logical reasoning skills. Moreover, the process of transforming real-world problems into algorithmic procedures introduces an additional cognitive effort",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This characterization of programming's cognitive demands is directly relevant to both requirements engineering pedagogy (transforming real-world problems into specifications) and to designing AI tutors that address the dual challenge of syntax and logical reasoning.",
+      "importance": 7,
+      "rect": {
+        "x1": 83.55095672607422,
+        "y1": 463.978515625,
+        "x2": 387.85296630859375,
+        "y2": 476.7750244140625
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) note that 'programming requires the simultaneous acquisition of abstract syntactic rules and logical reasoning skills... the process of transforming real-world problems into algorithmic procedures introduces an additional cognitive effort.' This framing is highly pertinent to requirements engineering education research."
+    },
+    {
+      "page": 2,
+      "text": "they frequently experience cognitive overload—struggling to grasp control structures, understand variable interactions, and comprehend program flow within the constraints of working memory",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This identifies the specific cognitive bottlenecks in programming education that adaptive learning systems and LLM-based tutors must address, making it relevant to both educational technology design and metacognitive scaffolding research in STEM.",
+      "importance": 7,
+      "rect": {
+        "x1": 290.9429016113281,
+        "y1": 79.97864532470703,
+        "x2": 394.9136657714844,
+        "y2": 92.775146484375
+      },
+      "snippet_for_email": "The authors observe that novice programmers 'frequently experience cognitive overload—struggling to grasp control structures, understand variable interactions, and comprehend program flow within the constraints of working memory' (Tepgeç & Demiraslan Çevik, 2025). This motivates intelligent scaffolding systems that manage cognitive load dynamically."
+    },
+    {
+      "page": 3,
+      "text": "study is situated within a fully functional, web-based instructional system that integrates proven CLT-aligned design principles",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The web-based platform design methodology is directly transferable to LLM-integrated educational systems; understanding how CLT-aligned design principles are implemented in software offers a methodological template for educational technology researchers.",
+      "importance": 7,
+      "rect": {
+        "x1": 299.8070373535156,
+        "y1": 187.9786376953125,
+        "x2": 394.9760437011719,
+        "y2": 200.775146484375
+      },
+      "snippet_for_email": "Notably, Tepgeç & Demiraslan Çevik (2025) situate their study 'within a fully functional, web-based instructional system that integrates proven CLT-aligned design principles,' offering a methodological model for building and evaluating AI-enhanced programming education platforms."
+    },
+    {
+      "page": 2,
+      "text": "Cognitive Load Theory (CLT) offers a robust framework for diagnosing and addressing these instructional challenges. According to CLT, the effectiveness of instructional design hinges on managing three types of cognitive load: intrinsic load (task complexity), extraneous load (inefficiencies in presentation), and germane load (effort toward learning).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "CLT's three-load framework is essential for designing metacognitive scaffolding in STEM education and for evaluating how LLM tutors should meter the complexity and presentation of programming feedback and code review hints.",
+      "importance": 7,
+      "rect": {
+        "x1": 58.039398193359375,
+        "y1": 211.9786376953125,
+        "x2": 389.3642272949219,
+        "y2": 224.775146484375
+      },
+      "snippet_for_email": "Tepgeç & Demiraslan Çevik (2025) employ Cognitive Load Theory, noting that 'the effectiveness of instructional design hinges on managing three types of cognitive load: intrinsic load, extraneous load, and germane load.' This framework is directly applicable to designing metacognitive scaffolding in AI-assisted programming courses."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

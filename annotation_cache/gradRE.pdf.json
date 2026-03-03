@@ -1,0 +1,194 @@
+{
+  "filename": "gradRE.pdf",
+  "title": "Can Graduating Students Design Software Systems?",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "this paper will show that this goal is not being met: many students are either unable, or do not properly understand what it means to design a software system. We provide evidence for this finding, offer some explanations why this might be so, and suggest ways that these shortcomings might be addressed.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This central finding directly implicates requirements engineering pedagogy and software engineering education, highlighting a persistent gap that PhD researchers could investigate through novel instructional interventions including AI-assisted design scaffolding.",
+      "importance": 9,
+      "rect": {
+        "x1": 79.56631469726562,
+        "y1": 535.4617919921875,
+        "x2": 292.90325927734375,
+        "y2": 544.4277954101562
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) found that 'many students are either unable, or do not properly understand what it means to design a software system,' suggesting significant room for pedagogical intervention in software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "there is far less available on design. Although we recognize that many other approaches such as Agile Methodologies are now being used to teach software design, recent work by McCracken [6] highlights the poor correspondence between traditional techniques and the cognitive thought processes required when developing software.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The identified gap between traditional teaching techniques and actual cognitive processes in software design is a clear research opportunity for PhD students exploring AI-assisted or adaptive learning approaches in software engineering education.",
+      "importance": 9,
+      "rect": {
+        "x1": 316.81201171875,
+        "y1": 441.3747863769531,
+        "x2": 555.9174194335938,
+        "y2": 450.3407897949219
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) identify a research gap, noting 'poor correspondence between traditional techniques and the cognitive thought processes required when developing software,' motivating novel pedagogical approaches including AI-based scaffolding."
+    },
+    {
+      "page": 1,
+      "text": "a fundamental goal of undergraduate computer science programs is that graduates be able to design software systems. This paper will show that this goal is not being met",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This direct challenge to undergraduate CS program outcomes is a compelling motivation for PhD research into improved software engineering and requirements engineering curricula, including technology-enhanced learning approaches.",
+      "importance": 9,
+      "rect": {
+        "x1": 62.76503372192383,
+        "y1": 514.540771484375,
+        "x2": 292.895263671875,
+        "y2": 523.5067749023438
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) provocatively demonstrate that 'a fundamental goal of undergraduate computer science programs'—producing graduates who can design software—'is not being met,' directly motivating educational technology and pedagogy research."
+    },
+    {
+      "page": 2,
+      "text": "increasing use of standard graphical representations and decreasing use of text-only descriptions; increased representation of interactions among parts; and increased recognition of ambiguity.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "These developmental trends in design capability—particularly growing recognition of ambiguity—are directly relevant to requirements elicitation pedagogy, where managing ambiguity is a core competency that LLMs might help students practice.",
+      "importance": 8,
+      "rect": {
+        "x1": 156.08213806152344,
+        "y1": 537.3387451171875,
+        "x2": 232.92076110839844,
+        "y2": 546.3047485351562
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) identified that student design maturity correlates with 'increased recognition of ambiguity,' a finding with direct implications for requirements engineering pedagogy and AI-assisted learning tools."
+    },
+    {
+      "page": 1,
+      "text": "Design is recognized to be a difficult topic to comprehend, and as shown by Cross[3], success does seem to require a certain level of cognitive development. Few students reach the highest level where they really appreciate that design principles are context dependent.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This cognitive development framing connects to metacognitive scaffolding research in STEM education, suggesting that interventions targeting higher-order thinking—potentially via adaptive LLM tutoring—are needed.",
+      "importance": 8,
+      "rect": {
+        "x1": 325.77801513671875,
+        "y1": 504.1397705078125,
+        "x2": 406.0417175292969,
+        "y2": 513.1057739257812
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) note that 'few students reach the highest level where they really appreciate that design principles are context dependent,' pointing to a metacognitive gap addressable through adaptive scaffolding technologies."
+    },
+    {
+      "page": 1,
+      "text": "whilst there has been much research over the years into student coding [7], there is far less available on design.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicit gap statement signals that software design and requirements engineering education are under-researched relative to programming, representing a strong motivation for PhD research combining LLMs with design and RE pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 489.95452880859375,
+        "y1": 420.45379638671875,
+        "x2": 555.908447265625,
+        "y2": 429.4197998046875
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) explicitly note that 'there is far less available on design' compared to coding research, identifying a research gap directly relevant to requirements engineering and software design education studies."
+    },
+    {
+      "page": 1,
+      "text": "The 'scaffolding' experiment[1, 2, 9] was a multi-national, multi-institutional study that looked at several aspects of software design. It included 314 subjects from 21 institutions in the US, UK, Sweden, and New Zealand.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The scaffolding experiment methodology—multi-national, multi-institutional, with controlled design tasks—offers a replicable framework for researchers studying requirements elicitation or AI-assisted design pedagogy at scale.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) employed a large-scale 'scaffolding experiment' across 314 subjects from 21 institutions, providing a replicable methodology relevant to studies of software engineering and requirements engineering education."
+    },
+    {
+      "page": 1,
+      "text": "an international review of first year students' programming skills led by McCracken [5], an often cited example that reports student successful performance in a coding exercise at only 20%.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The 20% success rate benchmark contextualizes the severity of computing education challenges and provides historical grounding for PhD researchers proposing LLM-based or scaffolded interventions to improve student outcomes.",
+      "importance": 7,
+      "rect": {
+        "x1": 450.9165344238281,
+        "y1": 389.0718078613281,
+        "x2": 531.6732788085938,
+        "y2": 398.0378112792969
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) reference McCracken's finding that 'student successful performance in a coding exercise [was] only 20%,' providing stark baseline evidence motivating new instructional technology interventions in CS education."
+    },
+    {
+      "page": 1,
+      "text": "subjects were given a one-page 'design brief' (Figure 1) that described the behavior of the desired system: a 'super alarm clock' for college students. Subjects were given as much time as they wanted to perform this task during which they could ask questions of the researcher.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of a structured design brief as an assessment instrument mirrors requirements specification exercises; this approach could be adapted for studying how LLMs scaffold students through requirements elicitation tasks.",
+      "importance": 6,
+      "rect": {
+        "x1": 410.1839599609375,
+        "y1": 678.9207763671875,
+        "x2": 492.2408752441406,
+        "y2": 687.8867797851562
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) used a structured one-page 'design brief' as an experimental instrument, a methodology adaptable to studying requirements elicitation and specification competencies in computing students."
+    },
+    {
+      "page": 1,
+      "text": "This research is based on written designs produced by near-graduating seniors, students presumably preparing to work professionally. These designs were collected under stringent interview conditions as part of a larger study, the 'scaffolding' experiment.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The focus on near-graduating seniors and professional readiness frames the study in terms of authentic assessment, relevant to researchers designing end-to-end software engineering education programs or evaluating LLM-assisted capstone projects.",
+      "importance": 6,
+      "rect": {
+        "x1": 62.76503372192383,
+        "y1": 598.226806640625,
+        "x2": 292.89532470703125,
+        "y2": 607.1928100585938
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) assessed 'near-graduating seniors, students presumably preparing to work professionally,' providing an authentic professional-readiness lens applicable to software engineering and requirements engineering education research."
+    },
+    {
+      "page": 1,
+      "text": "subjects were drawn from three pools ranging from first competency (students who could be expected to program at least one problem from the set proposed by McCracken et al.), graduating seniors, and educators.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The three-tier subject stratification (novice, graduating student, expert educator) offers a developmental research design directly applicable to studies of expertise progression in requirements engineering or AI-assisted design learning.",
+      "importance": 6,
+      "rect": {
+        "x1": 379.65472412109375,
+        "y1": 637.0777587890625,
+        "x2": 548.2335205078125,
+        "y2": 646.0437622070312
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) stratified participants across three expertise levels—novices, graduating seniors, and educators—offering a developmental research design applicable to studies of software engineering expertise acquisition."
+    },
+    {
+      "page": 1,
+      "text": "potentially because they lack sufficient practical experience",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The lack of practical experience as a root cause of design failure suggests that simulated, AI-mediated design and requirements elicitation exercises could be a viable intervention for PhD researchers to investigate.",
+      "importance": 6,
+      "rect": {
+        "x1": 456.4665832519531,
+        "y1": 545.9827880859375,
+        "x2": 538.2454833984375,
+        "y2": 554.9487915039062
+      },
+      "snippet_for_email": "Eckerdal et al. (SIGCSE 2006) attribute student design failure partly to students lacking 'sufficient practical experience,' motivating research into experiential and simulation-based learning tools such as AI-driven requirements elicitation practice environments."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 0,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

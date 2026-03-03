@@ -1,0 +1,239 @@
+{
+  "filename": "2401.11314v2.pdf",
+  "title": "arXiv:2401.11314v2  [cs.HC]  25 Feb 2024",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Our findings reveal four design considerations for future educational AI assistants: D1) exploiting AI's unique benefits; D2) simplifying query formulation while promoting cognitive engagement; D3) avoiding direct responses while encouraging motivated learning; and D4) maintaining transparency and control for students to assess and steer AI responses.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "These four design considerations constitute an actionable framework for building pedagogically sound AI assistants, directly relevant to novel methodologies in educational technology and metacognitive scaffolding research.",
+      "importance": 10,
+      "rect": {
+        "x1": 130.05223083496094,
+        "y1": 501.97503662109375,
+        "x2": 294.0453796386719,
+        "y2": 510.851318359375
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) derive four design considerations for educational AI: '(D1) exploiting AI's unique benefits; D2) simplifying query formulation while promoting cognitive engagement; D3) avoiding direct responses while encouraging motivated learning; and D4) maintaining transparency and control.' These principles offer a strong foundation for our work on adaptive LLM-based learning tools."
+    },
+    {
+      "page": 1,
+      "text": "LLM-powered tools like ChatGPT offer instant support, but reveal direct answers with code, which may hinder deep conceptual engagement. We developed CodeAid, an LLM-powered programming assistant delivering helpful, technically correct responses, without revealing code solutions.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly addresses the core tension in using LLMs for CS education: balancing helpfulness with pedagogical integrity. Highly relevant to researchers studying AI/LLMs in programming education and scaffolding design.",
+      "importance": 9,
+      "rect": {
+        "x1": 107.98661041259766,
+        "y1": 381.3796081542969,
+        "x2": 262.9411315917969,
+        "y2": 390.3190612792969
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) note that 'LLM-powered tools like ChatGPT offer instant support, but reveal direct answers with code, which may hinder deep conceptual engagement,' motivating their design of CodeAid, which withholds direct code solutions. This finding is directly relevant to our research on scaffolded LLM-based tutoring."
+    },
+    {
+      "page": 2,
+      "text": "research has shown that LLMs can generate direct solutions to almost any problem typical in introductory programming courses. To develop pedagogically effective real-time support solutions for programming courses, it is necessary to implement suitable 'guardrails' that restrict the open-ended AI's ability in generating direct solutions even when prompted.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The concept of pedagogical 'guardrails' is a foundational design principle for LLM-based educational tools, with direct implications for software testing education and any context where problem-solving integrity must be preserved.",
+      "importance": 9,
+      "rect": {
+        "x1": 185.9316864013672,
+        "y1": 229.45301818847656,
+        "x2": 294.0478210449219,
+        "y2": 238.32931518554688
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) argue that 'it is necessary to implement suitable guardrails that restrict the open-ended AI's ability in generating direct solutions even when prompted,' establishing a key design principle for our research on LLM-assisted programming and software testing education."
+    },
+    {
+      "page": 1,
+      "text": "CodeAid answers conceptual questions, generates pseudo-code with line-by-line explanations, and annotates student's incorrect code with fix suggestions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The specific interaction modes (pseudo-code with explanations, annotated fix suggestions) represent concrete scaffolding and worked-example techniques applied via LLM, relevant to both educational technology methodology and software testing/debugging education.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "In their CHI '24 paper, Kazemitabaar et al. describe how CodeAid 'answers conceptual questions, generates pseudo-code with line-by-line explanations, and annotates student's incorrect code with fix suggestions,' demonstrating a practical scaffolded LLM approach that could inform our research on guided debugging and code review pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "We deployed CodeAid in a large introductory C and Systems Programming course, spanning a 12-week semester, with about 700 university students. During the first half of the course, we analyzed usage data and provided weekly reports to the course instructor.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The large-scale, longitudinal, real-classroom deployment is a methodological exemplar for CS education researchers, providing ecological validity rarely achieved in lab studies on LLM-based learning tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.36800003051758,
+        "y1": 458.1400451660156,
+        "x2": 135.11415100097656,
+        "y2": 467.0163269042969
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) conducted 'a 12-week semester' deployment with 'about 700 university students,' providing weekly usage reports to instructors. This large-scale longitudinal methodology sets a high bar for ecological validity in LLM-in-education research and is a model for our own planned deployments."
+    },
+    {
+      "page": 2,
+      "text": "we collected data from multiple sources: (i) more than 8,000 interactions with CodeAid along with ratings from students for each generated response, (ii) ten weekly surveys about students' usage of CodeAid in comparison with other learning resources, (iii) 22 structured interviews with students discussing CodeAid's features, usability, and helpfulness in learning, and (iv) a final anonymous survey comparing students' usage of CodeAid with other AI coding tools including ChatGPT.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The multi-method data collection strategy — combining interaction logs, longitudinal surveys, structured interviews, and comparative surveys — offers a rigorous mixed-methods template for PhD researchers designing CS education studies.",
+      "importance": 8,
+      "rect": {
+        "x1": 100.48373413085938,
+        "y1": 481.5070495605469,
+        "x2": 294.04534912109375,
+        "y2": 490.3833312988281
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) employed a rich multi-method approach collecting 'more than 8,000 interactions,' 'ten weekly surveys,' and '22 structured interviews,' alongside comparative tool surveys. This methodology offers a compelling model for PhD researchers seeking rigorous mixed-methods designs in educational technology studies."
+    },
+    {
+      "page": 1,
+      "text": "concerns have been voiced regarding issues of academic integrity and student over-reliance. Indeed, research has shown that LLMs can generate direct solutions to almost any problem typical in introductory programming courses.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Academic integrity and over-reliance are explicitly named as open problems in LLM-assisted CS education, representing fertile ground for PhD research on metacognitive scaffolding and responsible AI tool design.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) highlight that 'concerns have been voiced regarding issues of academic integrity and student over-reliance,' identifying a critical open challenge in LLM-based CS education that our research on metacognitive scaffolding and responsible AI design aims to address."
+    },
+    {
+      "page": 2,
+      "text": "We used an iterative design approach that involved frequent requirements elicitation and feedback from the course instructor, who taught the course in which CodeAid was deployed.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This passage highlights requirements elicitation as a central methodology in educational tool design, directly bridging requirement engineering pedagogy and educational technology development — relevant to researchers in both areas.",
+      "importance": 7,
+      "rect": {
+        "x1": 144.26089477539062,
+        "y1": 339.04205322265625,
+        "x2": 294.04534912109375,
+        "y2": 347.9183349609375
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) report that CodeAid was built using 'an iterative design approach that involved frequent requirements elicitation and feedback from the course instructor,' illustrating how RE practices can be embedded in educational technology research cycles — a connection pertinent to our work on requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "in-person support is not equitable as not all students feel comfortable seeking help from an instructor, and students who are bolder may receive help repeatedly while others wait. There is an urgent need to develop more scalable, equitable and student-friendly solutions for providing support in programming courses.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This articulates an equity-driven research gap in CS education support systems, directly motivating end-user accessibility and adaptive learning research, and providing justification for AI-based interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 92.03054809570312,
+        "y1": 86.98702239990234,
+        "x2": 294.0454406738281,
+        "y2": 95.8633041381836
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) identify that 'in-person support is not equitable' and call for 'more scalable, equitable and student-friendly solutions,' framing a clear research gap that our work on accessible, AI-driven programming support directly addresses."
+    },
+    {
+      "page": 7,
+      "text": "we performed a thematic analysis on 2,100 randomly sampled usages of the system (including the questions that were asked, provided code, and generated responses).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Thematic analysis of LLM interaction logs at this scale is a novel qualitative methodology for educational technology research, offering a replicable approach for researchers studying student–AI interaction patterns in programming contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 497.9794006347656,
+        "y1": 580.00341796875,
+        "x2": 558.2040405273438,
+        "y2": 589.0590209960938
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) performed 'a thematic analysis on 2,100 randomly sampled usages of the system,' including student queries, code submissions, and AI responses — a scalable qualitative methodology that could be adapted for our research on student debugging and code review behaviors with LLMs."
+    },
+    {
+      "page": 2,
+      "text": "we presented the results of our deployment to eight University-level programming course instructors from six countries and conducted semi-structured interviews with them to gain further insights into how such AI assistants may be adopted and integrated into new courses in the future.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Triangulating student data with cross-institutional educator perspectives provides a strong validity mechanism and surfaces adoption barriers — critical insight for PhD researchers studying the diffusion of AI tools in CS education globally.",
+      "importance": 7,
+      "rect": {
+        "x1": 123.2785415649414,
+        "y1": 590.9814453125,
+        "x2": 294.0431823730469,
+        "y2": 600.0103759765625
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) validated their findings with 'eight University-level programming course instructors from six countries,' offering a cross-institutional educator perspective on AI assistant adoption — directly relevant to our work on faculty uptake of LLM-based teaching tools."
+    },
+    {
+      "page": 2,
+      "text": "CodeAid allowed students to (i) ask general programming questions, (ii) ask questions about the code they provide, (iii) explain the code they provide, (iv) help fix the code they provide, or (v) help write code.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The five interaction modes map directly onto key CS education activities (conceptual Q&A, code review, explanation, debugging, and code generation), making this taxonomy highly relevant to researchers designing curricula or tools for programming, testing, and end-user programming education.",
+      "importance": 7,
+      "rect": {
+        "x1": 89.9743881225586,
+        "y1": 371.91802978515625,
+        "x2": 294.0452880859375,
+        "y2": 380.7943115234375
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) operationalize student–AI interaction into five modes including asking conceptual questions, code explanation, debugging assistance, and code writing — a taxonomy directly applicable to our research on scaffolded programming and software testing education tool design."
+    },
+    {
+      "page": 1,
+      "text": "Timely, personalized feedback is essential for students learning programming.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This foundational claim motivates the entire research agenda around adaptive learning and personalized scaffolding in CS education, connecting to metacognitive scaffolding literature and intelligent tutoring system design.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.52899932861328,
+        "y1": 370.33343505859375,
+        "x2": 294.04327392578125,
+        "y2": 379.3890686035156
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) open with the claim that 'timely, personalized feedback is essential for students learning programming,' a foundational premise that aligns directly with our research agenda on adaptive, metacognitive scaffolding in STEM and CS education contexts."
+    },
+    {
+      "page": 1,
+      "text": "An increasing number of students are learning to program, not just in traditional computer science and engineering degrees, but across a wide range of subject areas. Numerous successful initiatives have been developed to broaden participation in computing, for example, by combining computing majors with disciplines in which there has traditionally been greater gender diversity.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This positions programming education within a broadening access and equity context, directly relevant to end-user programming and accessibility research, and motivating AI-assisted support tools that lower barriers to entry.",
+      "importance": 6,
+      "rect": {
+        "x1": 317.6409912109375,
+        "y1": 569.1790161132812,
+        "x2": 558.2047119140625,
+        "y2": 578.0552978515625
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) observe that programming education now spans 'a wide range of subject areas' beyond CS, with initiatives to 'broaden participation in computing' — a context that directly motivates our work on accessible, AI-assisted end-user programming tools."
+    },
+    {
+      "page": 1,
+      "text": "Traditional approaches, such as running scheduled office hours in which students can approach instructors and teaching assistants, are often poorly utilized.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifying poor utilization of traditional help-seeking mechanisms as a structural problem frames the need for asynchronous, scalable AI alternatives — a gap relevant to both CS education and requirement engineering pedagogy where timely feedback is equally critical.",
+      "importance": 6,
+      "rect": {
+        "x1": 452.51324462890625,
+        "y1": 678.6936645507812,
+        "x2": 558.2048950195312,
+        "y2": 687.6690063476562
+      },
+      "snippet_for_email": "Kazemitabaar et al. (CHI '24) note that 'traditional approaches, such as running scheduled office hours...are often poorly utilized,' underscoring the need for scalable AI-based support — a gap equally pressing in requirements engineering courses where iterative instructor feedback is essential but hard to scale."
+    }
+  ],
+  "total_annotations": 15,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 6,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

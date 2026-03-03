@@ -1,0 +1,128 @@
+{
+  "researcher": {
+    "name": "Tongshuang Sherry Wu",
+    "s2_author_id": "35232494"
+  },
+  "collaborators": [
+    {
+      "s2_author_id": "2061499362",
+      "name": "Vijay Viswanathan",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 11,
+      "papers_together": 3,
+      "collaboration_years": [
+        2023,
+        2023,
+        2023
+      ],
+      "shared_papers": [
+        "Large Language Models Enable Few-Shot Clustering",
+        "DataFinder: Scientific Dataset Recommendation from Natural Language Descriptions",
+        "Prompt2Model: Generating Deployable Models from Natural Language Instructions"
+      ],
+      "url": "https://www.semanticscholar.org/author/2061499362"
+    },
+    {
+      "s2_author_id": "2219650178",
+      "name": "Jordan Taylor",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 9,
+      "papers_together": 2,
+      "collaboration_years": [
+        2023,
+        2023
+      ],
+      "shared_papers": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs",
+        "Seeing Seeds Beyond Weeds: Green Teaming Generative AI for Beneficial Uses"
+      ],
+      "url": "https://www.semanticscholar.org/author/2219650178"
+    },
+    {
+      "s2_author_id": "21626987",
+      "name": "Aman Madaan",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 21,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "Bridging the Gap: A Survey on Integrating (Human) Feedback for Natural Language Generation"
+      ],
+      "url": "https://www.semanticscholar.org/author/21626987"
+    },
+    {
+      "s2_author_id": "1381444447",
+      "name": "Emmy Liu",
+      "affiliation": "CMU",
+      "h_index": 8,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "Bridging the Gap: A Survey on Integrating (Human) Feedback for Natural Language Generation"
+      ],
+      "url": "https://www.semanticscholar.org/author/1381444447"
+    },
+    {
+      "s2_author_id": "2149163534",
+      "name": "Shuyan Zhou",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 20,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "Bridging the Gap: A Survey on Integrating (Human) Feedback for Natural Language Generation"
+      ],
+      "url": "https://www.semanticscholar.org/author/2149163534"
+    },
+    {
+      "s2_author_id": "2165225404",
+      "name": "Sireesh Gururaja",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 3,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs"
+      ],
+      "url": "https://www.semanticscholar.org/author/2165225404"
+    },
+    {
+      "s2_author_id": "50685571",
+      "name": "Jenny T Liang",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 10,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs"
+      ],
+      "url": "https://www.semanticscholar.org/author/50685571"
+    },
+    {
+      "s2_author_id": "2139750731",
+      "name": "Jeremiah Milbauer",
+      "affiliation": "Carnegie Mellon University",
+      "h_index": 6,
+      "papers_together": 1,
+      "collaboration_years": [
+        2023
+      ],
+      "shared_papers": [
+        "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs"
+      ],
+      "url": "https://www.semanticscholar.org/author/2139750731"
+    }
+  ],
+  "total_count": 8,
+  "analyzed_at": "2026-02-18T12:23:02.365183"
+}

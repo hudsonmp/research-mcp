@@ -1,0 +1,291 @@
+{
+  "generated_at": "2026-02-22T00:00:00Z",
+  "notes": "URLs and metadata collected via web search as of 2026-02-22. Paper counts are approximate and may include only research papers (not posters/demos/workshops) unless noted. 'has_affiliations_on_listing' refers to whether author affiliations appear directly on the proceedings index/table-of-contents page without needing to click into individual papers.",
+  "conferences": {
+    "CHI": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3706598",
+        "source": "ACM DL",
+        "doi": "10.1145/3706598",
+        "paper_count": 1249,
+        "has_affiliations_on_listing": false,
+        "notes": "CHI 2025, Yokohama, Japan, Apr 26 - May 1. 1249 full papers accepted from 5020 submissions (24.8% acceptance rate). Extended Abstracts separately at 10.1145/3706599."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3613904",
+        "source": "ACM DL",
+        "doi": "10.1145/3613904",
+        "paper_count": 1060,
+        "has_affiliations_on_listing": false,
+        "notes": "CHI 2024, Honolulu, Hawaiʻi, May 11-16. 1060 papers accepted from 4028 submissions (26.4% acceptance rate). Extended Abstracts separately at 10.1145/3613905."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3544548",
+        "source": "ACM DL",
+        "doi": "10.1145/3544548",
+        "paper_count": 784,
+        "has_affiliations_on_listing": false,
+        "notes": "CHI 2023, Hamburg, Germany, Apr 23-28. ~784 papers accepted (approx 24% acceptance rate). Extended Abstracts separately at 10.1145/3544549."
+      }
+    ],
+    "SIGCSE": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3641554",
+        "source": "ACM DL",
+        "doi": "10.1145/3641554",
+        "paper_count": 216,
+        "has_affiliations_on_listing": false,
+        "notes": "SIGCSE TS 2025 (56th), Pittsburgh, PA, USA, Feb 26 - Mar 1. Published in two volumes: V1 at 10.1145/3641554, V2 at 10.1145/3641555. ~216 papers accepted from ~1200 submissions across all tracks (research, experience reports, position papers)."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3626252",
+        "source": "ACM DL",
+        "doi": "10.1145/3626252",
+        "paper_count": 216,
+        "has_affiliations_on_listing": false,
+        "notes": "SIGCSE TS 2024 (55th), Portland, OR, USA, Mar 20-23. Published in two volumes: V1 at 10.1145/3626252, V2 at 10.1145/3626253. 216 papers accepted from 669 submissions (32% acceptance rate)."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3545945",
+        "source": "ACM DL",
+        "doi": "10.1145/3545945",
+        "paper_count": 165,
+        "has_affiliations_on_listing": false,
+        "notes": "SIGCSE TS 2023 (54th), Toronto, ON, Canada, Mar 15-18. Published in two volumes; V2 at 10.1145/3545946. 165 papers accepted from 474 submissions (35% acceptance rate)."
+      }
+    ],
+    "AIED": [
+      {
+        "year": 2025,
+        "url": "https://link.springer.com/book/10.1007/978-3-031-98414-3",
+        "source": "Springer LNAI",
+        "doi": null,
+        "isbn": "978-3-031-98413-6",
+        "paper_count": 259,
+        "has_affiliations_on_listing": true,
+        "notes": "AIED 2025 (26th), Palermo, Italy, Jul 22-26. Published in 6 volumes (LNAI 15877-15882). 130 full papers + 129 short papers accepted from ~711 submissions. Part I ISBN: 978-3-031-98413-6 (softcover), 978-3-031-98414-3 (eBook). Part II: 978-3-031-98417-4. Part III: 978-3-031-98420-4. Part IV: 978-3-031-98459-4. Part V: 978-3-031-98462-4. Part VI: 978-3-031-98465-5. Additional CCIS volumes for posters/workshops. Springer shows author affiliations on chapter listing pages."
+      },
+      {
+        "year": 2024,
+        "url": "https://link.springer.com/book/10.1007/978-3-031-64302-6",
+        "source": "Springer LNAI",
+        "doi": null,
+        "isbn": "978-3-031-64301-9",
+        "paper_count": 76,
+        "has_affiliations_on_listing": true,
+        "notes": "AIED 2024 (25th), Recife, Brazil, Jul 8-12. Main proceedings in two parts: Part I (978-3-031-64301-9 softcover / 978-3-031-64302-6 eBook) and Part II (978-3-031-64298-2 softcover / 978-3-031-64299-9 eBook). 49 full papers + 27 short papers accepted from 334 submissions. Posters/additional tracks at 978-3-031-64312-5. Springer shows author affiliations on chapter listing pages."
+      },
+      {
+        "year": 2023,
+        "url": "https://link.springer.com/book/10.1007/978-3-031-36272-9",
+        "source": "Springer LNCS",
+        "doi": null,
+        "isbn": "978-3-031-36271-2",
+        "paper_count": 79,
+        "has_affiliations_on_listing": true,
+        "notes": "AIED 2023 (24th), Tokyo, Japan, Jul 3-7. LNCS volume 13916. Softcover ISBN: 978-3-031-36271-2, eBook ISBN: 978-3-031-36272-9. 53 full papers + 26 short papers accepted from 311 submissions. Posters/additional tracks at 978-3-031-36336-8. Springer shows author affiliations on chapter listing pages."
+      }
+    ],
+    "L@S": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3698205",
+        "source": "ACM DL",
+        "doi": "10.1145/3698205",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "L@S 2025 (12th), Palermo, Italy, Jul 21-23. Theme: Learning Synergies @ Scale. Paper count not confirmed; L@S is a smaller venue typically accepting 20-40 research papers plus work-in-progress and posters."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3657604",
+        "source": "ACM DL",
+        "doi": "10.1145/3657604",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "L@S 2024 (11th), Atlanta, GA, USA, Jul 18-20. Theme: Scaling Learning in the Age of AI. 300+ attendees from 90 organizations across 21 countries. Paper count not confirmed; L@S typically accepts ~20-40 full research papers."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3573051",
+        "source": "ACM DL",
+        "doi": "10.1145/3573051",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "L@S 2023 (10th), Copenhagen, Denmark, Jul 20-22. Theme: Learning Futures@Scale. Paper count not confirmed; proceedings include research papers, work-in-progress, demos, and workshops."
+      }
+    ],
+    "ICER": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3702652",
+        "source": "ACM DL",
+        "doi": "10.1145/3702652",
+        "paper_count": 31,
+        "has_affiliations_on_listing": false,
+        "notes": "ICER 2025 (21st), Charlottesville, VA, USA, Aug 3-6. Published in two volumes: V1 at 10.1145/3702652, V2 at 10.1145/3702653. 31 research papers accepted (19% acceptance rate from 159 submissions). Plus 6 Lightning Talks and 21 Posters."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3632620",
+        "source": "ACM DL",
+        "doi": "10.1145/3632620",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "ICER 2024 (20th), Melbourne, VIC, Australia, Aug 13-15. Published in two volumes: V1 at 10.1145/3632620, V2 at 10.1145/3632621. Exact paper count not confirmed publicly."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3568813",
+        "source": "ACM DL",
+        "doi": "10.1145/3568813",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "ICER 2023 (19th), Chicago, IL, USA, Aug 7-11. Published in two volumes; V1 ISBN 978-1-4503-9976-0, V2 ISBN 978-1-4503-9975-3. Exact paper count not confirmed publicly."
+      }
+    ],
+    "ITiCSE": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3724363",
+        "source": "ACM DL",
+        "doi": "10.1145/3724363",
+        "paper_count": 99,
+        "has_affiliations_on_listing": false,
+        "notes": "ITiCSE 2025 (30th), Nijmegen, Netherlands, Jun 30 - Jul 2. Published in two volumes: V1 at 10.1145/3724363, V2 at 10.1145/3724389. 99 papers accepted from 354 submissions. Also includes working group reports."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3649217",
+        "source": "ACM DL",
+        "doi": "10.1145/3649217",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "ITiCSE 2024 (29th), Milan, Italy, Jul 8-10. Published in two volumes: V1 at 10.1145/3649217, V2 at 10.1145/3649405. Reviewed by 446 researchers. Working group reports at 10.1145/3689187. Exact accepted paper count not confirmed."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3587102",
+        "source": "ACM DL",
+        "doi": "10.1145/3587102",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "ITiCSE 2023 (28th), Turku, Finland, Jul 7-12. Published in two volumes: V1 at 10.1145/3587102, V2 at 10.1145/3587103. Working group reports at 10.1145/3623762. Exact accepted paper count not confirmed."
+      }
+    ],
+    "EDM": [
+      {
+        "year": 2025,
+        "url": "https://educationaldatamining.org/EDM2025/proceedings/",
+        "source": "EDM Society / Zenodo",
+        "doi": "10.5281/zenodo.16748292",
+        "isbn": "978-1-7336736-6-2",
+        "paper_count": 75,
+        "has_affiliations_on_listing": false,
+        "notes": "EDM 2025 (18th), Palermo, Italy, Jul 20-23. 29 full papers (27.6%), 24 short papers (29.6%), 19 poster/demo papers, 3 industry track papers = 75 total refereed papers. Zenodo record: https://zenodo.org/records/16748292. Also available at https://educationaldatamining.org/EDM2025/proceedings/. Individual paper DOIs assigned via Zenodo."
+      },
+      {
+        "year": 2024,
+        "url": "https://educationaldatamining.org/edm2024/proceedings/",
+        "source": "EDM Society",
+        "doi": null,
+        "isbn": null,
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "EDM 2024 (17th), Atlanta, GA, USA, Jul 14-17. 21 full papers accepted from 81 submissions (26%), plus short papers from 68 submissions and posters from 29 submissions. Industry track included 4 papers + 2 posters. Doctoral consortium: 12 participants. ISBN/DOI for full proceedings not publicly found; individual papers have Zenodo DOIs. ERIC record ED675485."
+      },
+      {
+        "year": 2023,
+        "url": "https://educationaldatamining.org/EDM2023/proceedings/index.html",
+        "source": "EDM Society / Zenodo",
+        "doi": "10.5281/zenodo.8118711",
+        "isbn": "978-1-7336736-4-8",
+        "paper_count": 39,
+        "has_affiliations_on_listing": false,
+        "notes": "EDM 2023 (16th), Bengaluru, India, Jul 11-14. 18 full papers + 11 short papers + 10 posters = 39 accepted items. Full proceedings PDF on Zenodo: https://zenodo.org/records/8118711 (76.9 MB). Creative Commons Attribution 4.0 license."
+      }
+    ],
+    "CSCW": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/toc/pacmhci/2025/9/2",
+        "source": "ACM DL (PACMHCI journal)",
+        "doi": "10.1145/3710899",
+        "paper_count": 211,
+        "has_affiliations_on_listing": false,
+        "notes": "CSCW 2025, Bergen, Norway, Oct 18-22. Research papers published in PACMHCI journal (Proceedings of the ACM on Human-Computer Interaction), not a standalone proceedings volume. PACMHCI V9 CSCW1 (Apr 2025): 211 papers (doi: 10.1145/3710899). PACMHCI V9 CSCW2 (Nov 2025): doi 10.1145/3746167. Companion publication (workshops/demos/posters): 10.1145/3715070. Total CSCW papers in 2025 PACMHCI issues: ~400+."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/toc/pacmhci/2024/8/CSCW1",
+        "source": "ACM DL (PACMHCI journal)",
+        "doi": "10.1145/3637287",
+        "paper_count": 380,
+        "has_affiliations_on_listing": false,
+        "notes": "CSCW 2024, San Jose, Costa Rica, Nov 9-13. Research papers in PACMHCI journal. PACMHCI V8 CSCW1 (Apr 2024): 209 papers (doi: 10.1145/3637287). PACMHCI V8 CSCW2 (Nov 2024): 171 papers (doi: 10.1145/3686891). Total 2024 PACMHCI CSCW papers: ~380. Companion publication (workshops/posters): 10.1145/3678884."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/toc/pacmhci/2023/7/CSCW2",
+        "source": "ACM DL (PACMHCI journal)",
+        "doi": "10.1145/3609976",
+        "paper_count": 138,
+        "has_affiliations_on_listing": false,
+        "notes": "CSCW 2023, Minneapolis, MN, USA, Oct 14-18. Research papers in PACMHCI journal. PACMHCI V7 CSCW2 (Oct 2023): 138 papers (doi: 10.1145/3609976). PACMHCI V7 CSCW1 (Apr 2023) papers also presented at CSCW 2023. Companion publication (workshops/posters): 10.1145/3584931. Note: CSCW runs on a rolling submission model; papers appearing in both April and October PACMHCI issues are presented at the same annual conference."
+      }
+    ],
+    "UIST": [
+      {
+        "year": 2025,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3746059",
+        "source": "ACM DL",
+        "doi": "10.1145/3746059",
+        "paper_count": 210,
+        "has_affiliations_on_listing": false,
+        "notes": "UIST 2025 (38th), Busan, Korea, Sep 28 - Oct 1. 210 papers accepted (22.2% acceptance rate). Adjunct proceedings also available."
+      },
+      {
+        "year": 2024,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3654777",
+        "source": "ACM DL",
+        "doi": "10.1145/3654777",
+        "paper_count": null,
+        "has_affiliations_on_listing": false,
+        "notes": "UIST 2024 (37th), Pittsburgh, PA, USA, Oct 13-16. 608 submissions received (record high). Estimated ~130-140 papers accepted at ~22% rate. Adjunct proceedings at 10.1145/3672539. Exact accepted count not confirmed."
+      },
+      {
+        "year": 2023,
+        "url": "https://dl.acm.org/doi/proceedings/10.1145/3586183",
+        "source": "ACM DL",
+        "doi": "10.1145/3586183",
+        "paper_count": 120,
+        "has_affiliations_on_listing": false,
+        "notes": "UIST 2023 (36th), San Francisco, CA, USA, Oct 29 - Nov 1. 120 papers in main proceedings (25.05% acceptance rate). Adjunct proceedings at 10.1145/3586182."
+      }
+    ]
+  },
+  "affiliation_notes": {
+    "ACM_DL": "ACM Digital Library proceedings index pages (dl.acm.org/doi/proceedings/...) do NOT show author affiliations on the listing page. Affiliations are only visible after clicking into individual papers.",
+    "Springer_LNCS": "Springer Nature/LNCS book chapter listings DO show author affiliations directly on the table-of-contents page without needing to click into individual chapters.",
+    "EDM_website": "The EDM proceedings website (educationaldatamining.org) does NOT show affiliations on the main proceedings index; affiliations appear on individual paper pages.",
+    "CSCW_PACMHCI": "CSCW papers are published as a journal (PACMHCI). The journal TOC does not show affiliations; affiliations appear on individual article pages."
+  },
+  "sources": {
+    "ACM_DL_conferences": [
+      "https://dl.acm.org/conference/chi/proceedings",
+      "https://dl.acm.org/conference/sigcse/proceedings",
+      "https://dl.acm.org/conference/icer/proceedings",
+      "https://dl.acm.org/conference/learning-at-scale/proceedings",
+      "https://dl.acm.org/conference/iticse/proceedings"
+    ],
+    "Springer_AIED": "https://link.springer.com/conference/aied",
+    "EDM": "https://educationaldatamining.org/conferences/",
+    "CSCW_PACMHCI": "https://dl.acm.org/journal/pacmhci/tracks/cscw"
+  }
+}

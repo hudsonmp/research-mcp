@@ -1,0 +1,194 @@
+{
+  "filename": "icap.pdf",
+  "title": "The ICAP Framework: Linking Cognitive",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "the ICAP hypothesis predicts different levels of learning for different modes of overt behavior such that the Interactive mode of engagement achieves the greatest level of learning, greater than the Constructive mode, which is greater than the Active mode, which in turn is greater than the Passive mode (I>C>A>P).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The I>C>A>P ordering is the central empirical claim of the paper, and has direct implications for designing LLM-based tutoring systems—suggesting that interactive dialogue with an AI tutor should outperform passive reading of LLM-generated explanations. This is highly actionable for adaptive learning system design.",
+      "importance": 10,
+      "rect": {
+        "x1": 165.3734893798828,
+        "y1": 298.3887023925781,
+        "x2": 250.5802764892578,
+        "y2": 307.35498046875
+      },
+      "snippet_for_email": "Chi & Wylie (2014) demonstrate that 'the Interactive mode of engagement achieves the greatest level of learning, greater than the Constructive mode, which is greater than the Active mode, which in turn is greater than the Passive mode (I>C>A>P).' This hierarchy has direct implications for how we design LLM-driven tutoring interactions in CS education, favoring dialogue over static feedback."
+    },
+    {
+      "page": 3,
+      "text": "we propose that there are different modes or categories of 'active learning,' corresponding to different overt behaviors that elicit different knowledge-change or learning processes. Moreover, we propose that learning activities and their resulting overt engagement behaviors can be differentiated into one of four modes: interactive, constructive, active, or passive.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The ICAP framework provides a direct theoretical basis for designing CS education interventions, including scaffolded programming exercises, LLM-assisted tutoring, and requirements engineering activities. Distinguishing overt behavioral modes offers a principled way to classify educational technology interactions.",
+      "importance": 9,
+      "rect": {
+        "x1": 151.14181518554688,
+        "y1": 410.8412170410156,
+        "x2": 234.38424682617188,
+        "y2": 420.8038024902344
+      },
+      "snippet_for_email": "Chi & Wylie (2014) propose that 'learning activities and their resulting overt engagement behaviors can be differentiated into one of four modes: interactive, constructive, active, or passive,' each predicting different learning outcomes. This framework may directly inform the design of scaffolded AI-assisted programming and requirements elicitation activities in CS education research."
+    },
+    {
+      "page": 3,
+      "text": "broad recommendations such as engage students cognitively, encourage meaningful learning, and get students to think about it do not tell teachers how to create activities that overcome 'passive learning.' Second, teachers have few criteria to use in deciding which are the best 'active learning' activities to design and implement.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap is directly relevant to requirements engineering pedagogy and software testing education, where instructors similarly lack principled criteria for selecting among case studies, role-play elicitation exercises, or specification reviews. ICAP offers a framework to address this gap systematically.",
+      "importance": 8,
+      "rect": {
+        "x1": 43.823707580566406,
+        "y1": 123.92119598388672,
+        "x2": 231.0169219970703,
+        "y2": 133.8837890625
+      },
+      "snippet_for_email": "Chi & Wylie (2014) identify that 'teachers have few criteria to use in deciding which are the best active learning activities to design and implement,' pointing to a gap that persists in specialized domains like requirements engineering and software testing education. Their ICAP framework offers a domain-general mechanism to fill this void."
+    },
+    {
+      "page": 1,
+      "text": "the framework we introduce in this article can remediate these practical challenges by providing specific domain-general guidelines for creating more engaging lessons as well as modifying existing activities to increase engagement, using simple overt measures of behavior to assess the level to which students are engaged.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The domain-generality and use of overt behavioral measures makes ICAP directly applicable to CS education contexts, including code review sessions, debugging tasks, and requirements walkthroughs, where student engagement is difficult to quantify. This is a strong methodological anchor for educational technology research.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "According to Chi & Wylie (2014), their framework provides 'domain-general guidelines for creating more engaging lessons...using simple overt measures of behavior to assess the level to which students are engaged.' This operationalization is particularly valuable for CS education researchers seeking to evaluate LLM-assisted or scaffolded learning interventions empirically."
+    },
+    {
+      "page": 1,
+      "text": "Each mode corresponds to a different set of underlying knowledge-change processes, to be elaborated later. Based on the set of knowledge-change processes, each mode predicts a different level of learning",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Connecting engagement modes to distinct knowledge-change processes provides a mechanistic explanation relevant to understanding how students learn from LLM-generated worked examples versus interactive debugging dialogues. This mechanism supports hypothesis generation for PhD-level research in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Chi & Wylie (2014) establish that 'each mode corresponds to a different set of underlying knowledge-change processes' that predict different learning levels. For PhD researchers in CS education, this mechanistic account offers testable hypotheses about why interactive LLM tutoring may produce deeper learning than passive consumption of AI-generated code explanations."
+    },
+    {
+      "page": 2,
+      "text": "ICAP can be used as a tool for explaining discrepant findings, dictate the proper choice of a control condition, and evaluate students' outputs.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "These three practical uses of ICAP are highly relevant to CS education researchers designing controlled studies of LLM tutoring or requirements engineering pedagogy, particularly for choosing appropriate control conditions—a common methodological weakness in educational technology research.",
+      "importance": 8,
+      "rect": {
+        "x1": 199.7270050048828,
+        "y1": 364.1512145996094,
+        "x2": 348.03594970703125,
+        "y2": 373.11749267578125
+      },
+      "snippet_for_email": "Chi & Wylie (2014) demonstrate that ICAP can be used 'for explaining discrepant findings, dictate the proper choice of a control condition, and evaluate students' outputs.' This methodological utility is especially valuable for PhD researchers designing rigorous comparative studies of active versus passive LLM-assisted learning in software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "empirical validation for the hypothesis is provided by examining laboratory and classroom studies that focus on three specific engagement activities: note taking, concept mapping and self-explaining.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Self-explaining and concept mapping are directly transferable to requirements engineering pedagogy (e.g., having students self-explain use case diagrams) and to metacognitive scaffolding in programming education. The methodology of using these activities as engagement proxies is a model for CS education studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 392.98944091796875,
+        "y1": 331.26995849609375,
+        "x2": 466.2055969238281,
+        "y2": 340.2362365722656
+      },
+      "snippet_for_email": "Chi & Wylie (2014) validate ICAP 'by examining laboratory and classroom studies that focus on three specific engagement activities: note taking, concept mapping and self-explaining.' These same activities map naturally onto software engineering education tasks such as requirements specification review and code comprehension, suggesting productive transfer of methodology."
+    },
+    {
+      "page": 2,
+      "text": "most of the research on engagement considers it from the motivational perspective, the behavioral perspective, or the emotional perspective...we are focusing on the amount of cognitive engagement that can be detected by smaller grained behavioral activities while students learn.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The shift to fine-grained behavioral measures of cognitive engagement is methodologically important for CS education researchers studying LLM interactions, where log data can capture small-grained behaviors (e.g., prompt revisions, code edits) as proxies for cognitive engagement mode.",
+      "importance": 7,
+      "rect": {
+        "x1": 137.93360900878906,
+        "y1": 552.4617919921875,
+        "x2": 286.8664245605469,
+        "y2": 562.4243774414062
+      },
+      "snippet_for_email": "Chi & Wylie (2014) distinguish their approach by 'focusing on the amount of cognitive engagement that can be detected by smaller grained behavioral activities while students learn,' moving beyond motivational or attendance-based measures. This granular behavioral lens is well-suited to analyzing student interaction logs in AI-assisted programming tutors."
+    },
+    {
+      "page": 2,
+      "text": "A teacher can, however, design tasks that elicit more or less engagement from students (e.g., embedding a prompt at the end of each paragraph to remind students to summarize).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This observation directly supports metacognitive scaffolding research in STEM education—prompts can be embedded in LLM interfaces, programming environments, or requirements tools to shift students from passive to constructive engagement. It provides theoretical grounding for prompt-based scaffolding interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 331.53985595703125,
+        "y1": 695.8914184570312,
+        "x2": 549.9957885742188,
+        "y2": 705.85400390625
+      },
+      "snippet_for_email": "Chi & Wylie (2014) note that 'a teacher can design tasks that elicit more or less engagement from students (e.g., embedding a prompt at the end of each paragraph to remind students to summarize).' This principle directly informs the design of metacognitive scaffolding features in intelligent tutoring systems and LLM-based CS education tools."
+    },
+    {
+      "page": 3,
+      "text": "there are no guidelines for teachers regarding how to best modify their favorite existing assignments in order to optimize 'active learning.'",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap is acutely relevant to CS educators who wish to upgrade traditional programming assignments or requirements specification exercises to be more engaging, and to educational technology researchers developing adaptive scaffolding systems. ICAP's framework directly addresses this gap.",
+      "importance": 7,
+      "rect": {
+        "x1": 262.88226318359375,
+        "y1": 183.67491149902344,
+        "x2": 282.88714599609375,
+        "y2": 193.63751220703125
+      },
+      "snippet_for_email": "Chi & Wylie (2014) identify that 'there are no guidelines for teachers regarding how to best modify their favorite existing assignments in order to optimize active learning'—a gap that persists in CS education contexts such as programming assignments and requirements engineering exercises. Their ICAP framework offers a principled mechanism to guide such redesign efforts."
+    },
+    {
+      "page": 3,
+      "text": "the framework is empirically grounded and supported by evidence from a variety of learning activities, domains, and student ages.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The cross-domain empirical grounding is important for researchers seeking to apply ICAP to CS education, requirements engineering, and software testing contexts, providing confidence that the framework generalizes beyond its original study populations.",
+      "importance": 6,
+      "rect": {
+        "x1": 211.8020477294922,
+        "y1": 339.12542724609375,
+        "x2": 282.8971252441406,
+        "y2": 349.0880126953125
+      },
+      "snippet_for_email": "Chi & Wylie (2014) emphasize that their framework 'is empirically grounded and supported by evidence from a variety of learning activities, domains, and student ages,' strengthening the case for applying ICAP principles to novel CS education contexts such as requirements elicitation training and AI-assisted code review pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "learning that requires students to engage cognitively and meaningfully with the materials, to get 'involved with the information presented, really thinking about it (analyzing, synthesizing, evaluating) rather than just passively receiving it'",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Analyzing, synthesizing, and evaluating map precisely onto higher-order CS education tasks: code review, requirements validation, and test case design. This framing supports arguments for why active engagement activities in these domains should produce better learning outcomes than passive reading of documentation or LLM outputs.",
+      "importance": 6,
+      "rect": {
+        "x1": 201.03173828125,
+        "y1": 444.85968017578125,
+        "x2": 286.9002990722656,
+        "y2": 454.822265625
+      },
+      "snippet_for_email": "Chi & Wylie (2014) characterize active cognitive engagement as 'really thinking about it—analyzing, synthesizing, evaluating—rather than just passively receiving it.' This aligns directly with the higher-order skills targeted in requirements validation, code review pedagogy, and software testing education, grounding these instructional goals in established cognitive engagement theory."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

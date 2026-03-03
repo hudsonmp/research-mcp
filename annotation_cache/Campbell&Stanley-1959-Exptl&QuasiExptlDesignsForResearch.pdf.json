@@ -1,0 +1,209 @@
+{
+  "filename": "Campbell&Stanley-1959-Exptl&QuasiExptlDesignsForResearch.pdf",
+  "title": "EXPERIMENTAL AND",
+  "annotations": [
+    {
+      "page": 4,
+      "text": "Factors Jeopardizing Internal and External Validity",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The distinction between internal and external validity threats is foundational for PhD researchers in CS education who need to generalize findings from LLM-tutoring or requirements engineering pedagogy studies beyond a single course or institution.",
+      "importance": 8,
+      "rect": {
+        "x1": 45.81698989868164,
+        "y1": 273.68817138671875,
+        "x2": 269.7936096191406,
+        "y2": 285.5125732421875
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) systematically address 'Factors Jeopardizing Internal and External Validity,' providing an essential checklist for PhD researchers evaluating the rigor and generalizability of CS education intervention studies."
+    },
+    {
+      "page": 5,
+      "text": "The Nonequivalent Control Group Design",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This quasi-experimental design is highly practical for CS education researchers who cannot randomly assign students to conditions, such as when comparing sections of a software testing or requirements engineering course that use different pedagogical tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 59.66209411621094,
+        "y1": 298.05731201171875,
+        "x2": 244.21669006347656,
+        "y2": 308.96820068359375
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) present 'The Nonequivalent Control Group Design' as a rigorous quasi-experimental approach, directly applicable when CS education researchers compare classrooms using LLM-based tools versus traditional instruction without random assignment."
+    },
+    {
+      "page": 4,
+      "text": "The One-Shot Case Study... The One-Group Pretest-Posttest Design... The Static-Group Comparison",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "These weak pre-experimental designs are unfortunately common in CS education research evaluating new tools like LLM tutors or novel requirements engineering curricula; identifying them as invalid is crucial for improving research quality in the field.",
+      "importance": 8,
+      "rect": {
+        "x1": 41.977970123291016,
+        "y1": 313.9311828613281,
+        "x2": 61.65727233886719,
+        "y2": 324.8420715332031
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) categorize the One-Shot Case Study, One-Group Pretest-Posttest, and Static-Group Comparison as pre-experimental designs with serious validity threats — designs that remain prevalent in CS education research evaluating AI/LLM pedagogical tools."
+    },
+    {
+      "page": 7,
+      "text": "In this chapter we shall examine the validity of 16 experimental designs against 12 common threats to valid inference.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This foundational framework for evaluating experimental validity is highly relevant to researchers designing studies in CS education, LLM-based tutoring, or metacognitive scaffolding interventions, as it provides a rigorous lens for assessing causal claims.",
+      "importance": 7,
+      "rect": {
+        "x1": 16.809982299804688,
+        "y1": 279.8517150878906,
+        "x2": 204.40615844726562,
+        "y2": 291.48040771484375
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) state, 'In this chapter we shall examine the validity of 16 experimental designs against 12 common threats to valid inference.' This framework is essential for rigorously evaluating educational technology interventions such as AI-assisted programming pedagogy."
+    },
+    {
+      "page": 8,
+      "text": "Fisher's most fundamental contribution has been the concept of achieving pre-experimental equation of groups through randomization. This concept, and with it the rejection of the concept of achieving equation through matching... has been difficult for educational researchers to accept.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Randomization versus matching is a critical methodological issue for CS education studies comparing, for example, students using LLM-assisted debugging versus control groups, where true random assignment is often infeasible in real classrooms.",
+      "importance": 7,
+      "rect": {
+        "x1": 28.98430061340332,
+        "y1": 198.60252380371094,
+        "x2": 218.00514221191406,
+        "y2": 210.3214111328125
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) highlight that 'achieving pre-experimental equation of groups through randomization...has been difficult for educational researchers to accept,' a tension directly relevant to designing valid comparative studies of AI tools in programming education."
+    },
+    {
+      "page": 5,
+      "text": "The Time-Series Experiment",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Time-series designs are particularly valuable for CS education researchers studying longitudinal effects of scaffolding interventions, adaptive learning systems, or iterative LLM-assisted programming curricula across a semester.",
+      "importance": 7,
+      "rect": {
+        "x1": 59.47606658935547,
+        "y1": 219.7672882080078,
+        "x2": 78.25537872314453,
+        "y2": 230.67819213867188
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) describe the Time-Series Experiment as a quasi-experimental design well-suited to educational settings, offering CS education researchers a rigorous framework for tracking student progress across repeated interactions with AI/LLM-based learning tools."
+    },
+    {
+      "page": 5,
+      "text": "Correlational and Ex Post Facto Designs... Correlation and Causation",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Many current CS education studies on LLMs rely on correlational data and risk confusing correlation with causation; this section provides critical guidance for researchers to correctly interpret and communicate their findings.",
+      "importance": 7,
+      "rect": {
+        "x1": 27.98206901550293,
+        "y1": 418.3497314453125,
+        "x2": 112.43596649169922,
+        "y2": 429.2131042480469
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) caution researchers on the distinction between 'Correlation and Causation' in ex post facto designs, a critical warning for CS education researchers who rely on observational data from LLM-based tutoring systems to draw causal pedagogical conclusions."
+    },
+    {
+      "page": 7,
+      "text": "the designs discussed in the present chapter become complex, it is because of the intransigency of the environment: because, that is, of the experimenter's lack of complete control.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This observation is directly applicable to CS education research, where classroom settings, student heterogeneity, and real-world software engineering tasks make full experimental control difficult, motivating quasi-experimental designs for LLM or requirements engineering pedagogy studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 188.6179656982422,
+        "y1": 423.7817077636719,
+        "x2": 204.2151641845703,
+        "y2": 435.410400390625
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) note that experimental complexity arises from 'the intransigency of the environment,' a challenge directly faced by researchers studying AI tools in authentic CS education contexts where full control is rarely achievable."
+    },
+    {
+      "page": 1,
+      "text": "There are excellent books and courses of instruction dealing with the statistical manipulation of experimental data, but there is little help to be found on the methods of securing adequate and proper data to which to apply statistical procedure.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap — between statistical sophistication and sound data collection design — mirrors a current gap in CS education research, where studies on LLMs in teaching often lack methodological rigor in how outcomes are measured and data collected.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) identify a persistent gap: 'there is little help to be found on the methods of securing adequate and proper data.' This resonates with current CS education research, where evaluations of AI/LLM tutoring tools often suffer from weak study designs."
+    },
+    {
+      "page": 5,
+      "text": "Regression-Discontinuity Analysis",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Regression-discontinuity is a powerful causal inference tool for CS education contexts where interventions like AI-assisted debugging tools are assigned based on a threshold (e.g., prior GPA or test score), enabling valid causal claims without full randomization.",
+      "importance": 6,
+      "rect": {
+        "x1": 58.45909118652344,
+        "y1": 390.3773498535156,
+        "x2": 166.31707763671875,
+        "y2": 401.2882385253906
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) introduce Regression-Discontinuity Analysis as a quasi-experimental design capable of supporting causal inference, a valuable methodology for CS education researchers studying threshold-based access to adaptive learning or LLM-assisted programming tools."
+    },
+    {
+      "page": 4,
+      "text": "The Solomon Four-Group Design",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The Solomon Four-Group Design controls for testing effects, making it especially valuable for CS education studies where a pretest (e.g., a programming knowledge assessment) may itself influence student learning when LLMs or scaffolding tools are introduced.",
+      "importance": 6,
+      "rect": {
+        "x1": 41.02091979980469,
+        "y1": 548.1611328125,
+        "x2": 60.70022201538086,
+        "y2": 559.072021484375
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) present 'The Solomon Four-Group Design' as a means to control for pretest sensitization, a design directly applicable to CS education researchers concerned that baseline assessments may interact with LLM-assisted or scaffolded learning interventions."
+    },
+    {
+      "page": 1,
+      "text": "By experiment we refer to that portion of research in which variables are manipulated and their effects upon other variables observed.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This definition anchors what counts as experimental evidence, directly relevant to PhD researchers designing controlled studies around LLM-based code review tools or adaptive learning scaffolds in CS courses.",
+      "importance": 5,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) define experimentation as 'that portion of research in which variables are manipulated and their effects upon other variables observed,' a baseline standard for validating AI/LLM interventions in CS education research."
+    },
+    {
+      "page": 5,
+      "text": "The Recurrent Institutional Cycle Design: A 'Patched-Up' Design",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This pragmatic design acknowledges real-world educational constraints and is relevant for CS education researchers iteratively refining requirements engineering or software testing curricula across multiple course offerings without ideal experimental conditions.",
+      "importance": 5,
+      "rect": {
+        "x1": 58.9490966796875,
+        "y1": 364.0473327636719,
+        "x2": 239.0094757080078,
+        "y2": 374.9582214355469
+      },
+      "snippet_for_email": "Campbell & Stanley (1963) describe a 'Patched-Up' Design for recurrent institutional cycles, a practical framework for CS education researchers who iteratively study and refine novel pedagogical interventions across successive course cohorts."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 1,
+    "METHODOLOGY": 8,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

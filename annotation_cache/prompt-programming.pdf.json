@@ -1,0 +1,209 @@
+{
+  "filename": "prompt-programming.pdf",
+  "title": "arXiv:2507.17264v1  [cs.SE]  23 Jul 2025",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "prompt programming is not well-supported: all tasks are done manually, and 16 of the 51 questions—including a majority of the most important ones—remain unanswered.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding identifies a major gap in tool support for prompt programmers, directly relevant to educational technology researchers designing scaffolding or worked-example systems for teaching LLM-based programming. The unanswered questions represent concrete targets for educational intervention.",
+      "importance": 10,
+      "rect": {
+        "x1": 100.80380249023438,
+        "y1": 415.9961242675781,
+        "x2": 294.0459289550781,
+        "y2": 424.95355224609375
+      },
+      "snippet_for_email": "Liang et al. (2025) found that 'prompt programming is not well-supported: all tasks are done manually, and 16 of the 51 questions—including a majority of the most important ones—remain unanswered.' This gap presents significant opportunities for educational tooling and scaffolded learning environments."
+    },
+    {
+      "page": 1,
+      "text": "we develop a taxonomy of 25 tasks prompt programmers do and 51 questions they ask, measuring the importance of each task and question. We interview 16 prompt programmers, observe 8 developers make prompt changes, and survey 50 developers.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The mixed-method approach (interviews, observation, survey) combined with taxonomy development is directly applicable to CS education research methodology, particularly for studying how students learn prompt programming and LLM-based development. The taxonomy framework could be adapted for pedagogical scaffolding design.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Liang et al. (2025) developed 'a taxonomy of 25 tasks prompt programmers do and 51 questions they ask' using a mixed-method study of 16 interviews, 8 observations, and 50 surveys—a rigorous methodology directly transferable to CS education research on LLM-based programming pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Due to the opaqueness of FMs and differences across FM behavior, prompt updates are often unsystematic, resulting in a trial-and-error prompt change process.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The unsystematic, trial-and-error nature of prompt programming mirrors novice programming behavior studied in CS education, suggesting a strong need for metacognitive scaffolding and structured debugging frameworks—directly relevant to researchers working on scaffolding and adaptive learning in STEM education.",
+      "importance": 9,
+      "rect": {
+        "x1": 253.65577697753906,
+        "y1": 295.0714416503906,
+        "x2": 294.0433044433594,
+        "y2": 304.1270751953125
+      },
+      "snippet_for_email": "Liang et al. (2025) note that 'prompt updates are often unsystematic, resulting in a trial-and-error prompt change process'—a finding that motivates the design of metacognitive scaffolding tools and structured pedagogical interventions for teaching prompt programming in CS courses."
+    },
+    {
+      "page": 1,
+      "text": "prompt programming requires the developer to make many changes to their prompt. Yet, the questions developers ask to update their prompt is unknown, despite the answers to these questions affecting how developers plan their changes.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The unknown nature of developer questions during iterative prompt revision is a foundational gap relevant to both AI in CS education and metacognitive scaffolding research—educators cannot design effective scaffolds without understanding what questions learners ask during the prompt engineering process.",
+      "importance": 9,
+      "rect": {
+        "x1": 183.6177215576172,
+        "y1": 284.51953125,
+        "x2": 294.04803466796875,
+        "y2": 293.43646240234375
+      },
+      "snippet_for_email": "Liang et al. (2025) identify that 'the questions developers ask to update their prompt is unknown, despite the answers to these questions affecting how developers plan their changes'—a foundational gap with direct implications for designing metacognitive scaffolding in LLM-based programming education."
+    },
+    {
+      "page": 2,
+      "text": "Asking questions is central to programming tasks like code comprehension, evolution, and debugging. Since questions reveal barriers to developer effectiveness, studying them can inform more usable tool design and better evaluation.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing directly connects question-asking behavior to code comprehension and debugging—core topics in CS education research. It supports the use of question taxonomies as a foundation for designing debugging education tools and requirement elicitation exercises for students learning LLM-based development.",
+      "importance": 8,
+      "rect": {
+        "x1": 134.32913208007812,
+        "y1": 360.9217529296875,
+        "x2": 294.04071044921875,
+        "y2": 369.84771728515625
+      },
+      "snippet_for_email": "Liang et al. (2025) argue that 'asking questions is central to programming tasks like code comprehension, evolution, and debugging' and that 'studying them can inform more usable tool design'—a framework with direct implications for CS education research on LLM-assisted debugging pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "Fault localization to a specific part of a change (Q21, Q22); Fault localization to a part of the code (Q24) or external artifacts (Q24); Suggesting changes to FM to use (Q26) or to the code (Q28)",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "These fault localization and repair questions map directly onto software testing education concepts, particularly debugging and defect localization. They also represent specific, unanswered questions that could anchor curriculum design for teaching systematic testing of LLM-powered applications.",
+      "importance": 8,
+      "rect": {
+        "x1": 384.14215087890625,
+        "y1": 353.75390625,
+        "x2": 506.024169921875,
+        "y2": 359.24176025390625
+      },
+      "snippet_for_email": "Liang et al. (2025) identify key open questions in prompt debugging, including 'fault localization to a specific part of a change' and 'suggesting changes to FM to use or to the code'—representing concrete, unanswered challenges with strong relevance to software testing education curricula."
+    },
+    {
+      "page": 1,
+      "text": "Understanding design rationale (T17); Understanding why a prompt was changed (Q33)",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Design rationale and change justification are foundational concepts in requirements engineering pedagogy. This task and question directly parallel elicitation and specification skills students must learn, suggesting prompt programming contexts as novel teaching vehicles for requirements engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 377.4154052734375,
+        "y1": 315.4715270996094,
+        "x2": 432.8007507324219,
+        "y2": 322.0852355957031
+      },
+      "snippet_for_email": "Liang et al. (2025) identify 'understanding design rationale' and 'understanding why a prompt was changed' as key unsupported tasks in prompt programming—mirroring core competencies in requirements engineering education and offering a novel, motivating context for teaching elicitation and specification skills."
+    },
+    {
+      "page": 1,
+      "text": "with the growing number of prompt programming tools from academia and industry, it remains unclear how well these tools address prompt programming information needs. Thus, understanding the questions developers ask can assess current practice and reveal opportunities to improve tool support and developer productivity.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly identifies an evaluation gap in existing educational and professional tools—directly relevant to PhD researchers studying educational technology effectiveness and novel methodologies for assessing adaptive learning systems targeting LLM-based programming skills.",
+      "importance": 8,
+      "rect": {
+        "x1": 88.59749603271484,
+        "y1": 328.2514343261719,
+        "x2": 175.59165954589844,
+        "y2": 337.30706787109375
+      },
+      "snippet_for_email": "Liang et al. (2025) highlight that 'it remains unclear how well these tools address prompt programming information needs'—identifying an open evaluation challenge directly relevant to PhD research on educational technology effectiveness and adaptive tool design for LLM-based programming education."
+    },
+    {
+      "page": 1,
+      "text": "Identifying relationships between components in prompts (Q3); Identifying dependencies outside of prompts, especially code (Q10, Q11)",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "These unanswered questions about component relationships and dependencies parallel core challenges in requirements engineering—specifically traceability and dependency analysis. They represent concrete open problems suitable for PhD dissertation research at the intersection of SE education and LLM tooling.",
+      "importance": 8,
+      "rect": {
+        "x1": 384.14215087890625,
+        "y1": 252.58892822265625,
+        "x2": 514.7670288085938,
+        "y2": 258.0767822265625
+      },
+      "snippet_for_email": "Liang et al. (2025) identify 'identifying relationships between components in prompts' and 'identifying dependencies outside of prompts, especially code' as unsupported needs—open problems directly analogous to requirements traceability challenges and ripe for PhD-level research in software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "AI capabilities once limited to laborious fine-tuning (e.g., summarization, question answering) can now be achieved just by writing natural language prompts embedded in software. We refer to software containing FM prompts as prompt programs.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This definition of prompt programs as a new form of end-user and developer programming is directly relevant to end-user programming and accessibility research, as natural language interfaces lower barriers to software creation for non-expert programmers.",
+      "importance": 7,
+      "rect": {
+        "x1": 446.7449951171875,
+        "y1": 580.00341796875,
+        "x2": 558.2040405273438,
+        "y2": 589.0590209960938
+      },
+      "snippet_for_email": "Liang et al. (2025) note that 'AI capabilities once limited to laborious fine-tuning can now be achieved just by writing natural language prompts embedded in software'—a shift with profound implications for end-user programming accessibility and the democratization of software development."
+    },
+    {
+      "page": 1,
+      "text": "we then compare the taxonomy with 48 research and commercial tools.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Systematic comparison of a needs taxonomy against existing tools is a replicable methodology for educational technology researchers evaluating whether existing CS education tools adequately support student learning needs—particularly useful for PhD students conducting landscape analyses of LLM-based education tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 282.29931640625,
+        "y1": 394.09161376953125,
+        "x2": 294.046142578125,
+        "y2": 403.03106689453125
+      },
+      "snippet_for_email": "Liang et al. (2025) demonstrate a replicable methodology: comparing 'the taxonomy with 48 research and commercial tools' to identify support gaps. This approach can be directly adapted by educational technology researchers to evaluate whether existing CS education tools meet student and instructor needs."
+    },
+    {
+      "page": 2,
+      "text": "The development of prompt programs is achieved through prompt programming, a highly iterative and self-reflective process.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Characterizing prompt programming as 'highly iterative and self-reflective' directly aligns with metacognitive scaffolding research in STEM education, suggesting that instructional designs emphasizing reflection and iteration (e.g., worked examples with self-explanation prompts) are well-suited for teaching this skill.",
+      "importance": 7,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 119.8640365600586,
+        "x2": 292.3985595703125,
+        "y2": 128.75938415527344
+      },
+      "snippet_for_email": "Liang et al. (2025) characterize prompt programming as 'a highly iterative and self-reflective process'—a description that aligns closely with metacognitive scaffolding theory in STEM education and motivates the design of reflection-centered instructional approaches for teaching LLM-based development."
+    },
+    {
+      "page": 1,
+      "text": "Understanding representativeness of datasets (Q13)",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Dataset representativeness is a key concept in both software testing (test coverage) and requirements validation. This question connects prompt programming practice to software testing education, specifically around how students learn to design and evaluate test inputs for AI-powered systems.",
+      "importance": 6,
+      "rect": {
+        "x1": 384.14215087890625,
+        "y1": 281.8512268066406,
+        "x2": 493.4704284667969,
+        "y2": 287.3390808105469
+      },
+      "snippet_for_email": "Liang et al. (2025) flag 'understanding representativeness of datasets' as an unsupported question in prompt programming—connecting directly to software testing education challenges around input design and test coverage for AI-powered systems, a timely topic for curriculum development."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 1,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 6,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 0
+  }
+}

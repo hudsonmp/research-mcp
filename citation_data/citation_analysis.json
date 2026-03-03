@@ -1,0 +1,190 @@
+{
+  "papers_analyzed": 90,
+  "total_citations": 2586,
+  "unique_researchers": 15,
+  "top_researchers": [
+    {
+      "rank": 1,
+      "name": "Tongshuang Wu",
+      "score": 10,
+      "institution": "Carnegie Mellon University",
+      "research_areas": [
+        "AI/LLM education",
+        "interactive systems"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Leading researcher on LLMs in education, highly cited in your corpus"
+    },
+    {
+      "rank": 2,
+      "name": "Paul Denny",
+      "score": 9,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "AI-assisted programming",
+        "code generation"
+      ],
+      "citation_count": 63,
+      "why_valuable": "Extensive work on AI code generation tools in education, directly relevant to RE pedagogy"
+    },
+    {
+      "rank": 3,
+      "name": "Brett A. Becker",
+      "score": 9,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "CS education",
+        "code quality",
+        "automated feedback"
+      ],
+      "citation_count": 33,
+      "why_valuable": "Research on code quality and feedback systems applicable to requirement validation"
+    },
+    {
+      "rank": 4,
+      "name": "James Prather",
+      "score": 9,
+      "institution": "Abilene Christian University",
+      "research_areas": [
+        "CS education",
+        "programming assessment",
+        "novice programmers"
+      ],
+      "citation_count": 41,
+      "why_valuable": "Work on assessing programming competence relevant to RE skill development"
+    },
+    {
+      "rank": 5,
+      "name": "Andrew Luxton-Reilly",
+      "score": 8,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "programming education research"
+      ],
+      "citation_count": 34,
+      "why_valuable": "Broad CS education expertise, strong methodological approaches"
+    },
+    {
+      "rank": 6,
+      "name": "Juho Leinonen",
+      "score": 8,
+      "institution": "University of Helsinki / Aalto",
+      "research_areas": [
+        "AI-assisted programming",
+        "educational technology"
+      ],
+      "citation_count": 29,
+      "why_valuable": "Research on how students use AI coding assistants"
+    },
+    {
+      "rank": 7,
+      "name": "James Finnie-Ansley",
+      "score": 8,
+      "institution": "Victoria University of Wellington",
+      "research_areas": [
+        "Code generation with LLMs",
+        "programming education"
+      ],
+      "citation_count": 20,
+      "why_valuable": "Work on code generation directly applicable to requirement-to-code scenarios"
+    },
+    {
+      "rank": 8,
+      "name": "Sami Sarsa",
+      "score": 8,
+      "institution": "University of Helsinki",
+      "research_areas": [
+        "CS education",
+        "LLM assistance in programming"
+      ],
+      "citation_count": 19,
+      "why_valuable": "Studies on LLM usage patterns in programming courses"
+    },
+    {
+      "rank": 9,
+      "name": "Philip J. Guo",
+      "score": 8,
+      "institution": "UC San Diego",
+      "research_areas": [
+        "Educational technology",
+        "programming tools (Python Tutor)"
+      ],
+      "citation_count": 12,
+      "why_valuable": "Practical experience with large-scale educational tools, instructor adaptation to AI"
+    },
+    {
+      "rank": 10,
+      "name": "Dastyni Loksa",
+      "score": 7,
+      "institution": "University of Washington",
+      "research_areas": [
+        "Self-regulated learning",
+        "problem-solving in programming"
+      ],
+      "citation_count": 16,
+      "why_valuable": "Cognitive frameworks for programming that could inform RE pedagogy"
+    },
+    {
+      "rank": 11,
+      "name": "Stephen MacNeil",
+      "score": 7,
+      "institution": "UNC Charlotte",
+      "research_areas": [
+        "AI-generated code explanations",
+        "CS education"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Research on using LLMs to generate diverse explanations"
+    },
+    {
+      "rank": 12,
+      "name": "Eddie Antonio Santos",
+      "score": 7,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "Novice-AI interaction",
+        "programming education"
+      ],
+      "citation_count": 14,
+      "why_valuable": "Studies on how novices interact with AI tools like Copilot"
+    },
+    {
+      "rank": 13,
+      "name": "Axel van Lamsweerde",
+      "score": 7,
+      "institution": "Universit\u00e9 catholique de Louvain",
+      "research_areas": [
+        "Goal-oriented requirements engineering"
+      ],
+      "citation_count": 0,
+      "why_valuable": "Pioneer in requirements engineering, foundational work adaptable to education"
+    },
+    {
+      "rank": 14,
+      "name": "Juha Sorva",
+      "score": 7,
+      "institution": "Aalto University",
+      "research_areas": [
+        "Cognitive aspects of programming",
+        "program complexity"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Theoretical foundations for understanding programming cognition"
+    },
+    {
+      "rank": 15,
+      "name": "Stephen H. Edwards",
+      "score": 6,
+      "institution": "Virginia Tech",
+      "research_areas": [
+        "Software testing education",
+        "educational technology"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Experience with educational tools for testing and debugging"
+    }
+  ],
+  "analysis_date": "2026-02-18"
+}

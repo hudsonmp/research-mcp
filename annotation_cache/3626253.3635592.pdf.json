@@ -1,0 +1,209 @@
+{
+  "filename": "3626253.3635592.pdf",
+  "title": "Use of Large Language Models for Extracting Knowledge",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Preliminary results demonstrated a high similarity between course-level knowledge components retrieved from a large language model and that of an expert-generated list.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This core finding validates LLMs as a viable tool for automated curriculum analysis in CS1 courses, directly relevant to AI/LLMs in CS education research and adaptive learning system design.",
+      "importance": 9,
+      "rect": {
+        "x1": 150.02090454101562,
+        "y1": 336.78619384765625,
+        "x2": 294.03460693359375,
+        "y2": 345.752197265625
+      },
+      "snippet_for_email": "According to Niousha et al. (SIGCSE 2024), 'Preliminary results demonstrated a high similarity between course-level knowledge components retrieved from a large language model and that of an expert-generated list.' This suggests LLMs can reliably automate knowledge component extraction, opening pathways for intelligent tutoring and adaptive CS curricula."
+    },
+    {
+      "page": 1,
+      "text": "We plan to extend the work to extract KCs present in student programs and tie missing expected KCs to misconceptions.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This stated future direction represents a clear PhD research opportunity at the intersection of LLMs, automated program analysis, and metacognitive scaffolding—identifying student misconceptions automatically is a high-impact open problem.",
+      "importance": 9,
+      "rect": {
+        "x1": 317.5249938964844,
+        "y1": 323.08819580078125,
+        "x2": 541.9797973632812,
+        "y2": 332.05419921875
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) explicitly state they 'plan to extend the work to extract KCs present in student programs and tie missing expected KCs to misconceptions,' identifying a concrete and high-value research direction for PhD students working on intelligent CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "This study can potentially utilize KC extraction using LLMs to identify student misconceptions and provide personalized feedback.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Personalized feedback via LLM-driven misconception detection is directly relevant to adaptive learning and metacognitive scaffolding research, representing a significant open opportunity in CS education technology.",
+      "importance": 9,
+      "rect": {
+        "x1": 520.3062744140625,
+        "y1": 432.6772155761719,
+        "x2": 558.4208374023438,
+        "y2": 441.6432189941406
+      },
+      "snippet_for_email": "According to Niousha et al. (SIGCSE 2024), 'This study can potentially utilize KC extraction using LLMs to identify student misconceptions and provide personalized feedback,' pointing to a compelling research agenda for novel adaptive educational technology development."
+    },
+    {
+      "page": 1,
+      "text": "Researchers have used LLMs for generating course materials, program repair, and IDE-integrated chatbots. LLMs have the potential to facilitate curriculum development for educators and introduce innovative teaching methods.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage situates the work within the broader landscape of LLM applications in CS education, directly connecting to interests in AI/LLMs for teaching programming, debugging, and code review.",
+      "importance": 8,
+      "rect": {
+        "x1": 474.77471923828125,
+        "y1": 246.3751678466797,
+        "x2": 558.189453125,
+        "y2": 255.34117126464844
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) note that 'Researchers have used LLMs for generating course materials, program repair, and IDE-integrated chatbots,' suggesting a rich ecosystem of LLM-driven CS education tools ripe for further doctoral investigation."
+    },
+    {
+      "page": 1,
+      "text": "educators find it challenging to identify which KCs should be part of the curriculum and to what extent KCs are assessed in course assessment elements.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a concrete pain point in CS curriculum design that parallels challenges in requirements elicitation—determining what must be covered and how to validate coverage is an unsolved pedagogical and engineering problem.",
+      "importance": 8,
+      "rect": {
+        "x1": 232.85423278808594,
+        "y1": 571.1712036132812,
+        "x2": 294.03643798828125,
+        "y2": 580.13720703125
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) highlight that 'educators find it challenging to identify which KCs should be part of the curriculum and to what extent KCs are assessed in course assessment elements,' framing a research gap that bridges CS education and requirements engineering methodology."
+    },
+    {
+      "page": 2,
+      "text": "the KCs generated by LLMs most closely resemble ground truth when prompted with student program and problem description. However, in the third scenario, where GPT3.5 was prompted with only the problem description, the Jaccard index was very close to that of the first scenario.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding on prompt engineering efficiency is methodologically significant for researchers designing LLM-based educational tools, showing that problem descriptions alone can suffice—reducing cost and complexity for scalable deployment.",
+      "importance": 8,
+      "rect": {
+        "x1": 173.29510498046875,
+        "y1": 502.9142150878906,
+        "x2": 294.03424072265625,
+        "y2": 511.8802185058594
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) found that 'GPT3.5 when relying solely on the problem description, can yield responses with a level of similarity comparable to the ideal case, which not only conserves tokens but also holds the potential to reduce the associated cost of automation'—a practical insight for scalable LLM integration in CS education."
+    },
+    {
+      "page": 1,
+      "text": "the discovered KCs by KC-Finder lacked clearly defined expert concepts and required substantial training data. We address both issues by 1) automatically extracting KCs using LLMs and 2) evaluating the effectiveness of KCs extracted through LLM prompting compared to an expert ground-truth KC list.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage clearly articulates the limitations of prior automated approaches and how LLMs address them, defining the research gap and contribution relevant to both AI in CS education and novel educational technology methodology.",
+      "importance": 8,
+      "rect": {
+        "x1": 390.8669738769531,
+        "y1": 388.8412170410156,
+        "x2": 558.4202880859375,
+        "y2": 397.8072204589844
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) note that prior systems 'lacked clearly defined expert concepts and required substantial training data,' motivating their LLM-based approach—an important research gap for PhD students exploring low-resource, expert-aligned educational AI systems."
+    },
+    {
+      "page": 1,
+      "text": "KCs represent the competencies students develop through programming exercises, offering profound insights into learning and demonstrating achievement of learning outcomes. The understanding of KCs empowers educators to create more effective CS curricula.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Knowledge Components map directly to requirement-like specifications of student competencies, connecting this work to requirement engineering pedagogy and the formal specification of learning outcomes.",
+      "importance": 7,
+      "rect": {
+        "x1": 175.63612365722656,
+        "y1": 527.3362426757812,
+        "x2": 294.0382995605469,
+        "y2": 536.30224609375
+      },
+      "snippet_for_email": "As Niousha et al. (SIGCSE 2024) explain, 'KCs represent the competencies students develop through programming exercises, offering profound insights into learning and demonstrating achievement of learning outcomes.' This framework parallels requirements specification in software engineering and offers a bridge for SE education researchers."
+    },
+    {
+      "page": 1,
+      "text": "We performed prompt engineering and identified the prompt most helpful in extracting KCs. This prompt, in case only the program is passed to LLM, is: 'List ONLY the Knowledge Component name(s) for this code.'",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The prompt engineering methodology is directly replicable and informative for researchers building LLM-based tools for code review, debugging instruction, or automated assessment in CS courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 643.6452026367188,
+        "x2": 558.1878662109375,
+        "y2": 652.6112060546875
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) detail their prompt engineering approach, using minimal prompts such as 'List ONLY the Knowledge Component name(s) for this code,' providing a reproducible methodology applicable to LLM-based programming education and automated code analysis research."
+    },
+    {
+      "page": 2,
+      "text": "Due to the cumulative nature of CS1, the importance of KCs dynamically changes over time, and some KCs go into the background (become passive KCs) as they are no longer the point of practice in the new problem.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The distinction between active and passive KCs reflects a sophisticated understanding of scaffolding and adaptive learning progression, directly relevant to researchers in metacognitive scaffolding and adaptive educational technology.",
+      "importance": 7,
+      "rect": {
+        "x1": 185.47393798828125,
+        "y1": 185.10618591308594,
+        "x2": 294.0304260253906,
+        "y2": 194.0721893310547
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) introduce the nuanced concept that 'the importance of KCs dynamically changes over time, and some KCs go into the background (become passive KCs),' a methodological insight relevant to designing adaptive scaffolding systems that track evolving student competencies."
+    },
+    {
+      "page": 2,
+      "text": "the LLMs did not capture the KC 'Chain Conditionals' in the ground truth in any scenarios. Moreover, 'Nested Loops' were only captured by LLMs in the first scenario, but in the other two scenarios, LLMs only captured 'Loops' without specifying the type of loops.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "These specific failure modes reveal LLM limitations in capturing fine-grained programming concepts, a critical finding for researchers designing software testing education tools or precise competency-based assessments.",
+      "importance": 7,
+      "rect": {
+        "x1": 124.19718170166016,
+        "y1": 612.5032348632812,
+        "x2": 200.12290954589844,
+        "y2": 621.46923828125
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) identify specific LLM failure cases—for example, models missed 'Chain Conditionals' entirely and under-specified loop types—highlighting important limitations for researchers deploying LLMs in precise, competency-based CS education contexts."
+    },
+    {
+      "page": 2,
+      "text": "Llama2 generated unrelated components that were not KCs. Such components include 'Lottery Ticket,' 'Restaurant Table Management,' 'Temperature and Season,' taken from the scenario described in the question.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding about hallucination and topic-domain confusion in smaller LLMs is highly relevant for researchers considering LLM reliability in end-user programming or accessible educational tool design.",
+      "importance": 6,
+      "rect": {
+        "x1": 143.1607208251953,
+        "y1": 667.2982177734375,
+        "x2": 294.0311584472656,
+        "y2": 676.2642211914062
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) document that 'Llama2 generated unrelated components that were not KCs,' including domain-specific scenario labels rather than programming concepts—a critical reliability concern for researchers designing LLM-based CS education tools, especially for novice or end-user programming contexts."
+    },
+    {
+      "page": 1,
+      "text": "An essential part of designing an inclusive Computing curriculum is to identify essential topics that students will master.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The framing around inclusive curriculum design connects this work to end-user programming and accessibility research, suggesting LLM-driven KC extraction could support more equitable and accessible CS education.",
+      "importance": 6,
+      "rect": {
+        "x1": 53.48400115966797,
+        "y1": 461.58221435546875,
+        "x2": 294.0332946777344,
+        "y2": 470.5482177734375
+      },
+      "snippet_for_email": "Niousha et al. (SIGCSE 2024) frame their work around the goal that 'designing an inclusive Computing curriculum' requires identifying essential topics students must master, connecting automated KC extraction to broader accessibility and equity goals in CS education research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 2
+  }
+}

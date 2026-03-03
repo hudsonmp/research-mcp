@@ -1,0 +1,209 @@
+{
+  "filename": "Handling_obstacles_in_goal-oriented_requirements_engineering.pdf",
+  "title": "Goal-Oriented",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "This paper presents formal techniques for reasoning about obstacles to the satisfaction of goals, requirements, and assumptions elaborated in the requirements engineering process. A first set of techniques allows obstacles to be generated systematically from goal formulations and domain properties.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The systematic, formal obstacle generation methodology described here maps directly onto scaffolded learning approaches in RE pedagogy—students could follow the same structured process as a worked example or adaptive exercise.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) present 'formal techniques for reasoning about obstacles to the satisfaction of goals...a first set of techniques allows obstacles to be generated systematically from goal formulations and domain properties.' This systematic approach could serve as a scaffolded worked example in RE courses."
+    },
+    {
+      "page": 1,
+      "text": "A key principle in this paper is to handle exceptions at requirements engineering time and at the goal level, so that more freedom is left for resolving them in a satisfactory way.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This principle—handling exceptions early at the goal level—is a key insight for RE pedagogy and for informing how LLMs might assist students in proactively critiquing requirements before implementation begins.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) establish that 'a key principle...is to handle exceptions at requirements engineering time and at the goal level, so that more freedom is left for resolving them in a satisfactory way.' This principle could guide the design of LLM-based RE tutoring tools that prompt students to anticipate obstacles early."
+    },
+    {
+      "page": 1,
+      "text": "The purpose of this paper is to introduce systematic techniques for deidealizing goals, assumptions, and requirements, and to integrate such techniques in a goal-oriented requirements elaboration method in order to derive more complete and realistic requirements from which more robust systems.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The concept of 'deidealizing' requirements is a novel framing with strong pedagogical implications—teaching students not just to specify goals but to stress-test and refine them is an underexplored area in RE education research.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) introduce 'systematic techniques for deidealizing goals, assumptions, and requirements...to derive more complete and realistic requirements.' The concept of deidealizing as a teachable skill represents a significant and underexplored direction for requirements engineering pedagogy research."
+    },
+    {
+      "page": 1,
+      "text": "One major problem requirements engineers are faced with is that first-sketch specifications of goals, requirements, and assumptions tend to be too ideal; such assertions are likely to be occasionally violated in the running system due to unexpected behavior of agents like humans, devices, or software components.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a core research gap in RE practice—over-idealization—which is equally a gap in RE education; students rarely learn to reason about exceptions and violations at requirements time, representing a clear pedagogical opportunity.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) identify that 'first-sketch specifications of goals, requirements, and assumptions tend to be too ideal...likely to be occasionally violated in the running system due to unexpected behavior of agents.' This gap in professional practice suggests a parallel gap in how RE is taught to students."
+    },
+    {
+      "page": 1,
+      "text": "The lack of anticipation of exceptional circumstances may thus lead to unrealistic, unachievable, and/or incomplete requirements. As a consequence, the software developed from those requirements will inevitably result in failures, sometimes with critical consequences on the environment.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly connects requirements quality to software robustness and safety, making it highly relevant for software testing education—students must understand upstream requirements failures as root causes of downstream defects.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) conclude that 'the lack of anticipation of exceptional circumstances may lead to unrealistic, unachievable, and/or incomplete requirements...the software developed from those requirements will inevitably result in failures.' This motivates integrating obstacle analysis into software testing education."
+    },
+    {
+      "page": 1,
+      "text": "A second set of techniques allows resolutions to be generated once the obstacles have been identified thereby. Our techniques are based on a temporal logic formalization of goals and domain properties; they are integrated into an existing method for goal-oriented requirements elaboration.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The two-phase methodology (obstacle identification followed by resolution generation) mirrors a metacognitive scaffolding structure—identify problem, then generate solution—that could be operationalized in educational technology for RE training.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) describe a two-phase approach where 'a second set of techniques allows resolutions to be generated once the obstacles have been identified,' integrated into goal-oriented elaboration. This structured problem-then-resolution workflow is directly adaptable as a metacognitive scaffold for RE learners."
+    },
+    {
+      "page": 1,
+      "text": "Goals represent the roots for detecting conflicts among requirements and for resolving them eventually; goals are generally more stable than the requirements to achieve them. In short, requirements 'implement' goals much the same way as programs implement design specifications.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The analogy between requirements implementing goals and programs implementing design is a powerful pedagogical framing that bridges RE education with programming education, relevant for integrated CS curriculum design.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) draw a compelling analogy: 'requirements implement goals much the same way as programs implement design specifications.' This bridge between RE and programming concepts offers a productive framing for integrated CS education curricula and LLM-based tutoring systems."
+    },
+    {
+      "page": 1,
+      "text": "Requirements engineering is concerned with the elicitation of high-level goals to be achieved by the envisioned system, the refinement of such goals and their operationalization into specifications of services and constraints and the assignment of responsibilities for the resulting requirements to agents such as humans, devices, and software.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This foundational definition directly frames the scope of requirements engineering pedagogy, making it a useful anchor for teaching elicitation, specification, and validation in graduate-level RE courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) define that 'Requirements engineering is concerned with the elicitation of high-level goals to be achieved by the envisioned system, the refinement of such goals and their operationalization into specifications of services and constraints.' This framing is directly relevant to designing RE pedagogy curricula."
+    },
+    {
+      "page": 1,
+      "text": "Goals drive the elaboration of requirements to support them; they provide a completeness criterion for the requirements specification—the specification is complete if all stated goals are met by the specification; they provide a rationale for requirements.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Defining goals as completeness criteria is directly applicable to teaching requirements validation; instructors and automated tools (including LLMs) can use goal satisfaction as a concrete, assessable benchmark for student specifications.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) note that goals 'provide a completeness criterion for the requirements specification—the specification is complete if all stated goals are met.' This criterion is directly usable as an automated validation heuristic in LLM-assisted RE education tools."
+    },
+    {
+      "page": 1,
+      "text": "Qualitative reasoning techniques may be used to determine the degree to which high-level goals are satisficed/denied by lower-level goals and requirements. When goals can be formalized, formal reasoning techniques are expected to do more.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The satisficing/denial framework for goal-level reasoning is directly relevant to how AI/LLM tools might be trained or prompted to evaluate student-written requirements against stated system goals in automated feedback systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) describe 'qualitative reasoning techniques used to determine the degree to which high-level goals are satisficed/denied by lower-level goals and requirements.' This framework is a candidate basis for LLM-based automated feedback on student requirements specifications."
+    },
+    {
+      "page": 1,
+      "text": "Planning techniques may be used to generate admissible scenarios showing that some desirable goal is not achieved by the system specified and propose resolution actions. Conversely, declarative goal specifications may be inferred inductively from operational specifications of scenarios.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The bidirectional relationship between scenarios and goal specifications—inferring each from the other—points to a research gap in how educational tools could use scenario-based learning to help students develop goal formulation skills, a natural fit for LLM-assisted pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) note that 'declarative goal specifications may be inferred inductively from operational specifications of scenarios,' suggesting a bidirectional relationship that LLM-based educational tools could exploit to help students iteratively develop and validate requirements through scenario exploration."
+    },
+    {
+      "page": 1,
+      "text": "The elicitation of functional and nonfunctional goals, their organization into a coherent structure and their operationalization into requirements to be assigned to the various agents is, thus, a central aspect of requirements engineering.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage enumerates the core competencies of RE (elicitation, structuring, operationalization, assignment) that should inform curriculum design for RE pedagogy, and maps well onto learning objectives assessable by AI tutoring systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) identify that 'the elicitation of functional and nonfunctional goals, their organization into a coherent structure and their operationalization into requirements...is a central aspect of requirements engineering.' These competencies provide clear, assessable learning objectives for RE pedagogy research and LLM-assisted tutoring design."
+    },
+    {
+      "page": 1,
+      "text": "The various techniques proposed are illustrated and assessed in the context of a real safety-critical system.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Validation through a real safety-critical case study provides an empirical grounding that can serve as a rich worked example for students and as a benchmark dataset for researchers building educational tools around RE.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Lamsweerde & Letier (2000) note that their techniques are 'illustrated and assessed in the context of a real safety-critical system,' providing an empirically grounded case study usable as a worked example in advanced RE courses or as a benchmark for educational tool development."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

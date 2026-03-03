@@ -1,0 +1,149 @@
+{
+  "filename": "user-acceptance-tests.pdf",
+  "title": "A study of user acceptance tests",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "The UAT acceptance criteria are used to determine whether the software system is ready for deployment and should be jointly agreed upon by the developer and user. Acceptance criteria are the criteria that a system or component must satisfy in order to be accepted by the user, customer, or other authorized entity.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The negotiated, collaborative nature of acceptance criteria directly mirrors requirements elicitation processes, making this passage highly relevant to requirements engineering pedagogy and teaching students how to bridge developer and user perspectives.",
+      "importance": 8,
+      "rect": {
+        "x1": 364.5800476074219,
+        "y1": 191.04196166992188,
+        "x2": 481.8999938964844,
+        "y2": 201.1002197265625
+      },
+      "snippet_for_email": "Leung & Wong (1997) emphasize that acceptance criteria 'should be jointly agreed upon by the developer and user'—a collaborative process that maps directly to requirements elicitation and validation skills that are central to software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "most of the existing test strategies are created for the developer rather than the user. The consequences are that some of the critical issues, such as operational procedures and operating environment, are rarely carefully considered during the course of testing.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a fundamental gap in software testing education and practice: user-centered testing is underserved. This is directly relevant to both software testing education and end-user programming/accessibility research, highlighting a pedagogical gap in how testing is taught.",
+      "importance": 7,
+      "rect": {
+        "x1": 109.8900146484375,
+        "y1": 469.8002624511719,
+        "x2": 412.6700744628906,
+        "y2": 479.8002624511719
+      },
+      "snippet_for_email": "Leung & Wong (1997) note that 'most of the existing test strategies are created for the developer rather than the user,' suggesting that operational and environmental concerns are rarely addressed in testing practice—a gap that remains relevant to how we teach software testing today."
+    },
+    {
+      "page": 1,
+      "text": "Since the software user provides the ultimate definition of software quality, a test strategy from the user's point of view is needed.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This user-centric framing of software quality is directly relevant to end-user programming and accessibility research, and raises important pedagogical questions about how requirements validation and acceptance criteria are taught to students.",
+      "importance": 7,
+      "rect": {
+        "x1": 333.5201416015625,
+        "y1": 493.8002624511719,
+        "x2": 461.9501953125,
+        "y2": 503.8002624511719
+      },
+      "snippet_for_email": "As Leung & Wong (1997) argue, 'the software user provides the ultimate definition of software quality,' pointing to the need for user-centered testing strategies—a principle with strong implications for how requirements engineering and testing are taught in CS curricula."
+    },
+    {
+      "page": 2,
+      "text": "The test criteria of UAT is the degree to which the software product and its documentation meet the acceptance criteria.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Explicitly including documentation as part of acceptance criteria is a key insight for requirements engineering pedagogy, as it emphasizes that specification artifacts are themselves testable—an underemphasized concept in CS education.",
+      "importance": 7,
+      "rect": {
+        "x1": 62.360008239746094,
+        "y1": 504.49005126953125,
+        "x2": 408.29010009765625,
+        "y2": 514.4900512695312
+      },
+      "snippet_for_email": "Leung & Wong (1997) state that UAT criteria measure 'the degree to which the software product and its documentation meet the acceptance criteria,' underscoring that documentation quality is a testable artifact—a concept with clear implications for requirements engineering education."
+    },
+    {
+      "page": 1,
+      "text": "our strategy requires the establishment of test planning documentation (test plans, test procedures, test case design) before starting UAT, the formal user sign-off on the test results, and procedures for handling failed test cases.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This pre-test documentation requirement and formal sign-off process mirrors real-world requirements validation workflows, making it a strong candidate for case-based or worked-example instruction in requirements engineering and testing courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 156.25997924804688,
+        "y1": 589.8002319335938,
+        "x2": 461.990234375,
+        "y2": 599.8002319335938
+      },
+      "snippet_for_email": "Leung & Wong (1997) require that 'test planning documentation be established before starting UAT' alongside 'formal user sign-off'—a process-oriented methodology that provides a worked example framework applicable to requirements validation pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "UAT tries to demonstrate the start-to-end functional capabilities of the software system and serves as a final confidence-building activity for the user. The main objective is to evaluate the system readiness for operational use.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The framing of UAT as a 'confidence-building activity' is pedagogically significant, connecting to metacognitive scaffolding in STEM education—students learning to validate software must also build confidence in evaluation criteria.",
+      "importance": 6,
+      "rect": {
+        "x1": 62.36000061035156,
+        "y1": 166.990234375,
+        "x2": 383.77996826171875,
+        "y2": 176.990234375
+      },
+      "snippet_for_email": "Leung & Wong (1997) describe UAT as 'a final confidence-building activity for the user,' emphasizing readiness evaluation—a framing that has interesting parallels to metacognitive scaffolding approaches in CS education research."
+    },
+    {
+      "page": 1,
+      "text": "our strategy also establishes a well-defined acceptance criteria. In Section 2, we compare UAT with other test phases including unit test, integration test, and system test in terms of several important testing elements.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The comparative methodology across testing phases offers a structured framework that could inform how software testing courses scaffold student understanding from unit to acceptance testing, supporting progressive complexity in educational design.",
+      "importance": 6,
+      "rect": {
+        "x1": 344.22003173828125,
+        "y1": 613.8002319335938,
+        "x2": 462.0900573730469,
+        "y2": 623.8002319335938
+      },
+      "snippet_for_email": "Leung & Wong (1997) propose a structured comparison of testing phases to highlight UAT's uniqueness—a comparative framework that could inform scaffolded instructional design in software testing education courses."
+    },
+    {
+      "page": 1,
+      "text": "Test strategies are the methods for generating test cases based on formally or informally defined criteria of test completeness. In unit tests, both white-box and black-box strategies are typically applied.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The distinction between formal and informal criteria for test completeness is directly relevant to software testing education, particularly in designing assignments or rubrics that help students understand what 'done' means in testing contexts.",
+      "importance": 6,
+      "rect": {
+        "x1": 188.9100341796875,
+        "y1": 469.8002624511719,
+        "x2": 260.4800720214844,
+        "y2": 479.8002624511719
+      },
+      "snippet_for_email": "Leung & Wong (1997) define test strategies as 'methods for generating test cases based on formally or informally defined criteria of test completeness'—a definition relevant to how testing concepts are structured and assessed in CS education."
+    },
+    {
+      "page": 1,
+      "text": "This strategy makes use of the previously established technology; incorporating the operational profile for testing and the use of ISO9000 standards for software development.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The integration of operational profiles with formal standards like ISO9000 represents a structured methodology that could inform how requirements engineering pedagogy teaches students to connect real-world operational data with formal specification requirements.",
+      "importance": 5,
+      "rect": {
+        "x1": 239.51002502441406,
+        "y1": 553.8002319335938,
+        "x2": 462.0400085449219,
+        "y2": 563.8002319335938
+      },
+      "snippet_for_email": "Leung & Wong (1997) describe a UAT strategy incorporating 'the operational profile for testing and the use of ISO9000 standards,' offering a methodology that bridges empirical usage data with formal requirements—relevant to teaching specification and validation."
+    }
+  ],
+  "total_annotations": 9,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

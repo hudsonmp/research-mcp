@@ -1,0 +1,209 @@
+{
+  "filename": "comp-thinking.pdf",
+  "title": "Computational Thinking",
+  "annotations": [
+    {
+      "page": 3,
+      "text": "Conceptualizing, not programming. Computer science is not computer programming. Thinking like a computer scientist means more than being able to program a computer. It requires thinking at multiple levels of abstraction.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This distinction is critical for AI/LLM-in-CS-education research: if LLMs can generate code, the educational goal must shift toward higher-order conceptualization, reinforcing the need for tools that develop abstract reasoning rather than just syntax production.",
+      "importance": 9,
+      "rect": {
+        "x1": 55.5,
+        "y1": 190.52313232421875,
+        "x2": 248.1546173095703,
+        "y2": 202.02313232421875
+      },
+      "snippet_for_email": "Wing (2006) argues that 'computer science is not computer programming... it requires thinking at multiple levels of abstraction.' In the era of LLM-assisted code generation, this distinction has renewed urgency for CS education researchers designing AI-integrated curricula."
+    },
+    {
+      "page": 1,
+      "text": "A fundamental skill is something every human being must know to function in modern society. Rote means a mechanical routine. Ironically, not until computer science solves the AI Grand Challenge of making computers think like humans will thinking be rote.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Written in 2006, this passage now reads as a prescient research gap: with LLMs approaching the 'AI Grand Challenge,' what remains of non-rote computational thinking for humans to learn, and how should CS education respond? A compelling PhD research question.",
+      "importance": 9,
+      "rect": {
+        "x1": 187.898681640625,
+        "y1": 515.52294921875,
+        "x2": 273.8726806640625,
+        "y2": 527.02294921875
+      },
+      "snippet_for_email": "Wing (2006) noted that thinking would only become 'rote' once computers could think like humans. With the advent of LLMs, this gap is now a pressing research question for CS education: what higher-order skills remain uniquely human and how should pedagogy adapt?"
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking is a fundamental skill for everyone, not just for computer scientists. To reading, writing, and arithmetic, we should add computational thinking to every child's analytical ability.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This foundational claim directly supports CS education research, establishing computational thinking as a universal literacy goal rather than a specialist skill, which underpins pedagogical design for broad audiences including end-user programming and accessibility research.",
+      "importance": 8,
+      "rect": {
+        "x1": 68.48269653320312,
+        "y1": 515.52294921875,
+        "x2": 286.55718994140625,
+        "y2": 527.02294921875
+      },
+      "snippet_for_email": "According to Wing (2006), 'Computational thinking is a fundamental skill for everyone, not just for computer scientists. To reading, writing, and arithmetic, we should add computational thinking to every child's analytical ability.' This foundational argument supports curriculum design research targeting non-specialist learners."
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking is using abstraction and decomposition when attacking a large complex task or designing a large complex system. It is separation of concerns.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Abstraction and decomposition are core scaffolding strategies in CS education; this passage connects computational thinking to metacognitive scaffolding and worked example methodologies used in teaching programming and software engineering.",
+      "importance": 8,
+      "rect": {
+        "x1": 310.6231994628906,
+        "y1": 615.5225219726562,
+        "x2": 523.1432495117188,
+        "y2": 627.0225219726562
+      },
+      "snippet_for_email": "Wing (2006) identifies that 'computational thinking is using abstraction and decomposition when attacking a large complex task or designing a large complex system,' a principle directly applicable to scaffolding design in CS education and software engineering pedagogy research."
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking is reformulating a seemingly difficult problem into one we know how to solve, perhaps by reduction, embedding, transformation, or simulation.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Problem reformulation is a metacognitive strategy central to scaffolding research in STEM education; this passage provides a CS-theoretic vocabulary for metacognitive scaffolding interventions in programming and requirements engineering courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 68.48269653320312,
+        "y1": 515.52294921875,
+        "x2": 164.54217529296875,
+        "y2": 527.02294921875
+      },
+      "snippet_for_email": "Wing (2006) describes computational thinking as 'reformulating a seemingly difficult problem into one we know how to solve, perhaps by reduction, embedding, transformation, or simulation'—a process that maps directly onto metacognitive scaffolding strategies studied in STEM education research."
+    },
+    {
+      "page": 1,
+      "text": "It is having the confidence we can safely use, modify, and influence a large complex system without understanding its every detail.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This concept of confident partial understanding is highly relevant to end-user programming research and accessibility, where learners must interact with complex systems without full technical knowledge—a key challenge for educational tool design.",
+      "importance": 8,
+      "rect": {
+        "x1": 356.73260498046875,
+        "y1": 703.02197265625,
+        "x2": 504.8756408691406,
+        "y2": 714.52197265625
+      },
+      "snippet_for_email": "Wing (2006) highlights the importance of 'having the confidence we can safely use, modify, and influence a large complex system without understanding its every detail'—a disposition central to end-user programming accessibility and a key target for educational scaffolding research."
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking involves solving problems, designing systems, and understanding human behavior, by drawing on the concepts fundamental to computer science.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This definition frames computational thinking as encompassing systems design and problem-solving, directly relevant to requirements engineering pedagogy where students must learn to elicit, specify, and validate system behavior.",
+      "importance": 7,
+      "rect": {
+        "x1": 68.48270416259766,
+        "y1": 615.5221557617188,
+        "x2": 249.3431854248047,
+        "y2": 627.0221557617188
+      },
+      "snippet_for_email": "Wing (2006) defines computational thinking as involving 'solving problems, designing systems, and understanding human behavior, by drawing on the concepts fundamental to computer science.' This framing is directly applicable to requirements engineering pedagogy research."
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking is thinking in terms of prevention, protection, and recovery from worst-case scenarios through redundancy, damage containment, and error correction.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage frames software testing concepts—error correction, damage containment, redundancy—within a broader thinking paradigm, offering a theoretical anchor for software testing education research and curriculum framing.",
+      "importance": 7,
+      "rect": {
+        "x1": 68.48269653320312,
+        "y1": 515.52294921875,
+        "x2": 164.54217529296875,
+        "y2": 527.02294921875
+      },
+      "snippet_for_email": "Wing (2006) connects computational thinking to 'prevention, protection, and recovery from worst-case scenarios through redundancy, damage containment, and error correction,' providing a theoretical basis for framing software testing education within a broader cognitive skills curriculum."
+    },
+    {
+      "page": 3,
+      "text": "A way that humans, not computers, think. Computational thinking is a way humans solve problems; it is not trying to get humans to think like computers. Computers are dull and boring; humans are clever and imaginative.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This human-centered framing is directly relevant to end-user programming and accessibility research, supporting design of educational tools that amplify human creativity rather than mimicking machine processes.",
+      "importance": 7,
+      "rect": {
+        "x1": 55.5,
+        "y1": 340.523193359375,
+        "x2": 238.02772521972656,
+        "y2": 352.023193359375
+      },
+      "snippet_for_email": "Wing (2006) emphasizes that 'computational thinking is a way humans solve problems; it is not trying to get humans to think like computers,' a principle central to end-user programming and accessible educational technology design."
+    },
+    {
+      "page": 1,
+      "text": "Computational thinking will have become ingrained in everyone's lives when words like algorithm and precondition are part of everyone's vocabulary; when nondeterminism and garbage collection take on the meanings used by computer scientists.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This aspirational benchmark for CT literacy suggests a research agenda around vocabulary acquisition and conceptual transfer in CS education, relevant to requirements engineering pedagogy where precise vocabulary (e.g., precondition, postcondition) is foundational.",
+      "importance": 7,
+      "rect": {
+        "x1": 68.48269653320312,
+        "y1": 515.52294921875,
+        "x2": 164.54217529296875,
+        "y2": 527.02294921875
+      },
+      "snippet_for_email": "Wing (2006) envisions computational thinking as fully realized when 'words like algorithm and precondition are part of everyone's vocabulary.' This benchmark offers a measurable literacy goal for CS education researchers, including those focused on requirements engineering terminology acquisition."
+    },
+    {
+      "page": 1,
+      "text": "It is using invariants to describe a system's behavior succinctly and declaratively.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Invariants and declarative specification are core to formal requirements engineering; this passage connects CT to requirements specification skills, supporting pedagogy research that bridges CS foundations with software engineering practice.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Wing (2006) identifies 'using invariants to describe a system's behavior succinctly and declaratively' as a key component of computational thinking, directly linking CT education to formal requirements specification skills central to software engineering pedagogy research."
+    },
+    {
+      "page": 2,
+      "text": "machine learning has transformed statistics. Statistical learning is being used for problems on a scale, in terms of both data size and dimension, unimaginable only a few years ago.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This cross-disciplinary transformation argument supports the case for studying how AI/ML tools like LLMs are now transforming CS education itself, paralleling the interdisciplinary impact Wing describes across other fields.",
+      "importance": 6,
+      "rect": {
+        "x1": 300.47369384765625,
+        "y1": 253.02142333984375,
+        "x2": 478.51678466796875,
+        "y2": 264.52142333984375
+      },
+      "snippet_for_email": "Wing (2006) observed that 'machine learning has transformed statistics,' arguing for computational thinking's cross-disciplinary impact. Researchers can draw a parallel to how LLMs are now transforming CS education pedagogy itself."
+    },
+    {
+      "page": 1,
+      "text": "Computer science's contribution to biology goes beyond the ability to search through vast amounts of sequence data looking for patterns. The hope is that data structures and algorithms—our computational abstractions and methods—can represent the structure of proteins.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This interdisciplinary application of CT abstractions illustrates the transferability of CS concepts that educational technology researchers seek to cultivate, supporting arguments for generalized CT pedagogy beyond traditional programming courses.",
+      "importance": 5,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Wing (2006) illustrates that computational abstractions transfer meaningfully across disciplines, noting CS contributions to biology go beyond data search. This supports educational technology research on teaching transferable CT skills rather than domain-specific programming alone."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 0,
+    "RELEVANCE": 6,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 1
+  }
+}

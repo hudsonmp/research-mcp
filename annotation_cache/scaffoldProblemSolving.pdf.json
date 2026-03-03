@@ -1,0 +1,209 @@
+{
+  "filename": "scaffoldProblemSolving.pdf",
+  "title": "PDL: Scaﬀolding Problem Solving in Programming Courses",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "students with PDL were less likely to give up than students without PDL. By using PDL, students solved more COPs and spent less time on each problem; they became more confident and motivated in handling COPs after using PDL.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This is the central empirical result of the study, demonstrating that structured problem description scaffolding measurably improves student persistence and efficiency — a key finding for educational technology and adaptive learning researchers.",
+      "importance": 10,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "In a study of 185 undergraduates, Lin et al. (ITiCSE 2021) found that 'students with PDL were less likely to give up than students without PDL... students solved more COPs and spent less time on each problem; they became more confident and motivated.' This provides empirical grounding for scaffolded problem-description approaches in programming education."
+    },
+    {
+      "page": 1,
+      "text": "PDL requires students to describe (i) inputs, (ii) constraints, (iii) the optimization objective, and (iv) outputs, based on their problem comprehension. PDL then validates each problem description by (1) compiling a solution program from the description and (2) executing the generated program with predefined test cases.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This directly mirrors requirements elicitation pedagogy — students must specify inputs, constraints, objectives, and outputs, which parallels formal requirements specification activities. The validation-via-compilation loop is analogous to requirement validation workflows.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) report that 'PDL requires students to describe (i) inputs, (ii) constraints, (iii) the optimization objective, and (iv) outputs... PDL then validates each problem description by (1) compiling a solution program from the description and (2) executing the generated program with predefined test cases.' This approach has strong parallels to requirements engineering pedagogy and could inform how we teach specification and validation."
+    },
+    {
+      "page": 1,
+      "text": "PDL suppresses overly complex coding issues that students are not initially ready to encounter. It helps students analyse problems, formulate problem descriptions, learn about the resulting code for formulated problems, and gain the confidence as well as abilities before they independently program for COPs.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This describes a scaffolding mechanism that decouples problem comprehension from solution development — a novel application of worked examples and scaffolding theory in CS education directly relevant to metacognitive scaffolding research in STEM.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) describe how 'PDL suppresses overly complex coding issues that students are not initially ready to encounter... [helping] students analyse problems, formulate problem descriptions, learn about the resulting code.' This scaffolding-by-decoupling methodology offers a compelling model for metacognitive scaffolding research in STEM education."
+    },
+    {
+      "page": 2,
+      "text": "To scaffold the difficulty of programming tasks and better motivate students to enhance PSS via coding, this paper introduces PDL (Problem Description Language). Given the natural-language description of a combinatorial optimization problem (COP), PDL requires students to describe (i) inputs, (ii) constraints, (iii) the optimization objective, and (iv) outputs",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The natural-language-to-structured-specification pipeline in PDL is conceptually adjacent to how LLMs parse and generate requirements or code from natural language — making this work highly relevant to LLM-in-CS-education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 223.7235565185547,
+        "y1": 229.5943145751953,
+        "x2": 295.32745361328125,
+        "y2": 238.47019958496094
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) introduce a system where 'given the natural-language description of a combinatorial optimization problem, PDL requires students to describe inputs, constraints, the optimization objective, and outputs.' This natural-language-to-specification workflow is directly relevant to exploring how LLMs might automate or augment similar pedagogical scaffolding."
+    },
+    {
+      "page": 1,
+      "text": "PDL provides feedback to students, and assists students to adjust their problem comprehension and improve problem descriptions.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Automated, iterative feedback on problem descriptions is a key feature of adaptive learning systems; this is precisely the kind of feedback loop that LLMs could enhance or replace, making this a strong connection to AI in CS education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) show that 'PDL provides feedback to students, and assists students to adjust their problem comprehension and improve problem descriptions.' This iterative feedback mechanism represents a natural integration point for LLM-based tutoring systems in future educational technology research."
+    },
+    {
+      "page": 1,
+      "text": "PDL then validates each problem description by (1) compiling a solution program from the description and (2) executing the generated program with predefined test cases. Based on the compiling and testing results, PDL provides feedback to students",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This validation-via-test-execution loop is a direct instance of software testing education in practice — students learn that correctness is verified through testing, making this highly relevant to software testing education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) report that PDL 'validates each problem description by (1) compiling a solution program from the description and (2) executing the generated program with predefined test cases.' This embedded test-driven validation approach offers a model for integrating software testing concepts early in CS education curricula."
+    },
+    {
+      "page": 1,
+      "text": "PDL's detailed feedback on students' problem descriptions, students were better motivated to solve COPs.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Confirms that detailed, automated feedback on formal problem descriptions (analogous to requirements specifications) is a motivational lever — directly relevant to designing LLM-based feedback systems for requirements engineering and programming courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) conclude that through 'PDL's detailed feedback on students' problem descriptions, students were better motivated to solve COPs.' This finding supports the design of automated, granular feedback systems — including LLM-powered tools — targeting both programming education and requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Beaubouef and Mason reported that in many institutions, 30–40% of CS undergraduates dropped out for reasons like (1) poor math skills and problem solving abilities, (2) poorly designed CS1 lab courses, and (3) lack of practice/feedback.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Establishes a well-documented failure rate in CS education driven by poor problem-solving skills and lack of feedback — directly motivating research into intelligent tutoring, adaptive learning, and AI-assisted feedback systems including LLMs.",
+      "importance": 7,
+      "rect": {
+        "x1": 463.9722900390625,
+        "y1": 689.6495971679688,
+        "x2": 547.624267578125,
+        "y2": 698.6290283203125
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) cite evidence that 'in many institutions, 30–40% of CS undergraduates dropped out for reasons like poor math skills and problem solving abilities... and lack of practice/feedback.' This persistent gap underscores the urgency of scalable feedback mechanisms, including LLM-based approaches, in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Problem solving in Computer Science mainly involves two parts: problem comprehension and solution development. Problem-solving skills (PSS) are important for students to succeed in programming courses. Prior studies show that the lack of such skills in novice developers help explain the tremendously high failure rate in computer science.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The explicit decomposition of problem-solving into comprehension and solution development stages maps directly onto requirements engineering phases (elicitation/understanding vs. specification/implementation), making this framework relevant to RE pedagogy researchers.",
+      "importance": 7,
+      "rect": {
+        "x1": 317.9549865722656,
+        "y1": 196.5861053466797,
+        "x2": 559.24609375,
+        "y2": 205.63687133789062
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) argue that 'problem solving in Computer Science mainly involves two parts: problem comprehension and solution development,' and that 'lack of such skills in novice developers help explain the tremendously high failure rate in computer science.' This decomposition parallels the stages of requirements engineering and suggests cross-disciplinary pedagogical opportunities."
+    },
+    {
+      "page": 1,
+      "text": "The PDL compiler takes in any PDL description, goes through five phases, and generates a solution program in C",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The automated code generation from structured student descriptions is a precursor to end-user programming paradigms and is directly relevant to accessibility and end-user programming research, as it lowers the barrier between problem specification and executable code.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) describe how 'the PDL compiler takes in any PDL description, goes through five phases, and generates a solution program in C.' This automated specification-to-code pipeline is relevant to end-user programming and accessibility research, as it allows non-expert users to produce executable programs through structured descriptions."
+    },
+    {
+      "page": 2,
+      "text": "when programming tasks (e.g., COPs) are very difficult, students can become less motivated to solve problems, lose opportunities to further improve PSS, and even drop out",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies motivation collapse under task difficulty as a critical open problem in CS education — a gap that adaptive learning systems, intelligent tutoring, and LLM-based hint generation are well-positioned to address.",
+      "importance": 7,
+      "rect": {
+        "x1": 219.71240234375,
+        "y1": 207.541748046875,
+        "x2": 294.036376953125,
+        "y2": 216.5969696044922
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) identify that 'when programming tasks are very difficult, students can become less motivated to solve problems, lose opportunities to further improve PSS, and even drop out.' This motivation gap represents a key research opportunity for adaptive learning and LLM-based scaffolding systems in CS education."
+    },
+    {
+      "page": 2,
+      "text": "we conducted a user study with 185 undergraduates and asked the students to solve COPs with or without PDL.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The controlled between-subjects user study design with a relatively large sample (185 undergraduates) provides a methodological template for CS education researchers designing empirical studies of educational tools.",
+      "importance": 6,
+      "rect": {
+        "x1": 175.85720825195312,
+        "y1": 371.93475341796875,
+        "x2": 294.03192138671875,
+        "y2": 380.9766540527344
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) evaluated their approach by conducting 'a user study with 185 undergraduates and asked the students to solve COPs with or without PDL.' This controlled study design offers a replicable methodological template for empirical CS education research involving novel scaffolding tools."
+    },
+    {
+      "page": 3,
+      "text": "students can improve PSS and computational thinking via programming. For example, Salehi et al. observed that when solving problems irrelevant to their majors, CS students performed significantly better than students in other majors; Salehi et al. also found CS programming assignments to be highly effective in helping students develop PSS.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This positions programming as a transferable problem-solving training ground, supporting the case for integrating structured programming tasks (potentially LLM-assisted) across STEM disciplines as a metacognitive scaffold.",
+      "importance": 6,
+      "rect": {
+        "x1": 213.63079833984375,
+        "y1": 158.8857421875,
+        "x2": 294.0365295410156,
+        "y2": 167.9409637451172
+      },
+      "snippet_for_email": "Lin et al. (ITiCSE 2021) cite evidence that 'CS programming assignments [are] highly effective in helping students develop PSS,' even for problems outside students' majors. This supports the broader case for structured programming scaffolds — including LLM-assisted ones — as cross-disciplinary metacognitive training tools in STEM education."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 5,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

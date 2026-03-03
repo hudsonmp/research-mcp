@@ -1,0 +1,209 @@
+{
+  "filename": "io-codegen-accuracy.pdf",
+  "title": "Test-driven",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "participants using the proposed workflow are significantly more likely to correctly evaluate AI generated code, and report significantly less task-induced cognitive load.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly supports the use of LLMs in CS education contexts by showing measurable improvements in code evaluation accuracy and reduced cognitive load, both critical factors in programming pedagogy and metacognitive scaffolding research.",
+      "importance": 10,
+      "rect": {
+        "x1": 139.05841064453125,
+        "y1": 358.10406494140625,
+        "x2": 300.0233154296875,
+        "y2": 367.0704650878906
+      },
+      "snippet_for_email": "According to Fakhoury et al. (2024), 'participants using the proposed workflow are significantly more likely to correctly evaluate AI generated code, and report significantly less task-induced cognitive load.' This suggests TICODER-style interactive frameworks may have direct applicability in CS education settings where managing cognitive load is essential."
+    },
+    {
+      "page": 1,
+      "text": "we observe an average absolute improvement of 45.97% in the pass@1 code generation accuracy for both datasets and across all LLMs within 5 user interactions, in addition to the automatic generation of accompanying unit tests.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The 45.97% improvement in code generation accuracy through iterative user interaction is highly relevant to software testing education, demonstrating how test-driven workflows can scaffold both code correctness and test generation simultaneously.",
+      "importance": 10,
+      "rect": {
+        "x1": 239.93934631347656,
+        "y1": 407.9171142578125,
+        "x2": 300.0231628417969,
+        "y2": 416.8835144042969
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) report 'an average absolute improvement of 45.97% in the pass@1 code generation accuracy for both datasets and across all LLMs within 5 user interactions, in addition to the automatic generation of accompanying unit tests.' This empirical result opens compelling questions about applying such workflows in classroom-based programming instruction."
+    },
+    {
+      "page": 2,
+      "text": "we propose the workflow of test-driven interactive code generation (TICODER) to (a) clarify (i.e., partially formalize) user intent through generated tests, and (b) generate a ranked list of code that is consistent with such tests.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "TICODER's dual goals of intent clarification and ranked code generation mirror core requirements engineering pedagogy challenges — teaching students to elicit, specify, and validate requirements — making this methodology directly transferable to RE education research.",
+      "importance": 9,
+      "rect": {
+        "x1": 48.96403503417969,
+        "y1": 104.52703857421875,
+        "x2": 216.89651489257812,
+        "y2": 114.66610717773438
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) propose 'the workflow of test-driven interactive code generation (TICODER) to (a) clarify (i.e., partially formalize) user intent through generated tests, and (b) generate a ranked list of code that is consistent with such tests.' This methodology offers a novel model for teaching requirements elicitation and specification through interactive AI-assisted workflows."
+    },
+    {
+      "page": 1,
+      "text": "natural language prompts crafted by users may not always fully capture their intent, as they may contain ambiguous language and lack of nuance. More importantly, it is not possible to automatically evaluate whether code generated from a natural language prompt is correct.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap — the inherent ambiguity of natural language specifications and the inability to auto-validate correctness — is foundational to both requirements engineering pedagogy and end-user programming research, where non-expert users struggle to express precise intent.",
+      "importance": 9,
+      "rect": {
+        "x1": 88.89412689208984,
+        "y1": 629.2105102539062,
+        "x2": 300.0215148925781,
+        "y2": 639.173095703125
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) identify that 'natural language prompts crafted by users may not always fully capture their intent, as they may contain ambiguous language and lack of nuance.' This articulates a core open problem connecting LLM-based code generation to requirements engineering education and end-user programming accessibility."
+    },
+    {
+      "page": 2,
+      "text": "the generated tests not only help make natural language intent more precise and prune incorrect suggestions generated by the LLM, but can also serve as debugging aid for remaining suggestions and regression tests for future code edits.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This multi-purpose role of LLM-generated tests — as intent clarifiers, debugging aids, and regression tests — has direct implications for how testing education can be integrated with AI-assisted programming instruction across multiple learning objectives.",
+      "importance": 9,
+      "rect": {
+        "x1": 244.88888549804688,
+        "y1": 471.94146728515625,
+        "x2": 300.0218811035156,
+        "y2": 481.9040832519531
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) find that 'generated tests not only help make natural language intent more precise and prune incorrect suggestions generated by the LLM, but can also serve as debugging aid for remaining suggestions and regression tests for future code edits.' This multifunctional role of tests suggests rich opportunities for integrating testing education into AI-assisted programming curricula."
+    },
+    {
+      "page": 1,
+      "text": "it would be desirable to avoid surfacing such subtly incorrect codes by first clarifying, and partially formalizing, the user intent into a checkable specification.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The concept of 'partial formalization' of user intent is directly aligned with requirements engineering pedagogy goals of teaching students to move from informal NL descriptions to verifiable specifications, a core learning objective in RE courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 400.0174255371094,
+        "y1": 504.7392578125,
+        "x2": 563.0354614257812,
+        "y2": 514.7018432617188
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) argue that 'it would be desirable to avoid surfacing such subtly incorrect codes by first clarifying, and partially formalizing, the user intent into a checkable specification.' This framing connects LLM-assisted coding directly to requirement specification pedagogy and offers a model for scaffolding formalization skills."
+    },
+    {
+      "page": 1,
+      "text": "prior research has shown that it can be difficult for users to manually provide a sufficient number of test cases to disambiguate suggestions upfront.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap is critical for software testing education research — if even experienced developers struggle to write sufficient test cases, it underscores the need for novel pedagogical approaches and scaffolding tools for teaching test-driven development.",
+      "importance": 8,
+      "rect": {
+        "x1": 363.95220947265625,
+        "y1": 684.0662841796875,
+        "x2": 563.0347900390625,
+        "y2": 694.0288696289062
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) note that 'prior research has shown that it can be difficult for users to manually provide a sufficient number of test cases to disambiguate suggestions upfront.' This finding motivates new directions in software testing education, particularly around scaffolding test case generation for novice programmers."
+    },
+    {
+      "page": 1,
+      "text": "Inspired by findings around example generation and disambiguation techniques in Programming By Examples (PBE), and recent emerging ability of LLMs to generate tests, in this paper, we propose leveraging user-feedback through LLM-generated tests to improve the trust and correctness of LLM-generated code.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The grounding in Programming By Examples (PBE) connects this work to end-user programming and accessibility research, while the use of LLM-generated tests as scaffolding mirrors worked-example methodologies in educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 321.9399108886719,
+        "y1": 719.9322509765625,
+        "x2": 354.5873107910156,
+        "y2": 729.8948364257812
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) draw inspiration from 'example generation and disambiguation techniques in Programming By Examples (PBE)' to propose 'leveraging user-feedback through LLM-generated tests.' This cross-pollination of PBE and LLM testing offers a promising methodology for end-user programming accessibility and scaffolded learning research."
+    },
+    {
+      "page": 2,
+      "text": "the utility of the interactive framework is contingent upon (a) the ability of LLMs to generate useful tests, and (b) the cost-benefit trade-off of the overhead of user interaction versus the benefit on pruning and ranking of code suggestions.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This cost-benefit framing is directly relevant to adaptive learning systems research — understanding when and how much scaffolding to provide is a core challenge in educational technology design and metacognitive scaffolding.",
+      "importance": 8,
+      "rect": {
+        "x1": 188.530029296875,
+        "y1": 579.0894165039062,
+        "x2": 300.0214538574219,
+        "y2": 589.052001953125
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) identify that interactive framework utility depends on 'the cost-benefit trade-off of the overhead of user interaction versus the benefit on pruning and ranking of code suggestions.' This framing maps cleanly onto adaptive scaffolding research questions in educational technology, suggesting optimal interaction design as a PhD research direction."
+    },
+    {
+      "page": 1,
+      "text": "subtle bugs may be overlooked, with significant downstream impacts. In fact, several recent works exploring developer-AI interaction have highlighted the need for mechanisms to facilitate verification of AI-generated code, such as those that allow users to use tests that disambiguate between the different code suggestions.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The problem of users accepting subtly buggy AI-generated code is highly relevant to CS education, where students using Copilot-style tools may develop false confidence — motivating research into pedagogical interventions and code review scaffolding.",
+      "importance": 8,
+      "rect": {
+        "x1": 425.77069091796875,
+        "y1": 612.3352661132812,
+        "x2": 563.03564453125,
+        "y2": 622.2978515625
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) warn that 'subtle bugs may be overlooked, with significant downstream impacts,' highlighting 'the need for mechanisms to facilitate verification of AI-generated code.' This concern is directly applicable to CS education research on how students interact with and critically evaluate LLM-generated code suggestions."
+    },
+    {
+      "page": 2,
+      "text": "in cases where the user is unable to validate tests, e.g. for tests that require intricate testing frameworks, the workflow may not be tenable.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This acknowledged limitation points to an open research challenge relevant to both software testing education and end-user programming accessibility — how to support users with limited testing expertise in validating complex test cases.",
+      "importance": 7,
+      "rect": {
+        "x1": 48.96399688720703,
+        "y1": 555.179443359375,
+        "x2": 300.02154541015625,
+        "y2": 565.1420288085938
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) acknowledge that 'in cases where the user is unable to validate tests, e.g. for tests that require intricate testing frameworks, the workflow may not be tenable.' This limitation highlights a PhD-level research opportunity in designing accessible testing scaffolds for novice and end-user programmers."
+    },
+    {
+      "page": 1,
+      "text": "Through a mixed methods user study with 15 programmers, we present an empirical evaluation of the effectiveness of the workflow to improve code generation accuracy.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The mixed-methods user study design combining quantitative accuracy metrics with qualitative user experience data provides a methodological model for CS education researchers studying human-AI interaction in programming contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 142.8780975341797,
+        "y1": 328.2160339355469,
+        "x2": 300.023193359375,
+        "y2": 337.18243408203125
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) conduct 'a mixed methods user study with 15 programmers' to empirically evaluate their interactive workflow. This methodological approach — combining performance metrics with user experience measures — offers a replicable template for CS education researchers studying LLM-assisted programming tools."
+    },
+    {
+      "page": 1,
+      "text": "Commercial offerings such as GitHub Copilot are widely available, and have been shown to generate a non-trivial fraction of code in real-world scenarios.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The widespread deployment of Copilot establishes the real-world urgency for CS education research on how to teach students to effectively and critically use LLM-based code generation tools, making this paper's findings immediately applicable.",
+      "importance": 6,
+      "rect": {
+        "x1": 99.88287353515625,
+        "y1": 569.759521484375,
+        "x2": 275.01544189453125,
+        "y2": 579.7221069335938
+      },
+      "snippet_for_email": "Fakhoury et al. (2024) note that 'Commercial offerings such as GitHub Copilot are widely available, and have been shown to generate a non-trivial fraction of code in real-world scenarios.' This situates their research within the urgent educational challenge of preparing students to work effectively alongside pervasive AI coding assistants."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 0
+  }
+}

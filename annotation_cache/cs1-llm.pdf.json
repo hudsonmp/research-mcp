@@ -1,0 +1,209 @@
+{
+  "filename": "cs1-llm.pdf",
+  "title": "arXiv:2406.15379v1  [cs.CY]  17 Apr 2024",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "the course was intentionally altered to reduce emphasis on syntax and writing code from scratch. Instead, the course now emphasizes skills needed to successfully produce software with an LLM. This includes explaining code, testing code, and decomposing large problems into small functions that are solvable by an LLM.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This describes a concrete curricular redesign methodology highly relevant to LLM-in-CS-education research, software testing education, and requirement decomposition — a skill closely tied to requirements engineering pedagogy.",
+      "importance": 10,
+      "rect": {
+        "x1": 194.02207946777344,
+        "y1": 407.2648620605469,
+        "x2": 294.2737731933594,
+        "y2": 416.23126220703125
+      },
+      "snippet_for_email": "In CS1-LLM, Vadaparty et al. describe how 'the course now emphasizes skills needed to successfully produce software with an LLM,' including 'explaining code, testing code, and decomposing large problems into small functions.' This methodological shift offers a replicable model for LLM-integrated CS1 instruction."
+    },
+    {
+      "page": 1,
+      "text": "much research has demonstrated that GPT-4 can solve CS1 problems at the level of a top student in the course [14]. Capabilities of LLMs are increasing rapidly, leading instructors to worry about what their programming courses should look like now.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly motivates redesigning CS1 curricula around LLMs and is foundational for any researcher studying AI/LLMs in CS education. It establishes the urgency of the pedagogical challenge.",
+      "importance": 9,
+      "rect": {
+        "x1": 505.0722961425781,
+        "y1": 480.9958801269531,
+        "x2": 558.2001953125,
+        "y2": 489.9622802734375
+      },
+      "snippet_for_email": "Vadaparty et al. note that 'GPT-4 can solve CS1 problems at the level of a top student in the course,' raising urgent questions about how introductory programming courses must evolve. This finding directly motivates new research into LLM-integrated pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "There is lack of consensus on what the community believes constitute fundamentals that should be learned with and without LLMs. We therefore aimed to ensure that students would emerge from the course with fluency in coding both with and without LLM support.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly identifies an open research question about what constitutes CS1 fundamentals in the LLM era, representing a significant gap that PhD students could investigate through curriculum studies or Delphi studies with educators.",
+      "importance": 9,
+      "rect": {
+        "x1": 273.0179443359375,
+        "y1": 393.3248596191406,
+        "x2": 294.0454406738281,
+        "y2": 402.291259765625
+      },
+      "snippet_for_email": "Vadaparty et al. identify a critical open question: 'There is lack of consensus on what the community believes constitute fundamentals that should be learned with and without LLMs.' This gap represents a rich area for future empirical and curriculum research in CS education."
+    },
+    {
+      "page": 1,
+      "text": "students were given three large, open-ended projects in three separate domains (data science, image processing, and game design) that allowed them to showcase their creativity in topics of their choosing.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Open-ended, domain-spanning projects represent a novel pedagogical approach relevant to end-user programming, accessibility, and adaptive learning research, demonstrating how LLMs can scaffold creative, student-directed work.",
+      "importance": 8,
+      "rect": {
+        "x1": 132.0454559326172,
+        "y1": 473.01788330078125,
+        "x2": 294.0472106933594,
+        "y2": 481.9842834472656
+      },
+      "snippet_for_email": "Vadaparty et al. report that students 'were given three large, open-ended projects in three separate domains (data science, image processing, and game design),' enabling creative, self-directed learning enabled by LLM scaffolding — a promising model for adaptive and end-user programming education."
+    },
+    {
+      "page": 2,
+      "text": "researchers have found that assignments in school tend to ask students to write code from scratch rather than having students learn to read and modify code as is commonly done in industry work, and that school assignments often focus on writing small standalone programs rather than adding features to existing",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage highlights the persistent gap between CS education and industry software engineering practice — directly relevant to requirements engineering pedagogy and software engineering education reform, and a natural motivator for PhD research.",
+      "importance": 8,
+      "rect": {
+        "x1": 253.0701141357422,
+        "y1": 513.8729248046875,
+        "x2": 294.0437927246094,
+        "y2": 522.8392944335938
+      },
+      "snippet_for_email": "Vadaparty et al. highlight that 'assignments in school tend to ask students to write code from scratch rather than having students learn to read and modify code as is commonly done in industry work,' underscoring a longstanding misalignment between CS pedagogy and professional software engineering practice."
+    },
+    {
+      "page": 1,
+      "text": "incorporating LLMs can allow students to more quickly engage in larger, open-ended projects which have more personal relevance to them and can improve engagement [6]. CS1 students typically work on small, highly constrained problems that do not resemble the software development process [1].",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is relevant to end-user programming and accessibility research — LLMs as scaffolds that lower barriers and enable meaningful, personally relevant projects aligns with end-user programming goals.",
+      "importance": 8,
+      "rect": {
+        "x1": 507.3961486816406,
+        "y1": 667.2979125976562,
+        "x2": 558.2057495117188,
+        "y2": 676.2642822265625
+      },
+      "snippet_for_email": "Vadaparty et al. argue that 'incorporating LLMs can allow students to more quickly engage in larger, open-ended projects which have more personal relevance,' offering evidence that LLM scaffolding can democratize access to authentic software development experiences in introductory courses."
+    },
+    {
+      "page": 1,
+      "text": "we suggest a redesign of introductory programming courses around LLMs, including reprioritizing learning outcomes, for two reasons. First, with the increasing capability of LLMs, the practice of software development and the required skills for programming are evolving.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The call to reprioritize learning outcomes is highly relevant to requirements engineering pedagogy — it implies that eliciting and specifying what students should learn is itself an evolving, research-worthy problem in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 557.7089233398438,
+        "x2": 558.1983032226562,
+        "y2": 566.67529296875
+      },
+      "snippet_for_email": "Vadaparty et al. call for 'a redesign of introductory programming courses around LLMs, including reprioritizing learning outcomes,' arguing that the skills required for programming are fundamentally evolving — a finding with direct implications for CS curriculum requirements engineering and learning outcome design."
+    },
+    {
+      "page": 1,
+      "text": "In addition to frequent, formative assessments of these skills, students were given three large, open-ended projects in three separate domains",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Frequent formative assessment alongside open-ended projects reflects metacognitive scaffolding principles and aligns with best practices in educational technology research, making this directly relevant to novel methodologies in EdTech.",
+      "importance": 7,
+      "rect": {
+        "x1": 143.9572296142578,
+        "y1": 462.0588684082031,
+        "x2": 288.95068359375,
+        "y2": 471.0252685546875
+      },
+      "snippet_for_email": "The CS1-LLM course employed 'frequent, formative assessments' alongside large open-ended projects, as reported by Vadaparty et al., offering a concrete scaffolding methodology applicable to metacognitive support research in STEM education."
+    },
+    {
+      "page": 2,
+      "text": "we designed our new CS1 (CS1-LLM) to help students benefit from the affordances of LLMs. With that overarching goal in mind, we began by establishing the design principles that would guide the development and implementation of our course.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The explicit design-principles-first approach provides a methodological template that PhD researchers in CS education and EdTech can adopt or critique when designing LLM-integrated courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 197.5749053955078,
+        "y1": 261.8179016113281,
+        "x2": 294.2543640136719,
+        "y2": 270.7843017578125
+      },
+      "snippet_for_email": "Vadaparty et al. describe a principled course redesign process, noting they 'began by establishing the design principles that would guide the development and implementation' of CS1-LLM — offering a transferable framework for LLM-integrated educational design research."
+    },
+    {
+      "page": 2,
+      "text": "we taught students early how to install and use GitHub Copilot to help them write Python code. We chose Copilot as it integrates well with VS Code, an IDE that many of our students will use in industry or their later programming projects.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The deliberate choice of GitHub Copilot and industry-standard tooling directly connects to research on preparing students for professional software engineering practice, bridging the CS education–industry gap.",
+      "importance": 7,
+      "rect": {
+        "x1": 257.33538818359375,
+        "y1": 327.5718688964844,
+        "x2": 294.04388427734375,
+        "y2": 336.53826904296875
+      },
+      "snippet_for_email": "Vadaparty et al. selected GitHub Copilot because it 'integrates well with VS Code, an IDE that many of our students will use in industry,' explicitly linking LLM tool selection to workforce readiness — a key concern in software engineering education research."
+    },
+    {
+      "page": 1,
+      "text": "92% of developers in the US are using these tools and that 70% of those developers are seeing benefits such as upskilling and increased productivity [16]. We argue that students should be learning with LLMs to help them prepare for a work force that is using LLMs",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Industry adoption data strongly motivates academic research into LLM-integrated CS education, providing an empirical basis for arguing the relevance of this research agenda to PhD committees and funding bodies.",
+      "importance": 7,
+      "rect": {
+        "x1": 534.7222290039062,
+        "y1": 601.5438842773438,
+        "x2": 558.203857421875,
+        "y2": 610.51025390625
+      },
+      "snippet_for_email": "Citing GitHub survey data that '92% of developers in the US are using these tools,' Vadaparty et al. make a compelling case that LLM-integrated CS education is not optional but essential — providing strong justification for research programs in this space."
+    },
+    {
+      "page": 5,
+      "text": "students reported that they appreciated learning with the assistance of the LLM and that they interacted with the LLM in a variety of ways when writing code. We provide lessons learned for instructors who may wish to incorporate LLMs into their course.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Positive student reception and diverse LLM interaction patterns are key findings for researchers designing adaptive learning systems and metacognitive scaffolding tools, suggesting students naturally develop varied LLM usage strategies.",
+      "importance": 7,
+      "rect": {
+        "x1": 88.4542236328125,
+        "y1": 459.0788879394531,
+        "x2": 161.31663513183594,
+        "y2": 468.0452880859375
+      },
+      "snippet_for_email": "Vadaparty et al. report that 'students appreciated learning with the assistance of the LLM and interacted with the LLM in a variety of ways when writing code,' suggesting that LLM-integrated CS1 is both well-received and produces diverse, learner-driven interaction patterns worth further study."
+    },
+    {
+      "page": 2,
+      "text": "on some assessments we did not allow the use of Copilot. Our second design principle is to prepare students to enter a workforce where the use of LLMs will be the norm.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The deliberate alternation between LLM-assisted and unassisted assessments is a novel methodological approach to scaffolding and assessment design, directly relevant to researchers studying adaptive learning and metacognitive scaffolding in STEM.",
+      "importance": 7,
+      "rect": {
+        "x1": 261.89068603515625,
+        "y1": 459.0788879394531,
+        "x2": 294.0470275878906,
+        "y2": 468.0452880859375
+      },
+      "snippet_for_email": "Vadaparty et al. employed a dual-assessment methodology — allowing Copilot on some assessments while prohibiting it on others — to ensure 'fluency in coding both with and without LLM support,' offering a nuanced scaffolding design relevant to adaptive learning research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

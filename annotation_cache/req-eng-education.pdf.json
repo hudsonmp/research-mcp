@@ -1,0 +1,209 @@
+{
+  "filename": "req-eng-education.pdf",
+  "title": "A systematic literature review of requirements engineering education",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "we discuss open opportunities in RE education, such as training for security requirements and supply chain risk management, as well as developing a pedagogical foundation grounded in evidence of effective instructional approaches.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly identifies two open research opportunities — security requirements education and evidence-based pedagogy — making this a direct pointer for PhD students seeking dissertation topics in RE education. Connects to novel educational methodology interests.",
+      "importance": 10,
+      "rect": {
+        "x1": 51.02360153198242,
+        "y1": 343.4950866699219,
+        "x2": 363.9465637207031,
+        "y2": 358.5850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) explicitly call for 'developing a pedagogical foundation grounded in evidence of effective instructional approaches' as an open opportunity, signaling a clear research gap this work could address."
+    },
+    {
+      "page": 1,
+      "text": "We need a clear understanding of what to teach (i.e., learning objectives), as well as what educational approaches are the most effective, who the learners are, and what learning outcomes to strive for.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Frames the central open problem of the field: there is no consensus on RE learning objectives or evidence-based effective instructional approaches. This is a foundational gap that PhD research on RE pedagogy, adaptive learning, or LLM-assisted instruction could address.",
+      "importance": 10,
+      "rect": {
+        "x1": 317.48358154296875,
+        "y1": 680.9951171875,
+        "x2": 546.75537109375,
+        "y2": 696.0850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) identify that the field lacks 'a clear understanding of what to teach' and 'what educational approaches are the most effective,' making this a foundational research gap directly addressable through empirical educational technology studies."
+    },
+    {
+      "page": 1,
+      "text": "Key trends in RE instruction of the past decade include involvement of real or realistic stakeholders, teaching predominantly elicitation as an RE activity, and increasing student factors such as motivation or communication skills.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly relevant to RE pedagogy research interests, confirming elicitation as the dominant instructional focus while highlighting soft-skill development as an emerging trend. This points to gaps in teaching other RE activities like validation and specification.",
+      "importance": 9,
+      "rect": {
+        "x1": 88.14160919189453,
+        "y1": 318.4950866699219,
+        "x2": 405.56829833984375,
+        "y2": 333.5850830078125
+      },
+      "snippet_for_email": "In their systematic review, Daun et al. (2023) identified that 'teaching predominantly elicitation as an RE activity' is a key trend, suggesting that specification and validation remain underserved areas in RE education research."
+    },
+    {
+      "page": 1,
+      "text": "REE is at best an afterthought in many university software engineering curricula, focusing on lecture-style instruction with few or no realistic examples. In many cases, RE is not instructed in dedicated courses, but instructed as part of a generic software engineering course.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Establishes the core problem motivating RE education research: inadequate curricular coverage and pedagogically weak delivery. This justifies intervention research using tools like LLMs, scaffolding, or adaptive learning to improve RE instruction.",
+      "importance": 9,
+      "rect": {
+        "x1": 505.5526123046875,
+        "y1": 505.9950866699219,
+        "x2": 546.8116455078125,
+        "y2": 521.0850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) document that 'REE is at best an afterthought in many university software engineering curricula, focusing on lecture-style instruction with few or no realistic examples,' underscoring urgent need for innovative pedagogical interventions."
+    },
+    {
+      "page": 1,
+      "text": "graduates only gain a rudimentary understanding of the minimal RE knowledge required by accreditation standards, standard curricula, and bodies of knowledge. On the other hand, the opportunity is lost to give students enough experience to pick the right RE tools for each development project.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Highlights a competency gap between what RE education delivers and what industry requires, directly relevant to designing learning outcomes and scaffolded instructional approaches for RE courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 504.72119140625,
+        "y1": 580.9951171875,
+        "x2": 546.8172607421875,
+        "y2": 596.0850830078125
+      },
+      "snippet_for_email": "According to Daun et al. (2023), current RE education leaves graduates with only 'rudimentary understanding,' and students lose 'the opportunity to pick the right RE tools for each development project,' pointing to a clear need for more structured pedagogical frameworks."
+    },
+    {
+      "page": 1,
+      "text": "it is left to the industry to adequately train their staff to be effective in RE.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies a systemic failure of university RE education to meet industry needs, creating a clear rationale for novel educational interventions. For PhD researchers, this gap between academia and industry is a compelling motivation for applied RE education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 440.4233093261719,
+        "y1": 655.9951171875,
+        "x2": 546.733154296875,
+        "y2": 671.0850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) conclude that because universities underserve RE education, 'it is left to the industry to adequately train their staff' — a systemic gap that novel pedagogical research, including LLM-supported learning environments, could help close."
+    },
+    {
+      "page": 1,
+      "text": "Results show that only a few established author collaborations exist and that RE education research is predominantly published in venues other than the top RE research venues (i.e., in venues other than the RE conference and journal).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding reveals a fragmented research community in RE education, suggesting significant opportunity for new researchers to establish themselves and build collaborations in this space. Particularly relevant for PhD students seeking underexplored publication venues.",
+      "importance": 7,
+      "rect": {
+        "x1": 135.36361694335938,
+        "y1": 293.4950866699219,
+        "x2": 457.3733215332031,
+        "y2": 308.5850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) found that 'RE education research is predominantly published in venues other than the top RE research venues,' indicating the field is fragmented and ripe for new scholarly contributions."
+    },
+    {
+      "page": 1,
+      "text": "elicited and documented requirements artifacts are often incomplete, conflict with one another, and/or suffer from other inadequacies. The quality of how the RE process is conducted immediately impacts the quality of the requirements, which in turn, impacts the quality of the system under development.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Connects RE quality directly to software quality outcomes, which is relevant to software testing education since test design depends heavily on requirements completeness and correctness. This chain of quality dependencies motivates integrated RE-testing pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Daun et al. (2023) establish that 'the quality of how the RE process is conducted immediately impacts the quality of the requirements, which in turn, impacts the quality of the system,' making RE education foundational to software testing education research as well."
+    },
+    {
+      "page": 2,
+      "text": "The RE process must be iterative and perpetually monitored with regard to elicitation, documentation, and validation, as well as tracing requirements from their 'source' (e.g., stakeholders, but also laws and standards) to their 'destination' (e.g., their refinement into more requirements, analysis results, or their implementation into code).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Describes the full RE process including validation and traceability, activities that are underrepresented in current RE education per the paper's own findings. This signals specific curricular gaps where novel instructional approaches including AI-assisted tools could intervene.",
+      "importance": 7,
+      "rect": {
+        "x1": 306.1435852050781,
+        "y1": 242.5258026123047,
+        "x2": 546.6885986328125,
+        "y2": 257.61578369140625
+      },
+      "snippet_for_email": "Daun et al. (2023) describe RE as requiring iterative 'elicitation, documentation, and validation, as well as tracing requirements,' yet their review shows education focuses narrowly on elicitation — a gap where LLM-assisted tools could provide scalable instructional support."
+    },
+    {
+      "page": 2,
+      "text": "Storyboards, personas, user interface mock-ups, and natural language requirements (constrained or not), are useful to communicate ideas quickly with a broad audience of non-technical stakeholders, but lack precision for safety-related applications.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Highlights the tension between accessibility of RE artifacts for non-technical users and their technical precision, directly relevant to end-user programming and accessibility research. LLMs capable of translating between informal and formal requirements could address this gap.",
+      "importance": 7,
+      "rect": {
+        "x1": 351.1124572753906,
+        "y1": 67.52580261230469,
+        "x2": 546.7322387695312,
+        "y2": 82.61579895019531
+      },
+      "snippet_for_email": "Daun et al. (2023) note that informal RE artifacts 'are useful to communicate ideas quickly with a broad audience of non-technical stakeholders, but lack precision,' a tension that AI-assisted RE education tools could help students learn to navigate."
+    },
+    {
+      "page": 1,
+      "text": "Requirements Engineering (RE) is a socio-technical, iterative process to elicit, document, and manage the requirements of a system under development. RE bridges the gap between human users, developers, and managers, i.e., between people with and without software engineering expertise.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames RE as a socio-technical communication discipline, not purely technical, which connects directly to end-user programming and accessibility research interests where bridging expert-novice gaps is central.",
+      "importance": 6,
+      "rect": {
+        "x1": 51.02360153198242,
+        "y1": 32.36515808105469,
+        "x2": 124.70076751708984,
+        "y2": 41.9361572265625
+      },
+      "snippet_for_email": "Daun et al. (2023) describe RE as a process that 'bridges the gap between human users, developers, and managers,' reinforcing the relevance of RE education to end-user programming and accessibility contexts."
+    },
+    {
+      "page": 1,
+      "text": "To lay a foundation, we report on a systematic literature review of the field and provide a systematic map describing the current state of RE education. Doing so allows us to describe how the educational landscape has changed over the last decade.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Establishes the systematic mapping study as the core methodology, providing a replicable framework that future researchers could extend with updated literature searches or apply to adjacent fields like AI-in-education or software testing pedagogy.",
+      "importance": 6,
+      "rect": {
+        "x1": 153.5675811767578,
+        "y1": 268.4950866699219,
+        "x2": 456.6470642089844,
+        "y2": 283.5850830078125
+      },
+      "snippet_for_email": "Daun et al. (2023) employ a systematic literature review and mapping methodology to characterize RE education research, providing a replicable framework that future studies could extend to examine AI-assisted or adaptive learning approaches in RE instruction."
+    },
+    {
+      "page": 2,
+      "text": "interview techniques alone demand careful selection, as stakeholders may respond differently depending on the mode of inquiry. Imagine a focus group for a new mobile app to allow children to self-monitor health symptoms.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Uses a health-monitoring app example involving children as stakeholders to illustrate elicitation complexity, which connects to end-user programming and accessibility themes where diverse, non-expert user groups must be included in requirements processes.",
+      "importance": 5,
+      "rect": {
+        "x1": 117.2516098022461,
+        "y1": 617.52587890625,
+        "x2": 291.6676025390625,
+        "y2": 632.6158447265625
+      },
+      "snippet_for_email": "Daun et al. (2023) illustrate elicitation challenges using a children's health app scenario, noting that vulnerable or non-expert user groups may be 'too intimidated to contribute' — a challenge directly relevant to accessible and inclusive RE education approaches."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 5,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

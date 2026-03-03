@@ -1,0 +1,209 @@
+{
+  "filename": "prompt-ambiguity.pdf",
+  "title": "arXiv:2507.20439v1  [cs.SE]  27 Jul 2025",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "even minor imperfections in task description phrasing can cause significant performance degradation, with contradictory task descriptions resulting in numerous logical errors.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly informs AI/LLM in CS education research: students using LLMs for programming tasks with imprecise prompts will receive degraded code, making prompt quality a critical pedagogical concern for teaching LLM-assisted programming.",
+      "importance": 9,
+      "rect": {
+        "x1": 86.32342529296875,
+        "y1": 472.2230529785156,
+        "x2": 294.041015625,
+        "y2": 481.0993347167969
+      },
+      "snippet_for_email": "Larbi et al. (2025) found that 'even minor imperfections in task description phrasing can cause significant performance degradation, with contradictory task descriptions resulting in numerous logical errors.' This has direct implications for teaching students to write precise prompts when using LLM coding assistants."
+    },
+    {
+      "page": 2,
+      "text": "ambiguity, inconsistency, and incompleteness have been identified as the most prevalent issues in the requirements engineering literature. These types of issues are well known to lead to misinterpretation and faulty implementation, even among human developers, and their impact on automated code generation remains poorly understood.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly identifies an open research problem bridging requirements engineering pedagogy and LLM-based code generation, offering a clear PhD research opportunity at the intersection of RE education and AI-assisted software engineering.",
+      "importance": 9,
+      "rect": {
+        "x1": 159.9876251220703,
+        "y1": 483.31787109375,
+        "x2": 233.29843139648438,
+        "y2": 492.2663269042969
+      },
+      "snippet_for_email": "Larbi et al. (2025) identify that 'ambiguity, inconsistency, and incompleteness...are well known to lead to misinterpretation and faulty implementation, even among human developers, and their impact on automated code generation remains poorly understood' — pointing to a rich PhD research opportunity bridging RE pedagogy and LLM robustness."
+    },
+    {
+      "page": 2,
+      "text": "we propose a systematic method for deriving unclear task descriptions by applying controlled mutations to human-crafted requirements from HumanEval and MBPP. Specifically, we create ambiguous descriptions by introducing phrases with multiple plausible interpretations; contradictory descriptions by inserting conflicting or incompatible requirements; and incomplete descriptions by omitting critical task constraints.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This controlled mutation methodology could be directly adapted as a pedagogical tool: instructors could use similar mutation strategies to create exercises teaching students to identify and repair ambiguous, contradictory, or incomplete requirements — a novel worked-example approach for RE education.",
+      "importance": 9,
+      "rect": {
+        "x1": 157.59823608398438,
+        "y1": 689.5924072265625,
+        "x2": 294.21710205078125,
+        "y2": 698.6480102539062
+      },
+      "snippet_for_email": "Larbi et al. (2025) propose 'a systematic method for deriving unclear task descriptions by applying controlled mutations,' categorized as ambiguous, contradictory, and incomplete — a methodology that could be repurposed as scaffolded exercises in requirements engineering courses."
+    },
+    {
+      "page": 1,
+      "text": "while larger models tend to be more resilient than smaller variants, they are not immune to the challenges posed by unclear requirements.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "For CS education researchers deploying LLMs as tutoring or code-review tools, this finding warns that even state-of-the-art models cannot be assumed to handle the imprecise descriptions typical of novice students, motivating scaffolding interventions.",
+      "importance": 8,
+      "rect": {
+        "x1": 273.8787841796875,
+        "y1": 494.1003723144531,
+        "x2": 294.04302978515625,
+        "y2": 503.0308532714844
+      },
+      "snippet_for_email": "Larbi et al. (2025) demonstrate that 'while larger models tend to be more resilient than smaller variants, they are not immune to the challenges posed by unclear requirements,' suggesting that educators cannot simply rely on more powerful models to compensate for poor student prompt quality."
+    },
+    {
+      "page": 1,
+      "text": "Quality requirements are a critical ingredient for producing software that meets user needs and business objectives. According to the IEEE Recommended Practice for Software Requirements Specifications, high-quality requirements should be unambiguous, complete, and consistent",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing directly connects LLM code generation robustness to classical requirements engineering pedagogy, making the paper highly relevant to researchers teaching requirements elicitation and specification in software engineering courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 645.7564086914062,
+        "x2": 276.28607177734375,
+        "y2": 654.81201171875
+      },
+      "snippet_for_email": "Larbi et al. (2025) ground their work in requirements engineering principles, noting that 'high-quality requirements should be unambiguous, complete, and consistent,' then empirically demonstrate how violations of these properties degrade LLM-generated code — a compelling motivator for teaching RE rigorously alongside LLM tools."
+    },
+    {
+      "page": 1,
+      "text": "existing benchmarks make somewhat simplistic assumptions regarding the quality of requirements used to task descriptions code generation...task descriptions in HumanEval and MBPP are typically crafted by experts and target relatively simple and well-known problems. This makes them unrepresentative of the imperfect and variable-quality requirements that arise in real-world settings",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This benchmark realism gap is directly relevant to educational technology researchers: assessments of LLMs as CS education tools similarly rely on idealized benchmarks, suggesting a need for more ecologically valid evaluation datasets reflecting actual student-generated prompts.",
+      "importance": 8,
+      "rect": {
+        "x1": 366.0922546386719,
+        "y1": 535.1024169921875,
+        "x2": 533.3036499023438,
+        "y2": 544.1580200195312
+      },
+      "snippet_for_email": "Larbi et al. (2025) argue that standard benchmarks are 'unrepresentative of the imperfect and variable-quality requirements that arise in real-world settings,' a gap equally relevant to evaluating LLMs as CS education tools, where student-generated prompts are rarely expert-crafted."
+    },
+    {
+      "page": 1,
+      "text": "Our results underscore the critical need for developing LLMs that are not only powerful but also robust to the imperfections inherent in natural user tasks, highlighting important considerations for improving model training strategies, designing more realistic evaluation benchmarks, and ensuring reliable deployment in practical software development environments.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The call for more realistic benchmarks and robust training strategies opens explicit research directions for CS education researchers interested in designing adaptive LLM-based tutoring systems that can handle the imprecise, ambiguous descriptions typical of learners.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 548.8583374023438,
+        "x2": 294.0450439453125,
+        "y2": 557.8381958007812
+      },
+      "snippet_for_email": "Larbi et al. (2025) call for 'improving model training strategies, designing more realistic evaluation benchmarks, and ensuring reliable deployment,' research directions that align closely with designing adaptive LLM-based educational tools robust to novice learners' imprecise task descriptions."
+    },
+    {
+      "page": 1,
+      "text": "This paradigm shift allows for a new interaction model in software engineering, where developers specify programming tasks in natural language and integrate the LLM-produced code into the software code base.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This describes an end-user programming paradigm where natural language replaces code as the primary interface, directly relevant to end-user programming and accessibility research, and raises questions about how to teach non-expert users to write effective natural language task descriptions.",
+      "importance": 7,
+      "rect": {
+        "x1": 488.3714294433594,
+        "y1": 403.73004150390625,
+        "x2": 558.2023315429688,
+        "y2": 412.6063232421875
+      },
+      "snippet_for_email": "Larbi et al. (2025) describe a paradigm where 'developers specify programming tasks in natural language and integrate the LLM-produced code,' which extends naturally to end-user programming contexts where accessibility depends critically on users' ability to articulate clear task descriptions."
+    },
+    {
+      "page": 2,
+      "text": "we address this gap by conducting the first empirical study of code LLM robustness to task descriptions with quality issues.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The novelty claim of being the first empirical study in this space signals a high-impact contribution and identifies a foundational gap that PhD students in CS education or software engineering could build upon, particularly for studying how students interact with LLM coding assistants.",
+      "importance": 7,
+      "rect": {
+        "x1": 115.93738555908203,
+        "y1": 548.9913940429688,
+        "x2": 271.10675048828125,
+        "y2": 558.0469970703125
+      },
+      "snippet_for_email": "Larbi et al. (2025) present 'the first empirical study of code LLM robustness to task descriptions with quality issues,' establishing baseline findings that PhD researchers in CS education or RE pedagogy can directly extend to learner-generated prompt contexts."
+    },
+    {
+      "page": 2,
+      "text": "RQ3. What coding error types do LLMs commit when facing unclear requirements?",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This research question directly connects to software testing education: understanding the error types produced by LLMs under unclear requirements can inform curricula on code review, debugging, and test-case design for LLM-generated code.",
+      "importance": 7,
+      "rect": {
+        "x1": 82.42500305175781,
+        "y1": 663.1731567382812,
+        "x2": 244.93472290039062,
+        "y2": 672.1529541015625
+      },
+      "snippet_for_email": "Larbi et al. (2025) investigate 'what coding error types do LLMs commit when facing unclear requirements,' findings that can directly inform software testing education by characterizing the failure modes students must learn to detect when reviewing LLM-generated code."
+    },
+    {
+      "page": 1,
+      "text": "We further analyze semantic error patterns and identify correlations between description clarity, model behavior, and error types.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The semantic error pattern analysis methodology offers a transferable framework for CS education researchers studying how students' imprecise problem descriptions lead to specific categories of bugs, supporting metacognitive scaffolding design around debugging and self-correction.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.36800003051758,
+        "y1": 526.8834228515625,
+        "x2": 281.85565185546875,
+        "y2": 535.9390258789062
+      },
+      "snippet_for_email": "Larbi et al. (2025) 'analyze semantic error patterns and identify correlations between description clarity, model behavior, and error types' — a methodological framework transferable to studying how students' own ambiguous thinking produces systematic coding errors, informing metacognitive scaffolding design."
+    },
+    {
+      "page": 1,
+      "text": "Low-quality requirements are well known to propagate errors throughout the software development lifecycle, ultimately leading to errors in implementation, delays, or failures to meet specifications.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This classical RE finding, when mapped to LLM-assisted programming education, suggests that teaching students requirements quality is not just a professional skill but a prerequisite for effective LLM use, motivating integration of RE pedagogy into introductory programming courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 185.51446533203125,
+        "y1": 700.630859375,
+        "x2": 294.0473327636719,
+        "y2": 709.5792846679688
+      },
+      "snippet_for_email": "Larbi et al. (2025) reaffirm that 'low-quality requirements are well known to propagate errors throughout the software development lifecycle,' and their study extends this to LLM-generated code — making a strong case for embedding requirements quality instruction into LLM-assisted programming curricula."
+    },
+    {
+      "page": 1,
+      "text": "recent studies have examined how LLMs handle adversarial descriptions or changes in reasoning tasks. These studies highlight the sensitivity of LLMs to input imperfections, but largely target general-purpose reasoning rather than the specific case of program synthesis from low-quality descriptions.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap between general LLM robustness research and program-synthesis-specific robustness is a precise entry point for PhD students interested in AI in CS education, where the educational context adds further complexity around learner-generated, low-quality task descriptions.",
+      "importance": 6,
+      "rect": {
+        "x1": 535.7865600585938,
+        "y1": 644.8260498046875,
+        "x2": 558.2023315429688,
+        "y2": 653.7023315429688
+      },
+      "snippet_for_email": "Larbi et al. (2025) note that prior robustness studies 'largely target general-purpose reasoning rather than the specific case of program synthesis from low-quality descriptions,' leaving space for PhD research on LLM robustness specifically within CS education and programming tutoring contexts."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

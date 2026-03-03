@@ -1,0 +1,209 @@
+{
+  "filename": "chainforge.pdf",
+  "title": "ChainForge: A Visual Toolkit for Prompt Engineering and LLM",
+  "annotations": [
+    {
+      "page": 3,
+      "text": "We identify three modes of prompt engineering and LLM hypothesis testing: opportunistic exploration, limited evaluation, and iterative refinement.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "These three modes describe distinct learner/researcher behaviors that parallel metacognitive stages in STEM education, offering a potential taxonomy for scaffolding student interactions with LLMs in programming and requirements courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 86.1863784790039,
+        "y1": 130.78475952148438,
+        "x2": 97.88884735107422,
+        "y2": 139.71072387695312
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) identify 'three modes of prompt engineering and LLM hypothesis testing: opportunistic exploration, limited evaluation, and iterative refinement'—a taxonomy with strong implications for scaffolding LLM-based learning activities in CS education."
+    },
+    {
+      "page": 3,
+      "text": "Auditors of models, to check for bias, must learn programming APIs to test hypotheses systematically. To help demystify LLMs, we need powerful, accessible tools that help people gain more comprehensive understandings of LLM behavior, beyond a single prompt or chat.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap is directly relevant to requirements engineering pedagogy and software testing education, where students must learn to systematically validate and audit AI-generated outputs without necessarily being ML engineers.",
+      "importance": 9,
+      "rect": {
+        "x1": 138.56480407714844,
+        "y1": 448.5903625488281,
+        "x2": 170.14988708496094,
+        "y2": 457.5208435058594
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) argue that 'we need powerful, accessible tools that help people gain more comprehensive understandings of LLM behavior, beyond a single prompt or chat,' identifying a research gap with strong implications for software testing education and requirements validation pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Evaluating outputs of large language models (LLMs) is challenging, requiring making—and making sense of—many responses. Yet tools that go beyond basic prompting tend to require knowledge of programming APIs, focus on narrow domains, or are closed-source.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a core accessibility gap in LLM tooling directly relevant to CS education contexts where students and educators need to evaluate LLM behavior without deep programming expertise. This gap motivates end-user programming and accessibility research.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.9549865722656,
+        "y1": 595.3894653320312,
+        "x2": 358.1228942871094,
+        "y2": 604.445068359375
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) note that 'tools that go beyond basic prompting tend to require knowledge of programming APIs, focus on narrow domains, or are closed-source,' identifying a critical accessibility barrier for educators and non-expert users seeking to leverage LLMs."
+    },
+    {
+      "page": 2,
+      "text": "We present ChainForge, an open-source visual toolkit for prompt engineering and on-demand hypothesis testing of text generation LLMs. ChainForge provides a graphical interface for comparison of responses across models and prompt variations.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The visual, low-code methodology directly parallels scaffolding approaches in educational technology, making systematic LLM comparison accessible to non-programmers including CS educators and students learning prompt design.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.5249938964844,
+        "y1": 639.2645263671875,
+        "x2": 329.4462585449219,
+        "y2": 648.2667236328125
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) introduce 'ChainForge, an open-source visual toolkit for prompt engineering and on-demand hypothesis testing of text generation LLMs,' providing a graphical interface that lowers barriers to systematic LLM evaluation—highly relevant to CS education tooling research."
+    },
+    {
+      "page": 3,
+      "text": "supports on-demand hypothesis testing of the behavior of text generating LLMs on open-domain tasks, with minimal to no coding required",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The 'minimal to no coding required' design principle is directly relevant to end-user programming and accessibility research, and to enabling requirements engineers or CS education researchers without deep ML expertise to test LLM behavior.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 514.384033203125,
+        "x2": 84.9746322631836,
+        "y2": 523.2603149414062
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) designed ChainForge to support 'on-demand hypothesis testing of the behavior of text generating LLMs on open-domain tasks, with minimal to no coding required,' making it a strong candidate for adoption in CS education and requirements engineering pedagogy contexts."
+    },
+    {
+      "page": 1,
+      "text": "introduce the concept of prompt template chaining, an extension of AI chains, where prompt templates may be recursively nested",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Prompt template chaining is a novel technical contribution that could be applied in CS education to build worked-example pipelines or scaffolded multi-step programming exercises mediated by LLMs.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) introduce 'prompt template chaining, an extension of AI chains, where prompt templates may be recursively nested'—a novel construct with direct applications to designing scaffolded, multi-step LLM-assisted learning activities in CS education."
+    },
+    {
+      "page": 3,
+      "text": "Through in-lab and interview studies, we find that a range of people could use ChainForge to investigate hypotheses that matter to them, including in real-world settings.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Validated usability across diverse user populations and real-world settings suggests ChainForge's design principles—visual scaffolding, low-code interaction—are effective and transferable to adaptive learning and metacognitive scaffolding research in STEM education.",
+      "importance": 8,
+      "rect": {
+        "x1": 181.87437438964844,
+        "y1": 97.80940246582031,
+        "x2": 214.54281616210938,
+        "y2": 106.8650131225586
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) find 'a range of people could use ChainForge to investigate hypotheses that matter to them, including in real-world settings,' validating visual scaffolding as an effective design principle for broad LLM tool adoption in educational and professional contexts."
+    },
+    {
+      "page": 2,
+      "text": "Our system was designed to support three tasks: model selection, prompt template design, and hypothesis testing (e.g., auditing).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "These three tasks map directly onto skills CS educators need when designing LLM-assisted programming instruction, including selecting appropriate models, crafting pedagogical prompts, and auditing model outputs for correctness or bias.",
+      "importance": 7,
+      "rect": {
+        "x1": 514.340576171875,
+        "y1": 672.1014404296875,
+        "x2": 529.0194702148438,
+        "y2": 681.1570434570312
+      },
+      "snippet_for_email": "In Arawjo et al. (CHI '24), ChainForge is specifically 'designed to support three tasks: model selection, prompt template design, and hypothesis testing (e.g., auditing)'—a framework directly applicable to structuring LLM use in CS education research."
+    },
+    {
+      "page": 3,
+      "text": "We report a qualitative user study engaging a range of participants, including people with non-computing backgrounds. Our goal was to examine how users applied ChainForge to tasks that mattered to them, position the tools' strengths and limitations, and pose implications for future interfaces.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Including non-computing-background participants mirrors the diversity of learners in CS education and requirements engineering courses; the qualitative methodology offers a model for studying LLM tool adoption across skill levels.",
+      "importance": 7,
+      "rect": {
+        "x1": 138.93624877929688,
+        "y1": 645.8869018554688,
+        "x2": 150.5088653564453,
+        "y2": 654.76318359375
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) conducted 'a qualitative user study engaging a range of participants, including people with non-computing backgrounds,' providing a methodological template for studying LLM tool accessibility in diverse educational populations."
+    },
+    {
+      "page": 3,
+      "text": "users were able to apply ChainForge to a variety of investigations, from plotting LLMs' understanding of material properties, to discovering subtle biases in model outputs across languages",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The breadth of successful use cases—including bias detection—demonstrates that visual LLM testing tools can support hypothesis-driven inquiry across domains, including software testing education where students must validate model outputs systematically.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 700.6342163085938,
+        "x2": 72.8010025024414,
+        "y2": 709.5781860351562
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) found that users applied ChainForge to diverse tasks including 'discovering subtle biases in model outputs across languages,' demonstrating that visual LLM hypothesis-testing tools can support rigorous, domain-spanning inquiry relevant to software testing education."
+    },
+    {
+      "page": 3,
+      "text": "present one of the first prompt engineering tools that supports cross-LLM comparison in the HCI literature",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Being among the first cross-LLM comparison tools in HCI literature signals a nascent but rapidly growing research area, representing a significant PhD research opportunity at the intersection of educational technology and LLM evaluation.",
+      "importance": 7,
+      "rect": {
+        "x1": 354.90899658203125,
+        "y1": 291.3213195800781,
+        "x2": 382.57476806640625,
+        "y2": 300.3769226074219
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) present 'one of the first prompt engineering tools that supports cross-LLM comparison in the HCI literature,' signaling a nascent research space with substantial PhD-level research opportunities in LLM-assisted CS education."
+    },
+    {
+      "page": 3,
+      "text": "we developed ChainForge in the open, seeking an alternative to closed-off or 'prototype-and-move-on' patterns of work. Since its launch, our tool has been used by many people, including in other HCI research projects submitted to this very conference.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The open, iterative development model represents a novel educational technology methodology that PhD researchers can replicate when building tools for CS education, emphasizing community co-design over isolated prototyping.",
+      "importance": 6,
+      "rect": {
+        "x1": 201.31581115722656,
+        "y1": 602.0549926757812,
+        "x2": 211.72853088378906,
+        "y2": 610.9312744140625
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) describe developing ChainForge 'in the open, seeking an alternative to closed-off or prototype-and-move-on patterns of work,' offering a replicable open-development methodology relevant to PhD researchers building educational technology tools."
+    },
+    {
+      "page": 3,
+      "text": "ChainForge has been publicly available at chainforge.ai as web and local software, is free and open-source, and allows users to share their experiments with others as files or links.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Open-source availability and shareable experiment links make ChainForge directly usable in classroom settings for CS education research, enabling replication and collaborative pedagogy in requirements engineering or programming courses.",
+      "importance": 6,
+      "rect": {
+        "x1": 149.7422637939453,
+        "y1": 569.087890625,
+        "x2": 192.7393341064453,
+        "y2": 578.0856323242188
+      },
+      "snippet_for_email": "Arawjo et al. (CHI '24) note that ChainForge 'is free and open-source, and allows users to share their experiments with others as files or links,' making it immediately deployable in CS education research and classroom settings for LLM-based learning activities."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

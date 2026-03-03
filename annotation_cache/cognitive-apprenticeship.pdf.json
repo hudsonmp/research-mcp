@@ -1,0 +1,194 @@
+{
+  "filename": "cognitive-apprenticeship.pdf",
+  "title": "COGNITIVE APPRENTICESHIP:",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "There are four important aspects of traditional apprenticeship: modeling, scaffolding, fading, and coaching.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This four-part framework (modeling, scaffolding, fading, coaching) provides a direct theoretical basis for designing adaptive learning systems, LLM-based tutors, and metacognitive scaffolding tools in CS and software engineering education.",
+      "importance": 10,
+      "rect": {
+        "x1": 70.23141479492188,
+        "y1": 335.2852478027344,
+        "x2": 387.133544921875,
+        "y2": 346.31097412109375
+      },
+      "snippet_for_email": "Collins et al. (1991) establish that the four core elements of apprenticeship-based instruction are 'modeling, scaffolding, fading, and coaching.' This framework offers a rigorous theoretical foundation for designing LLM-assisted programming tutors and adaptive requirements engineering learning environments."
+    },
+    {
+      "page": 2,
+      "text": "Scaffolding is the support the master gives apprentices in carrying out a task. This can range from doing almost the entire task for them to giving occasional hints as to what to do next. Fading is the notion of slowly removing the support, giving the apprentice more and more responsibility.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The scaffolding-fading continuum is foundational to adaptive learning system design, directly applicable to LLM-based programming assistants that should progressively reduce support as student competence grows.",
+      "importance": 10,
+      "rect": {
+        "x1": 46.68000030517578,
+        "y1": 405.8438415527344,
+        "x2": 361.76470947265625,
+        "y2": 416.86956787109375
+      },
+      "snippet_for_email": "Collins et al. (1991) define scaffolding as support ranging from 'doing almost the entire task' to 'giving occasional hints,' with fading as 'slowly removing the support.' This scaffolding-fading model is directly applicable to designing adaptive LLM tutors in programming and requirements engineering courses."
+    },
+    {
+      "page": 1,
+      "text": "In schooling, the processes of thinking are often invisible to both the students and the teacher. Cognitive apprenticeship is a model of instruction that works to make thinking visible.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This core thesis directly underpins AI/LLM-based CS education: LLMs can serve as a mechanism to externalize expert reasoning in programming and debugging, making expert thought processes visible to novice learners.",
+      "importance": 9,
+      "rect": {
+        "x1": 187.21458435058594,
+        "y1": 439.20367431640625,
+        "x2": 506.775634765625,
+        "y2": 450.2294006347656
+      },
+      "snippet_for_email": "Collins, Brown, and Holum (1991) argue that 'the processes of thinking are often invisible to both the students and the teacher. Cognitive apprenticeship is a model of instruction that works to make thinking visible.' This framing is highly relevant to how LLMs might scaffold programming instruction by externalizing expert reasoning."
+    },
+    {
+      "page": 1,
+      "text": "standard pedagogical practices render key aspects of expertise invisible to students. Too little attention is paid to the reasoning and strategies that experts employ when they acquire knowledge or put it to work to solve complex or real-life tasks.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies the core pedagogical gap that motivates using LLMs and adaptive tools in CS education — expert reasoning in requirements elicitation, debugging, and code review is rarely made explicit to students.",
+      "importance": 9,
+      "rect": {
+        "x1": 85.52198791503906,
+        "y1": 608.6456909179688,
+        "x2": 403.2827453613281,
+        "y2": 619.6714477539062
+      },
+      "snippet_for_email": "Collins et al. (1991) identify that 'standard pedagogical practices render key aspects of expertise invisible to students,' with 'too little attention paid to the reasoning and strategies that experts employ.' This gap motivates novel LLM-based scaffolding approaches in software engineering and CS education."
+    },
+    {
+      "page": 2,
+      "text": "Coaching is the thread running through the entire apprenticeship experience. The master coaches the apprentice through a wide range of activities: choosing tasks, providing hints and scaffolding, evaluating the activities of apprentices and diagnosing the kinds of problems they are having, challenging them and offering encouragement.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This description of coaching maps closely to what LLMs can provide in CS education — dynamic, responsive guidance across debugging, code review, and requirements elicitation tasks, making it a key reference for AI tutoring system design.",
+      "importance": 9,
+      "rect": {
+        "x1": 36.720001220703125,
+        "y1": 452.8829040527344,
+        "x2": 359.5643310546875,
+        "y2": 463.90863037109375
+      },
+      "snippet_for_email": "Collins et al. (1991) describe coaching as encompassing 'providing hints and scaffolding, evaluating the activities of apprentices and diagnosing the kinds of problems they are having.' This behavioral specification closely mirrors what modern LLM-based CS tutors aim to implement, grounding AI education tools in established learning theory."
+    },
+    {
+      "page": 2,
+      "text": "The interplay among observation, scaffolding, and increasingly independent practice aids apprentices both in developing self-monitoring and correction skills and in integrating the skills and conceptual knowledge needed to advance toward expertise.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Self-monitoring and correction skills are directly relevant to metacognitive scaffolding in STEM education and to software testing education, where self-directed debugging and test design require exactly these metacognitive capabilities.",
+      "importance": 9,
+      "rect": {
+        "x1": 46.680030822753906,
+        "y1": 511.6817321777344,
+        "x2": 380.03326416015625,
+        "y2": 522.7074584960938
+      },
+      "snippet_for_email": "Collins et al. (1991) find that the interplay of observation, scaffolding, and independent practice develops 'self-monitoring and correction skills' alongside knowledge integration. This provides theoretical grounding for metacognitive scaffolding research in software testing and debugging education."
+    },
+    {
+      "page": 2,
+      "text": "conceptual and problem-solving knowledge acquired in school remains largely inert for many students. In some cases, knowledge remains bound to surface features of problems as they appear in textbooks and class presentations.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This 'inert knowledge' problem is directly relevant to requirements engineering pedagogy and software testing education, where students often cannot transfer classroom knowledge to real-world elicitation or testing scenarios.",
+      "importance": 8,
+      "rect": {
+        "x1": 96.8934326171875,
+        "y1": 48.245819091796875,
+        "x2": 428.60150146484375,
+        "y2": 59.27153778076172
+      },
+      "snippet_for_email": "Collins et al. (1991) warn that 'conceptual and problem-solving knowledge acquired in school remains largely inert for many students,' bound to textbook surface features. This has direct implications for requirements engineering and software testing pedagogy research."
+    },
+    {
+      "page": 2,
+      "text": "cognitive strategies are central to integrating skills and knowledge in order to accomplish meaningful tasks. They are the organizing principles of expertise, particularly in such domains as reading, writing, and mathematics.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This claim supports extending cognitive apprenticeship to software engineering domains — cognitive strategies are equally central to requirements elicitation, testing strategy selection, and code review, making this framework transferable to CS education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 401.55889892578125,
+        "y1": 201.12277221679688,
+        "x2": 542.5478515625,
+        "y2": 212.14849853515625
+      },
+      "snippet_for_email": "Collins et al. (1991) assert that 'cognitive strategies are central to integrating skills and knowledge...the organizing principles of expertise.' Researchers in CS education and requirements engineering pedagogy can draw on this to argue that expert SE strategies must be explicitly taught rather than assumed to transfer implicitly."
+    },
+    {
+      "page": 2,
+      "text": "we must first recognize that cognitive strategies are central to integrating skills and knowledge in order to accomplish meaningful tasks...expert practice in these domains rests crucially on the integration of cognitive strategies, we believe that it can best be taught through methods that have traditionally been employed in apprenticeship",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This directly supports the pedagogical argument for using cognitive apprenticeship methods — including LLM-assisted instruction — in teaching complex software engineering tasks like requirements engineering and testing.",
+      "importance": 8,
+      "rect": {
+        "x1": 280.3207092285156,
+        "y1": 201.12277221679688,
+        "x2": 542.5478515625,
+        "y2": 212.14849853515625
+      },
+      "snippet_for_email": "Collins et al. (1991) argue that because 'expert practice rests crucially on the integration of cognitive strategies, it can best be taught through methods...employed in apprenticeship.' This provides a principled basis for PhD research into apprenticeship-inspired LLM tools for software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "In modeling, the apprentice observes the master demonstrating how to do different parts of the task. The master makes the target processes visible, often by explicitly showing the apprentice what to do.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Modeling as explicit process demonstration is directly analogous to worked examples in CS education — a well-established technique whose integration with LLMs and adaptive systems is an open and promising research area.",
+      "importance": 8,
+      "rect": {
+        "x1": 46.68000030517578,
+        "y1": 358.8047790527344,
+        "x2": 376.830322265625,
+        "y2": 369.83050537109375
+      },
+      "snippet_for_email": "Collins et al. (1991) describe modeling as the master making 'target processes visible, often by explicitly showing the apprentice what to do.' This maps directly to worked examples methodology in CS education and motivates LLM-generated step-by-step demonstrations in programming and requirements specification tasks."
+    },
+    {
+      "page": 2,
+      "text": "students are unable to make use of potential models of good writing acquired through reading because they have no understanding of how the authors produced such text.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Analogous to CS education: students exposed to good code or specifications cannot learn from them without understanding the expert process behind their production — motivating worked examples and process-tracing approaches in programming education.",
+      "importance": 7,
+      "rect": {
+        "x1": 262.5650329589844,
+        "y1": 118.80441284179688,
+        "x2": 535.11181640625,
+        "y2": 129.83013916015625
+      },
+      "snippet_for_email": "By analogy, Collins et al. (1991) note that 'students are unable to make use of potential models of good writing...because they have no understanding of how the authors produced such text.' This maps directly to challenges in teaching code review and requirements specification, where process visibility is equally critical."
+    },
+    {
+      "page": 1,
+      "text": "Apprenticeship involves learning a physical, tangible activity. But in schooling, the 'practice' of problem solving, reading comprehension, and writing is not at all obvious-it is not necessarily observable to the student.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This observability gap is especially acute in end-user programming and accessibility contexts, where novice users lack visible models of expert computational thinking — a gap LLMs and cognitive apprenticeship tools could help address.",
+      "importance": 7,
+      "rect": {
+        "x1": 36.720001220703125,
+        "y1": 415.68414306640625,
+        "x2": 361.148193359375,
+        "y2": 426.7098693847656
+      },
+      "snippet_for_email": "Collins et al. (1991) identify that in schooling, 'the practice of problem solving...is not necessarily observable to the student.' For researchers in end-user programming and accessibility, this observability gap represents a design opportunity for LLM-based tools that externalize expert programming processes."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

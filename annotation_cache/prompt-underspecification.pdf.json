@@ -1,0 +1,209 @@
+{
+  "filename": "prompt-underspecification.pdf",
+  "title": "arXiv:2505.13360v2  [cs.CL]  7 Oct 2025",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "while LLMs can indeed often (41.1%) fill in the underspecification gap, their behaviors are rather inconsistent: One version of an LLM may excel in fulfilling an unspecified requirement, but the next version can unexpectedly degrade by more than 20%.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is directly relevant to AI/LLMs in CS education: when deploying LLM-based tutors or code reviewers, instructors cannot rely on consistent behavior across model versions, creating reliability challenges for educational tools that scaffold student learning.",
+      "importance": 9,
+      "rect": {
+        "x1": 157.3361053466797,
+        "y1": 382.1480712890625,
+        "x2": 289.1387023925781,
+        "y2": 393.16571044921875
+      },
+      "snippet_for_email": "Yang et al. (2025) find that 'while LLMs can indeed often (41.1%) fill in the underspecification gap, their behaviors are rather inconsistent: One version of an LLM may excel in fulfilling an unspecified requirement, but the next version can unexpectedly degrade by more than 20%.' This instability has direct implications for deploying LLM-based programming tutors or automated code reviewers in CS education."
+    },
+    {
+      "page": 1,
+      "text": "the obvious strategy of simply specifying all requirements in the prompt does not work, due to LLMs' limited instruction-following capabilities – their performance can drop by 19% as we specify more requirements",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "For CS education researchers building LLM-powered tutoring or feedback systems, this result warns that naive prompt engineering (enumerating all pedagogical requirements) may degrade system performance, motivating more sophisticated scaffolding and prompt design methodologies.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Yang et al. (2025) show that 'the obvious strategy of simply specifying all requirements in the prompt does not work, due to LLMs' limited instruction-following capabilities – their performance can drop by 19% as we specify more requirements.' Researchers building LLM-based educational tools should take note of this critical constraint."
+    },
+    {
+      "page": 1,
+      "text": "We define underspecification as the omission of essential requirements in a prompt, such that multiple valid but inconsistent behaviors remain possible.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This formal definition of underspecification parallels core concepts in requirements engineering pedagogy, offering a real-world LLM context where students can practice requirements elicitation and specification—identifying what is missing and why it matters.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.0509948730469,
+        "y1": 466.36907958984375,
+        "x2": 417.8374938964844,
+        "y2": 477.36260986328125
+      },
+      "snippet_for_email": "Yang et al. (2025) define 'underspecification as the omission of essential requirements in a prompt, such that multiple valid but inconsistent behaviors remain possible.' This framing maps naturally onto requirements engineering pedagogy, providing rich, authentic cases for teaching elicitation and specification to students."
+    },
+    {
+      "page": 1,
+      "text": "requirements-aware prompt optimization as a solution strategy to deliberately communicate important requirements to the model, while leaving those already implicitly fulfilled unspecified",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This requirements-aware optimization strategy is a novel methodological contribution analogous to adaptive scaffolding in educational technology—selectively surfacing only what the learner (or model) needs, rather than overwhelming with all constraints at once.",
+      "importance": 8,
+      "rect": {
+        "x1": 87.8740005493164,
+        "y1": 439.2804260253906,
+        "x2": 172.25863647460938,
+        "y2": 449.14288330078125
+      },
+      "snippet_for_email": "Yang et al. (2025) propose 'requirements-aware prompt optimization as a solution strategy to deliberately communicate important requirements to the model, while leaving those already implicitly fulfilled unspecified.' This principle mirrors adaptive scaffolding in educational technology and could inform design of LLM-based tutoring systems."
+    },
+    {
+      "page": 2,
+      "text": "We propose and evaluate two requirement-aware prompt optimizers: One to optimize how to specify requirements, and the other to explicitly optimize what requirements to specify. We demonstrate that both strategies work well (+4.8% accuracy), and the latter can produce shorter prompts (-43% tokens) that are easier to follow for the model.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The finding that selective specification outperforms exhaustive specification, producing shorter and more effective prompts, has direct implications for designing LLM-based code review and debugging assistants in CS education, where concise, targeted feedback is pedagogically superior.",
+      "importance": 8,
+      "rect": {
+        "x1": 70.35299682617188,
+        "y1": 668.06103515625,
+        "x2": 289.1376953125,
+        "y2": 679.27099609375
+      },
+      "snippet_for_email": "Yang et al. (2025) demonstrate that requirements-aware optimization strategies achieve '+4.8% accuracy' and 'can produce shorter prompts (-43% tokens) that are easier to follow for the model.' This finding is highly relevant to designing effective LLM-based programming feedback tools in CS education."
+    },
+    {
+      "page": 1,
+      "text": "Unspecified requirements are 2x as likely to regress across model or prompt changes, sometimes with accuracy drops exceeding 20%.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Regression risk from underspecification is a critical concern for software testing education: this quantitative finding can anchor discussions about test coverage, regression testing, and the importance of making implicit assumptions explicit—core topics in software testing courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 125.48302459716797,
+        "y1": 295.6673278808594,
+        "x2": 211.4624481201172,
+        "y2": 305.72906494140625
+      },
+      "snippet_for_email": "Yang et al. (2025) find that 'unspecified requirements are 2x as likely to regress across model or prompt changes, sometimes with accuracy drops exceeding 20%.' This quantitative result is a compelling teaching case for software testing education, illustrating why implicit assumptions must be made explicit."
+    },
+    {
+      "page": 1,
+      "text": "current engineering and evaluation practices make it difficult for developers to identify such underspecification until they have already led to issues in deployment",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap—lacking proactive tools to surface missing requirements before deployment—is directly analogous to the challenge in requirements engineering education: students rarely encounter feedback on what they failed to specify until a system fails, underscoring a pedagogical need for proactive elicitation training.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Yang et al. (2025) identify that 'current engineering and evaluation practices make it difficult for developers to identify such underspecification until they have already led to issues in deployment.' This gap mirrors a known challenge in requirements engineering pedagogy and motivates new educational interventions."
+    },
+    {
+      "page": 1,
+      "text": "This issue is less significant for end users, as their prompts are typically one-off and considered successful as long as they yield one satisfactory response throughout their interactions. For LLM application developers, the problem is much more serious, as their prompts need to generalize to many different usage scenarios.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This distinction between end-user and developer prompt use directly connects to end-user programming and accessibility research: it highlights that end users interact with LLMs differently from developers, informing the design of accessible LLM tools for non-expert programmers.",
+      "importance": 7,
+      "rect": {
+        "x1": 168.08937072753906,
+        "y1": 642.1139526367188,
+        "x2": 289.1341247558594,
+        "y2": 653.0121459960938
+      },
+      "snippet_for_email": "Yang et al. (2025) note that prompt underspecification 'is less significant for end users, as their prompts are typically one-off,' but 'much more serious' for developers whose 'prompts need to generalize to many different usage scenarios.' This distinction is foundational for end-user programming and accessibility research."
+    },
+    {
+      "page": 1,
+      "text": "we curated a set of diverse requirements across 3 representative tasks, constructed a series of prompts that specify different subsets of the requirements, and evaluated each requirement's satisfaction rate with human-validated LLM-as-a-judge",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This systematic methodology—varying requirement specification subsets and using LLM-as-a-judge with human validation—provides a replicable research design that PhD students in CS education could adapt to study how students or LLMs handle partially specified programming problems or debugging tasks.",
+      "importance": 7,
+      "rect": {
+        "x1": 366.5853576660156,
+        "y1": 710.2823486328125,
+        "x2": 455.9040222167969,
+        "y2": 721.2999877929688
+      },
+      "snippet_for_email": "Yang et al. (2025) describe a methodology in which they 'curated a set of diverse requirements across 3 representative tasks, constructed a series of prompts that specify different subsets of the requirements, and evaluated each requirement's satisfaction rate with human-validated LLM-as-a-judge.' This design offers a replicable framework for CS education research."
+    },
+    {
+      "page": 2,
+      "text": "we discuss how to manage prompt underspecification when building LLM applications in practice beyond prompt optimization: This includes proactively discovering importa",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The call for proactive requirements discovery processes beyond optimization points to a rich research agenda at the intersection of requirements engineering and LLM application development—an ideal PhD research opportunity combining software engineering and AI education.",
+      "importance": 7,
+      "rect": {
+        "x1": 118.42826080322266,
+        "y1": 764.2860107421875,
+        "x2": 216.59315490722656,
+        "y2": 775.4959716796875
+      },
+      "snippet_for_email": "Yang et al. (2025) call for research into 'proactively discovering' requirements as part of managing prompt underspecification 'in practice beyond prompt optimization.' This represents a compelling future research direction for PhD students working at the intersection of requirements engineering and LLM-based systems."
+    },
+    {
+      "page": 1,
+      "text": "they may expect models to act consistently along these dimensions to support more stable user mental models of LLM applications, which is, however, not the case for many unspecified requirements",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The finding about unstable user mental models connects to metacognitive scaffolding research: if learners cannot form reliable mental models of an LLM tutor's behavior, their ability to self-regulate and seek appropriate help is undermined, a critical concern for STEM education tool design.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Yang et al. (2025) warn that developers 'expect models to act consistently along these dimensions to support more stable user mental models of LLM applications, which is, however, not the case for many unspecified requirements.' This instability has important implications for metacognitive scaffolding in LLM-based STEM education tools."
+    },
+    {
+      "page": 2,
+      "text": "requirement-agnostic prompt optimization only provides limited help since they have no requirement-specific feedback",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Standard prompt optimization tools lack requirement-aware feedback loops—a gap analogous to the absence of targeted, criterion-specific feedback in automated code review education tools, motivating new research into requirement-driven feedback mechanisms for CS education.",
+      "importance": 7,
+      "rect": {
+        "x1": 198.2803497314453,
+        "y1": 627.7718505859375,
+        "x2": 289.1317443847656,
+        "y2": 638.5712890625
+      },
+      "snippet_for_email": "Yang et al. (2025) find that 'requirement-agnostic prompt optimization only provides limited help since they have no requirement-specific feedback.' This gap motivates research into requirement-aware feedback mechanisms, directly applicable to automated code review and debugging education tools."
+    },
+    {
+      "page": 1,
+      "text": "failing to mention prerequisites of suggested activities has already caused chaotic experiences in an existing LLM trip advisor",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This real-world deployment failure illustrates why requirements validation matters, connecting directly to requirements engineering pedagogy: it provides a compelling, authentic case study for teaching students about the consequences of incomplete requirements specification.",
+      "importance": 6,
+      "rect": {
+        "x1": 484.46051025390625,
+        "y1": 412.24041748046875,
+        "x2": 524.4124755859375,
+        "y2": 423.20391845703125
+      },
+      "snippet_for_email": "Yang et al. (2025) document that 'failing to mention prerequisites of suggested activities has already caused chaotic experiences in an existing LLM trip advisor.' This case is a vivid teaching example for requirements engineering courses illustrating the real cost of underspecification."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

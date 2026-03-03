@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "total_researchers": 36,
+    "from_citation_only": 15,
+    "from_semantic_only": 21,
+    "from_both": 0,
+    "priority_institution": 0,
+    "target_researchers_found": 0,
+    "s2_enriched": 15
+  },
+  "target_researchers": [],
+  "priority_institution_researchers": [],
+  "top_20_overall": [
+    {
+      "rank": 1,
+      "name": "Andrew Luxton-Reilly",
+      "composite_score": 103.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 34,
+      "h_index": 46
+    },
+    {
+      "rank": 2,
+      "name": "James Prather",
+      "composite_score": 80.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 41,
+      "h_index": 26
+    },
+    {
+      "rank": 3,
+      "name": "Paul Denny",
+      "composite_score": 66.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 63,
+      "h_index": 2
+    },
+    {
+      "rank": 4,
+      "name": "Stephen H. Edwards",
+      "composite_score": 65.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 11,
+      "h_index": 36
+    },
+    {
+      "rank": 5,
+      "name": "Axel van Lamsweerde",
+      "composite_score": 61.5,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 0,
+      "h_index": 41
+    },
+    {
+      "rank": 6,
+      "name": "Tongshuang Wu",
+      "composite_score": 47.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 11,
+      "h_index": 24
+    },
+    {
+      "rank": 7,
+      "name": "Brett A. Becker",
+      "composite_score": 46.5,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 33,
+      "h_index": 9
+    },
+    {
+      "rank": 8,
+      "name": "Sami Sarsa",
+      "composite_score": 44.5,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 19,
+      "h_index": 17
+    },
+    {
+      "rank": 9,
+      "name": "Dastyni Loksa",
+      "composite_score": 37.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 16,
+      "h_index": 14
+    },
+    {
+      "rank": 10,
+      "name": "Stephen MacNeil",
+      "composite_score": 36.5,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 11,
+      "h_index": 17
+    },
+    {
+      "rank": 11,
+      "name": "Eddie Antonio Santos",
+      "composite_score": 32.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 14,
+      "h_index": 12
+    },
+    {
+      "rank": 12,
+      "name": "Juho Leinonen",
+      "composite_score": 29.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 29,
+      "h_index": 0
+    },
+    {
+      "rank": 13,
+      "name": "James Finnie-Ansley",
+      "composite_score": 20.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 20,
+      "h_index": 0
+    },
+    {
+      "rank": 14,
+      "name": "Philip J. Guo",
+      "composite_score": 15.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 12,
+      "h_index": 2
+    },
+    {
+      "rank": 15,
+      "name": "Juha Sorva",
+      "composite_score": 11.0,
+      "source": "citation_mining",
+      "semantic_score": 0,
+      "citation_count": 11,
+      "h_index": 0
+    },
+    {
+      "rank": 16,
+      "name": "['Kelly Rivers']",
+      "composite_score": 7.120269060134888,
+      "source": "semantic_only",
+      "semantic_score": 3.560134530067444,
+      "citation_count": 0,
+      "h_index": null
+    },
+    {
+      "rank": 17,
+      "name": "['Justin Chow'",
+      "composite_score": 5.830147624015808,
+      "source": "semantic_only",
+      "semantic_score": 2.915073812007904,
+      "citation_count": 0,
+      "h_index": null
+    },
+    {
+      "rank": 18,
+      "name": "'Carl Ka To'",
+      "composite_score": 5.830147624015808,
+      "source": "semantic_only",
+      "semantic_score": 2.915073812007904,
+      "citation_count": 0,
+      "h_index": null
+    },
+    {
+      "rank": 19,
+      "name": "'David Weintrop'",
+      "composite_score": 5.830147624015808,
+      "source": "semantic_only",
+      "semantic_score": 2.915073812007904,
+      "citation_count": 0,
+      "h_index": null
+    },
+    {
+      "rank": 20,
+      "name": "'Tovi Grossman']",
+      "composite_score": 5.830147624015808,
+      "source": "semantic_only",
+      "semantic_score": 2.915073812007904,
+      "citation_count": 0,
+      "h_index": null
+    }
+  ]
+}

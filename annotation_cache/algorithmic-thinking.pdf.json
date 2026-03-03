@@ -1,0 +1,209 @@
+{
+  "filename": "algorithmic-thinking.pdf",
+  "title": "Exploring undergraduates’ computational",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "generative progressive prompts significantly improved students' CT and its sub-dimensions (i.e., creativity, problem-solving, algorithmic thinking, critical thinking, and cooperativity). Moreover, algorithmic thinking was identified as the core skill in CT development.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly supports research into AI-assisted CS education, demonstrating that structured prompt engineering with LLMs meaningfully advances computational thinking skills, with algorithmic thinking as the central competency. Highly relevant for researchers studying LLM-based programming pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 243.74960327148438,
+        "y1": 395.62677001953125,
+        "x2": 494.12969970703125,
+        "y2": 407.4767761230469
+      },
+      "snippet_for_email": "Gong et al. (2025) found that 'generative progressive prompts significantly improved students' CT and its sub-dimensions (i.e., creativity, problem-solving, algorithmic thinking, critical thinking, and cooperativity),' with algorithmic thinking identified as the core skill. This suggests structured prompt engineering with generative AI could be a powerful scaffold in programming education."
+    },
+    {
+      "page": 1,
+      "text": "students with low-level CT focused on more superficial interaction patterns, such as guided and exploratory behaviors, while students with high-level CT concentrated on more in-depth interaction patterns, including debating and summarizing behaviors.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding reveals differential metacognitive engagement patterns based on prior competency level, which is directly relevant to adaptive learning and metacognitive scaffolding research in STEM education. It suggests AI interaction design should differentiate by learner level.",
+      "importance": 9,
+      "rect": {
+        "x1": 470.86663818359375,
+        "y1": 431.62677001953125,
+        "x2": 528.2666625976562,
+        "y2": 443.4767761230469
+      },
+      "snippet_for_email": "In Gong et al. (2025), the authors found that 'students with low-level CT focused on more superficial interaction patterns, such as guided and exploratory behaviors, while students with high-level CT concentrated on more in-depth interaction patterns, including debating and summarizing behaviors.' This has direct implications for designing adaptive AI scaffolding in CS education."
+    },
+    {
+      "page": 2,
+      "text": "this study innovatively adopts a generative progressive prompting strategy to facilitate programming learning. Furthermore, advanced LA methods (i.e., microgenetic and lag sequential analysis) are used to deeply explore the enhancement of college students' CT skills",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The combination of progressive prompt scaffolding with learning analytics methods (microgenetic and lag sequential analysis) represents a novel methodological approach highly relevant to educational technology researchers interested in adaptive learning and scaffolding design.",
+      "importance": 8,
+      "rect": {
+        "x1": 202.65281677246094,
+        "y1": 676.1920776367188,
+        "x2": 479.9623718261719,
+        "y2": 690.7254638671875
+      },
+      "snippet_for_email": "Gong et al. (2025) describe how their study 'innovatively adopts a generative progressive prompting strategy to facilitate programming learning,' combined with 'advanced LA methods (i.e., microgenetic and lag sequential analysis).' This methodology offers a replicable framework for studying AI-scaffolded CS instruction."
+    },
+    {
+      "page": 2,
+      "text": "PE consists of general prompts and advanced prompts... advanced prompts, such as the Chain-of-Thought (CoT), Structured CoTs, and Aut CoTs can help students understand the programming problem by breaking down the thought process into well-organized steps.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The explicit pedagogical use of Chain-of-Thought prompting to scaffold programming problem decomposition is directly relevant to LLM-based CS education research and connects to worked examples and step-by-step scaffolding methodologies in educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 466.5343933105469,
+        "y1": 463.94207763671875,
+        "x2": 479.9407958984375,
+        "y2": 478.4754638671875
+      },
+      "snippet_for_email": "Gong et al. (2025) note that 'advanced prompts, such as the Chain-of-Thought (CoT), Structured CoTs, and Aut CoTs can help students understand the programming problem by breaking down the thought process into well-organized steps.' This positions CoT prompting as a practical pedagogical scaffold worth investigating in CS and requirements engineering education."
+    },
+    {
+      "page": 2,
+      "text": "there is a lack of comprehensive analysis regarding the effectiveness of these two types of prompts in programming education.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The authors explicitly identify an open research gap around comparing general versus advanced prompt strategies in programming education, representing a clear PhD-level research opportunity at the intersection of LLMs and CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 117.63780212402344,
+        "y1": 591.2920532226562,
+        "x2": 431.3916320800781,
+        "y2": 605.825439453125
+      },
+      "snippet_for_email": "Gong et al. (2025) identify that 'there is a lack of comprehensive analysis regarding the effectiveness of these two types of prompts in programming education,' pointing to a significant open research question for PhD students interested in LLM-assisted CS pedagogy and prompt engineering strategies."
+    },
+    {
+      "page": 1,
+      "text": "educators in programming should incorporate generative prompts and tailor strategies to accommodate diverse HCI patterns among students with varying CT levels.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This practical recommendation for differentiated, adaptive instruction grounded in empirical HCI pattern data is directly relevant to adaptive learning systems research and metacognitive scaffolding design in STEM education.",
+      "importance": 8,
+      "rect": {
+        "x1": 237.838623046875,
+        "y1": 479.62677001953125,
+        "x2": 528.6167602539062,
+        "y2": 491.4767761230469
+      },
+      "snippet_for_email": "Gong et al. (2025) conclude that 'educators in programming should incorporate generative prompts and tailor strategies to accommodate diverse HCI patterns among students with varying CT levels.' This evidence-based recommendation supports the design of adaptive, metacognitively-aware AI tutoring systems in CS courses."
+    },
+    {
+      "page": 2,
+      "text": "students often struggle with independent algorithm modeling, coding errors, and debugging difficulties. Thus, timely, precise, and personalized support and guidance are required to assist students' programming learning.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage directly contextualizes the core challenge in CS education that AI/LLM tools aim to address, particularly around debugging and algorithmic problem-solving, connecting to research on AI-assisted debugging and personalized programming feedback.",
+      "importance": 7,
+      "rect": {
+        "x1": 256.5008544921875,
+        "y1": 124.34197998046875,
+        "x2": 293.3880615234375,
+        "y2": 138.87538146972656
+      },
+      "snippet_for_email": "Gong et al. (2025) note that 'students often struggle with independent algorithm modeling, coding errors, and debugging difficulties,' requiring 'timely, precise, and personalized support.' This motivates the use of generative AI as an on-demand tutor and debugger in programming courses."
+    },
+    {
+      "page": 2,
+      "text": "By optimizing the interaction between humans and GAI, prompt engineering (PE) enhances the learning experience and model response efficiency, providing learners with a flexible and effective method that enables the model to handle a diverse range of task requirements.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing of prompt engineering as a pedagogical optimization strategy is relevant to both end-user programming research and LLM-in-education research, suggesting PE as a mediating layer between learner needs and AI capabilities.",
+      "importance": 7,
+      "rect": {
+        "x1": 400.4334716796875,
+        "y1": 364.89208984375,
+        "x2": 413.13427734375,
+        "y2": 379.42547607421875
+      },
+      "snippet_for_email": "According to Gong et al. (2025), 'prompt engineering (PE) enhances the learning experience and model response efficiency, providing learners with a flexible and effective method that enables the model to handle a diverse range of task requirements.' This positions PE as a key accessibility and scaffolding mechanism in AI-augmented learning environments."
+    },
+    {
+      "page": 2,
+      "text": "Integrating generative artificial intelligence (GAI) into education holds the promise of enhancing learning processes across various domains. GAI's efficient code generation capabilities assist students in effectively completing programming tasks, from the initial creation of code to its refinement.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage establishes the broad applicability of GAI across educational domains, connecting to interests in software testing education and requirements engineering pedagogy where code generation and refinement processes are central learning activities.",
+      "importance": 7,
+      "rect": {
+        "x1": 326.12103271484375,
+        "y1": 195.09197998046875,
+        "x2": 407.4012145996094,
+        "y2": 209.62538146972656
+      },
+      "snippet_for_email": "Gong et al. (2025) argue that 'GAI's efficient code generation capabilities assist students in effectively completing programming tasks, from the initial creation of code to its refinement.' This broad claim invites investigation of GAI's role across the full software development lifecycle in educational settings, including testing and requirements phases."
+    },
+    {
+      "page": 2,
+      "text": "learning analytics (LA) highlights mining and analyzing educational data to understand the specific relational patterns within the data. LA enables the provision of customized learning resources and learning paths based on students' learning characteristics and needs, making instruction more precise and efficient.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of learning analytics to personalize instruction and reveal hidden interaction patterns is a methodological approach directly applicable to adaptive learning and educational technology research, offering a scalable framework for studying AI-assisted pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 405.402099609375,
+        "y1": 605.4420776367188,
+        "x2": 479.9497375488281,
+        "y2": 619.9754638671875
+      },
+      "snippet_for_email": "Gong et al. (2025) describe how 'learning analytics (LA) enables the provision of customized learning resources and learning paths based on students' learning characteristics and needs, making instruction more precise and efficient.' This methodology offers a data-driven foundation for building adaptive AI learning systems in CS and engineering education."
+    },
+    {
+      "page": 2,
+      "text": "Hartley et al. (2024) and Peng et al. (2023) indicated that the effectiveness of GAI feedback varied according to learners' proficiency levels.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This citation highlights that the differential effectiveness of AI feedback based on learner level remains an open empirical problem, representing a clear research gap for studies on adaptive AI tutoring and scaffolding in programming and software engineering education.",
+      "importance": 7,
+      "rect": {
+        "x1": 167.4103240966797,
+        "y1": 350.7420959472656,
+        "x2": 479.9532165527344,
+        "y2": 365.2754821777344
+      },
+      "snippet_for_email": "Gong et al. (2025) note that prior work shows 'the effectiveness of GAI feedback varied according to learners' proficiency levels,' a finding that underscores the need for adaptive, proficiency-sensitive AI feedback mechanisms in CS and software engineering education—an open PhD-level research question."
+    },
+    {
+      "page": 2,
+      "text": "PE has emerged as a strategy to reconcile technological advancements with academic integrity. It involves understanding the capabilities and limitations of large language models, guiding them to generate more appropriate and accurate responses through well-structured prompts.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Framing prompt engineering as both a pedagogical tool and an academic integrity strategy is directly relevant to CS education researchers grappling with the dual challenge of leveraging LLMs while maintaining learning integrity in programming courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 258.3283996582031,
+        "y1": 421.4920959472656,
+        "x2": 423.5947265625,
+        "y2": 436.0254821777344
+      },
+      "snippet_for_email": "Gong et al. (2025) present prompt engineering as 'a strategy to reconcile technological advancements with academic integrity,' involving 'understanding the capabilities and limitations of large language models.' This dual framing is critical for CS educators designing LLM-integrated curricula that preserve genuine learning outcomes."
+    },
+    {
+      "page": 2,
+      "text": "CT, as an advanced cognitive process for problem-solving through computer or human-computer collaboration, embodies various thinking skills (e.g., creativity, problem-solving, algorithmic thinking, critical thinking, and cooperativity)",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This multidimensional definition of computational thinking explicitly including critical thinking and cooperativity is relevant to requirements engineering pedagogy, where elicitation and validation require similar collaborative and analytical thinking skills.",
+      "importance": 6,
+      "rect": {
+        "x1": 322.8460998535156,
+        "y1": 294.14208984375,
+        "x2": 479.9430236816406,
+        "y2": 308.67547607421875
+      },
+      "snippet_for_email": "Gong et al. (2025) define CT as 'an advanced cognitive process for problem-solving through human-computer collaboration' encompassing 'creativity, problem-solving, algorithmic thinking, critical thinking, and cooperativity.' This framework maps naturally onto requirements engineering competencies, suggesting shared pedagogical strategies across CS subdisciplines."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 6,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

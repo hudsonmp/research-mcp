@@ -1,0 +1,164 @@
+{
+  "filename": "skillGap.pdf",
+  "title": "Investigating the skill gap between graduating students and industry",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "recent graduates struggle with using configuration management systems (and other software tools), effectively communicating with co-workers and customers, producing unit tests for their code, and other skills or abilities.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly identifies software testing education as a critical gap — graduates cannot produce unit tests. This is highly relevant to software testing education research and curriculum design for CS programs.",
+      "importance": 9,
+      "rect": {
+        "x1": 94.54281616210938,
+        "y1": 370.6754455566406,
+        "x2": 256.0634765625,
+        "y2": 379.641845703125
+      },
+      "snippet_for_email": "According to Radermacher, Walia, & Knudson (ICSE '14), 'recent graduates struggle with...producing unit tests for their code.' This empirically-grounded finding supports the need for stronger software testing pedagogy interventions in undergraduate CS curricula."
+    },
+    {
+      "page": 2,
+      "text": "many of the studies included in the review did not contain enough descriptive information to suggest possible solutions for those knowledge deficiencies.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly identifies that prior literature describes problems but lacks actionable solutions — a clear research gap motivating intervention-focused studies, including LLM-based tutoring, scaffolded exercises, or adaptive learning tools.",
+      "importance": 9,
+      "rect": {
+        "x1": 369.213134765625,
+        "y1": 693.4653930664062,
+        "x2": 557.9468383789062,
+        "y2": 702.4317626953125
+      },
+      "snippet_for_email": "Radermacher et al. (ICSE '14) found that 'many of the studies included in the review did not contain enough descriptive information to suggest possible solutions,' directly motivating intervention research using tools such as LLMs, scaffolding, or adaptive learning systems."
+    },
+    {
+      "page": 2,
+      "text": "a lack of project experience and problem solving abilities are the most commonly cited issues preventing students from gaining employment.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Problem-solving and project experience gaps point directly to opportunities for scaffolded, project-based learning interventions — relevant to metacognitive scaffolding and novel educational technology methodologies.",
+      "importance": 8,
+      "rect": {
+        "x1": 161.92529296875,
+        "y1": 412.5184326171875,
+        "x2": 294.9328308105469,
+        "y2": 421.4848327636719
+      },
+      "snippet_for_email": "Radermacher et al. (ICSE '14) found that 'a lack of project experience and problem solving abilities are the most commonly cited issues preventing students from gaining employment,' motivating research into scaffolded project-based learning designs."
+    },
+    {
+      "page": 2,
+      "text": "lack of preparation is not just limited to programming skills or other computer science concepts, but can also include communication ability, familiarity and proficiency with software tools, and an understanding of software engineering concepts such as software development processes.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies a multi-dimensional skill gap extending beyond coding, encompassing communication and SE processes — directly relevant to requirements engineering pedagogy, where elicitation and stakeholder communication are core competencies.",
+      "importance": 8,
+      "rect": {
+        "x1": 389.5488586425781,
+        "y1": 264.5734558105469,
+        "x2": 557.9736328125,
+        "y2": 273.53985595703125
+      },
+      "snippet_for_email": "Radermacher et al. (ICSE '14) note the preparation gap 'can also include communication ability...and an understanding of software engineering concepts such as software development processes,' highlighting the need for requirements engineering and communication skill instruction."
+    },
+    {
+      "page": 2,
+      "text": "This research is intended to assist educators in identifying areas where students may not measure up the expectations of industry companies and in improving the curriculum at their universities to better prepare them for their future careers.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames the paper's explicit goal as curriculum improvement, making it directly relevant to CS education researchers and PhD students investigating pedagogical reform in software engineering programs.",
+      "importance": 7,
+      "rect": {
+        "x1": 276.97308349609375,
+        "y1": 433.4404296875,
+        "x2": 294.9237976074219,
+        "y2": 442.4068298339844
+      },
+      "snippet_for_email": "The authors state their goal is 'to assist educators in identifying areas where students may not measure up the expectations of industry companies' (Radermacher et al., ICSE '14), providing an empirical baseline for curriculum-focused CS education research."
+    },
+    {
+      "page": 3,
+      "text": "a systematic literature review was conducted to identify common areas where recently graduated students struggled when beginning their first jobs. The review found a wide variety empirical evidence identifying ways in which recent graduates struggled in their new jobs.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of systematic literature review combined with practitioner interviews is a rigorous mixed-methods approach — a methodological model relevant to PhD students designing CS education research studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 82.73407745361328,
+        "y1": 375.5575256347656,
+        "x2": 247.01644897460938,
+        "y2": 384.52392578125
+      },
+      "snippet_for_email": "Radermacher et al. (ICSE '14) employed 'a systematic literature review...to identify common areas where recently graduated students struggled,' combined with industry interviews — a mixed-methods model applicable to CS education research design."
+    },
+    {
+      "page": 3,
+      "text": "Twenty-three respondents provided information about areas where their new hires struggled when beginning their job, as well knowledge deficiencies that prevented recent graduates from being hired by the company.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Empirical grounding through structured practitioner interviews provides an industry-validated perspective on the skill gap, offering a methodological template for PhD students designing industry-academia alignment studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 150.9414825439453,
+        "y1": 109.05650329589844,
+        "x2": 294.92388916015625,
+        "y2": 118.02290344238281
+      },
+      "snippet_for_email": "The study by Radermacher et al. (ICSE '14) gathered data from 'twenty-three respondents' — managers and hiring personnel — providing an industry-validated empirical foundation for identifying CS education research priorities."
+    },
+    {
+      "page": 1,
+      "text": "students work on 'real-world' projects for various industry companies that develop software. Over the past several years there has been an effort to incorporate more of the tools and practices used in industry into the course",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Capstone course design incorporating real-world industry tools is directly relevant to end-user programming, requirements elicitation practice, and adaptive/scaffolded learning environments for software engineering students.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Radermacher et al. (ICSE '14) describe efforts where 'students work on real-world projects for various industry companies,' a pedagogical model relevant to researchers designing authentic learning experiences in requirements engineering and software testing education."
+    },
+    {
+      "page": 2,
+      "text": "the term knowledge deficiency was developed to encompass these previous definitions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The authors construct a unifying conceptual term 'knowledge deficiency' to synthesize disparate prior definitions — a valuable terminological contribution for researchers framing studies on student preparedness and skill gaps.",
+      "importance": 6,
+      "rect": {
+        "x1": 318.81298828125,
+        "y1": 662.0823974609375,
+        "x2": 404.91998291015625,
+        "y2": 671.0487670898438
+      },
+      "snippet_for_email": "To unify prior research, Radermacher et al. (ICSE '14) developed 'the term knowledge deficiency...to encompass these previous definitions,' offering a conceptual anchor useful for framing future CS education and requirements engineering pedagogy research."
+    },
+    {
+      "page": 3,
+      "text": "This comparison serves to strengthen the results from this research and to provide educators with an updated look at areas in which industry's needs are not being served.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The framing around unmet industry needs provides a direct justification for new pedagogical research directions, including AI-assisted instruction and novel software engineering education methodologies.",
+      "importance": 6,
+      "rect": {
+        "x1": 112.91497039794922,
+        "y1": 182.2815399169922,
+        "x2": 280.7210998535156,
+        "y2": 191.24794006347656
+      },
+      "snippet_for_email": "The authors aim 'to provide educators with an updated look at areas in which industry's needs are not being served' (Radermacher et al., ICSE '14), making this a strong citation for motivating new CS education and LLM-assisted learning research."
+    }
+  ],
+  "total_annotations": 10,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,110 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and Secrets (IMPORTANT!)
+credentials.json
+token.json
+config.json
+.anthropic_api_key
+*.key
+*.pem
+*.p12
+.env
+.env.local
+
+# API Keys
+*_api_key.txt
+secrets/
+
+# Contact Discovery Cache
+contact_cache/
+discovery_cache/
+
+# Email Attachments
+attachments/
+
+# Logs
+*.log
+logs/
+
+# ChromaDB
+chroma_db/
+chroma_db_*/
+*.db
+*.sqlite
+
+# Papers
+papers/
+discovered_papers/
+annotated_pdfs/
+
+# S2 Cache
+s2_cache/
+
+# Node modules (if using React frontend)
+node_modules/
+.next/
+out/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Large data files (optional - adjust as needed)
+# *.json  # Uncomment if you don't want to commit large JSON files
+citation_data/*.html
+citation_data/*.db
+
+# Email drafts
+drafts/
+sent_emails/
+chromadb/

@@ -1,0 +1,164 @@
+{
+  "filename": "1-s2.0-S0747563219301104-main.pdf",
+  "title": "computational",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "a statistically significant interaction effect was detected between gender and scaffolding strategy showing that boys benefited more from the individualistic, kinesthetic, spatially-oriented, and manipulative-based activity with the cards, while girls benefited more from the collaborative writing activity.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding on gender-differentiated scaffolding effectiveness is directly relevant to research on metacognitive scaffolding in STEM education, suggesting that scaffold design must account for learner characteristics beyond content level.",
+      "importance": 8,
+      "rect": {
+        "x1": 423.6642150878906,
+        "y1": 311.5653076171875,
+        "x2": 557.6544189453125,
+        "y2": 323.2931823730469
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) report that 'a statistically significant interaction effect was detected between gender and scaffolding strategy showing that boys benefited more from the individualistic, kinesthetic, spatially-oriented, and manipulative-based activity with the cards, while girls benefited more from the collaborative writing activity.' This suggests scaffold design for CS education must account for learner demographics."
+    },
+    {
+      "page": 2,
+      "text": "they do not (a) provide robust empirical evidence of learning gains in computational thinking, (b) describe how teachers scaffolded young students' computational thinking, (c) provide detailed information about how young children's computational thinking skills were assessed, and (d) address gender differences",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap statement is relevant to PhD research opportunities in CS education — it identifies concrete open problems around scaffolding description, assessment methodology, and equity that remain under-investigated even in recent literature.",
+      "importance": 8,
+      "rect": {
+        "x1": 96.32066345214844,
+        "y1": 379.83154296875,
+        "x2": 288.6384582519531,
+        "y2": 392.8626403808594
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) identify that prior work does not 'provide robust empirical evidence of learning gains in computational thinking' nor 'describe how teachers scaffolded young students' computational thinking' — gaps that remain relevant to scaffolding research in broader CS education contexts."
+    },
+    {
+      "page": 1,
+      "text": "the majority of them used decomposition as a strategy to deal with the complexity of the task. These results are important, because they show that children at this very young age are able to cope with the complexity of a learning task by decomposing it into a number of subtasks",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Decomposition as a natural debugging and problem-solving strategy in young learners parallels how LLM-assisted CS education tools might scaffold complex programming tasks — breaking problems into subtasks is a core pedagogical principle.",
+      "importance": 7,
+      "rect": {
+        "x1": 321.05084228515625,
+        "y1": 349.83251953125,
+        "x2": 557.6644897460938,
+        "y2": 361.5603942871094
+      },
+      "snippet_for_email": "In Angeli & Valanides (2020), 'the majority of them used decomposition as a strategy to deal with the complexity of the task,' demonstrating that decomposition emerges as a fundamental computational thinking skill even in pre-primary learners — with implications for scaffolding design in CS education at all levels."
+    },
+    {
+      "page": 2,
+      "text": "learning first how to program with the Bee-Bot can facilitate young children's computational thinking activities with more advanced programming languages in the future.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This longitudinal scaffolding claim — that simpler programming environments build foundations for advanced languages — is directly relevant to CS education research on worked examples and progressive scaffolding in programming pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 37.58740234375,
+        "y1": 191.55540466308594,
+        "x2": 190.09286499023438,
+        "y2": 204.58651733398438
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) argue that 'learning first how to program with the Bee-Bot can facilitate young children's computational thinking activities with more advanced programming languages in the future,' supporting a scaffolded, progressive approach to programming education with implications for curriculum sequencing at all levels."
+    },
+    {
+      "page": 1,
+      "text": "the study has practical significance for curriculum developers, instructional leaders, and classroom teachers, as they can use the results of this study to design curricula and classroom activities with a focus on the broader set of computational thinking skills, and not only coding.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The call to design curricula around broader CT skills beyond coding is directly actionable for researchers developing CS education frameworks that integrate requirements engineering, testing, and metacognitive skills alongside programming.",
+      "importance": 7,
+      "rect": {
+        "x1": 273.9959716796875,
+        "y1": 388.0997314453125,
+        "x2": 524.6093139648438,
+        "y2": 399.8276062011719
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) emphasize that their findings have 'practical significance for curriculum developers' to 'design curricula and classroom activities with a focus on the broader set of computational thinking skills, and not only coding' — a directive that supports expanding CS education research beyond syntax-focused programming instruction."
+    },
+    {
+      "page": 2,
+      "text": "the study herein sought to experimentally examine the effects of learning with the Bee-Bot on young boys' and girls' computational thinking skills within the context of two scaffolding techniques and rich problem-solving activities.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The experimental comparison of two scaffolding techniques applied to computational thinking development represents a methodological model applicable to educational technology research, including adaptive scaffolding for programming and requirements education.",
+      "importance": 6,
+      "rect": {
+        "x1": 96.8873291015625,
+        "y1": 463.56622314453125,
+        "x2": 288.64239501953125,
+        "y2": 476.5973205566406
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) experimentally examine 'the effects of learning with the Bee-Bot on young boys' and girls' computational thinking skills within the context of two scaffolding techniques,' offering a replicable methodology for scaffolding research in CS education contexts."
+    },
+    {
+      "page": 1,
+      "text": "Recognizable computational thinking skills include, among others, abstraction, decomposition, and algorithmic thinking. These computational thinking skills are not skills that only computer scientists value, but, also skills that can be transferred to any domain",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The framing of abstraction, decomposition, and algorithmic thinking as transferable cross-domain skills connects directly to requirements engineering pedagogy, where these same skills underpin elicitation, specification, and validation processes.",
+      "importance": 6,
+      "rect": {
+        "x1": 50.05901336669922,
+        "y1": 607.1148681640625,
+        "x2": 288.6861877441406,
+        "y2": 620.14599609375
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) note that 'computational thinking skills are not skills that only computer scientists value, but also skills that can be transferred to any domain,' supporting the pedagogical integration of CT skills — including abstraction and decomposition — into requirements engineering education."
+    },
+    {
+      "page": 2,
+      "text": "children as young as four years old were able to engage in computational thinking activities using a robotics curriculum",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding establishes a lower developmental bound for CT education, informing the design of accessible, end-user programming tools and curricula for non-expert populations — relevant to end-user programming and accessibility research.",
+      "importance": 6,
+      "rect": {
+        "x1": 166.0518798828125,
+        "y1": 66.03904724121094,
+        "x2": 288.6503601074219,
+        "y2": 79.07015991210938
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) report that 'children as young as four years old were able to engage in computational thinking activities using a robotics curriculum,' suggesting that accessible, tangible programming environments can meaningfully lower barriers to CT — a finding relevant to end-user programming research."
+    },
+    {
+      "page": 1,
+      "text": "the investigation of the development of young children's computational thinking remains at its infancy",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicit acknowledgment of an immature research area signals PhD-level opportunity; analogous gaps exist at higher educational levels where CT development through tools like LLMs remains similarly under-theorized.",
+      "importance": 6,
+      "rect": {
+        "x1": 449.5140380859375,
+        "y1": 544.3567504882812,
+        "x2": 519.093017578125,
+        "y2": 557.3878784179688
+      },
+      "snippet_for_email": "Angeli & Valanides (2020) note that 'the investigation of the development of young children's computational thinking remains at its infancy' — a gap observation that extends to older learner populations and novel instructional technologies, presenting fertile ground for doctoral research in CS education."
+    },
+    {
+      "page": 1,
+      "text": "Wing (2011) defined computational thinking as the thought process involved in formulating problems and their solutions, so that the solutions are represented in a form that can be effectively carried out by an information processing agent",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This foundational definition of computational thinking as problem formulation aligns closely with requirements engineering competencies, providing a theoretical bridge for research connecting CT education to RE pedagogy.",
+      "importance": 5,
+      "rect": {
+        "x1": 243.6638946533203,
+        "y1": 544.356689453125,
+        "x2": 288.6391296386719,
+        "y2": 557.3878173828125
+      },
+      "snippet_for_email": "Citing Wing (2011) via Angeli & Valanides (2020), computational thinking is 'the thought process involved in formulating problems and their solutions' — a definition that maps directly onto requirements elicitation and specification competencies central to software engineering education."
+    }
+  ],
+  "total_annotations": 10,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

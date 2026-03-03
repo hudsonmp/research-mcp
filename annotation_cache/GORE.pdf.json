@@ -1,0 +1,209 @@
+{
+  "filename": "GORE.pdf",
+  "title": "Goal-Oriented Requirements Engineering: A Guided Tour",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "A goal under responsibility of a single agent in the software-to-be becomes a requirement whereas a goal under responsibility of a single agent in the environment of the software-to-be becomes an assumption",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This distinction between requirements and assumptions is a foundational concept that is frequently misunderstood by students. Teaching this distinction using goal-orientation offers a novel pedagogical approach for RE courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 82.1146011352539,
+        "y1": 521.59130859375,
+        "x2": 240.62130737304688,
+        "y2": 531.5504760742188
+      },
+      "snippet_for_email": "van Lamsweerde (2001) clarifies that 'A goal under responsibility of a single agent in the software-to-be becomes a requirement whereas a goal under responsibility of a single agent in the environment...becomes an assumption.' This is a critical conceptual distinction with strong pedagogical value for RE instruction."
+    },
+    {
+      "page": 1,
+      "text": "The prominent tendency in software modeling research has been to abstract programming constructs up to requirements level rather than propagate requirements abstractions down to programming level",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a longstanding gap between programming-level and requirements-level abstraction—directly relevant to research on using LLMs in CS education, where the challenge of bridging code and specification remains open. It also motivates end-user programming research.",
+      "importance": 9,
+      "rect": {
+        "x1": 310.5741271972656,
+        "y1": 275.6117858886719,
+        "x2": 549.6327514648438,
+        "y2": 285.5710144042969
+      },
+      "snippet_for_email": "van Lamsweerde (2001) identifies that 'the prominent tendency in software modeling research has been to abstract programming constructs up to requirements level rather than propagate requirements abstractions down to programming level.' This gap remains highly relevant to current LLM-assisted programming and requirements education research."
+    },
+    {
+      "page": 1,
+      "text": "Goal-oriented requirements engineering is concerned with the use of goals for eliciting, elaborating, structuring, specifying, analyzing, negotiating, documenting, and modifying requirements.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This definition directly maps to core requirements engineering pedagogy topics—elicitation, specification, and validation—making it a foundational passage for teaching RE concepts. It provides a structured vocabulary useful for curriculum design in RE courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 45.635501861572266,
+        "y1": 234.95884704589844,
+        "x2": 282.8128967285156,
+        "y2": 244.91806030273438
+      },
+      "snippet_for_email": "van Lamsweerde (2001) defines that 'Goal-oriented requirements engineering is concerned with the use of goals for eliciting, elaborating, structuring, specifying, analyzing, negotiating, documenting, and modifying requirements.' This framing offers a comprehensive pedagogical scaffold for teaching the full RE lifecycle."
+    },
+    {
+      "page": 2,
+      "text": "Goals may be formulated at different levels of abstraction, ranging from high-level, strategic concerns (such as 'serve more passengers' for a train transportation system) to low-level, technical concerns (such as 'acceleration command delivered on time')",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Multi-level abstraction in goal formulation mirrors scaffolding techniques in education, where learners move from high-level intent to detailed specification. This hierarchy is directly applicable to designing worked examples in RE courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 45.99549865722656,
+        "y1": 152.02635192871094,
+        "x2": 288.88848876953125,
+        "y2": 161.9855499267578
+      },
+      "snippet_for_email": "van Lamsweerde (2001) demonstrates that 'Goals may be formulated at different levels of abstraction, ranging from high-level, strategic concerns...to low-level, technical concerns.' This hierarchical structure maps naturally onto scaffolded instructional design for teaching requirements decomposition."
+    },
+    {
+      "page": 1,
+      "text": "goals have been largely ignored both from the literature on software modeling and specification and from the literature on object-oriented analysis",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap identified over two decades ago still partially persists in CS education curricula and in LLM training data, suggesting opportunities for PhD research on integrating GORE concepts into modern AI-assisted software engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 133.66688537597656,
+        "y1": 667.3819580078125,
+        "x2": 285.3027038574219,
+        "y2": 677.3411254882812
+      },
+      "snippet_for_email": "van Lamsweerde (2001) observes that 'goals have been largely ignored both from the literature on software modeling and specification and from the literature on object-oriented analysis.' This enduring gap points to rich PhD research opportunities at the intersection of GORE, CS education, and AI-assisted development tools."
+    },
+    {
+      "page": 1,
+      "text": "goal-based reasoning reviews how goals are used in basic activities of the RE process such as requirements elicitation, elaboration, verification, validation, explanation, and negotiation, and in particular for difficult aspects of that process such as conflict management, requirements deidealization, and alternative selection",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This enumeration of goal-based reasoning activities maps directly onto competencies that RE pedagogy aims to develop, including validation and conflict management—topics also relevant to software testing education and metacognitive scaffolding in STEM.",
+      "importance": 8,
+      "rect": {
+        "x1": 388.62042236328125,
+        "y1": 515.1088256835938,
+        "x2": 549.6874389648438,
+        "y2": 525.0679931640625
+      },
+      "snippet_for_email": "van Lamsweerde (2001) identifies that goal-based reasoning addresses 'requirements elicitation, elaboration, verification, validation, explanation, and negotiation' including 'conflict management...and alternative selection.' This comprehensive taxonomy is a valuable framework for structuring RE course learning objectives."
+    },
+    {
+      "page": 2,
+      "text": "Goals provide a precise criterion for sufficient completeness of a requirements s",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Completeness is one of the hardest concepts to teach in requirements engineering; this finding suggests goal-orientation provides a measurable criterion, which is directly applicable to RE pedagogy and assessment design.",
+      "importance": 7,
+      "rect": {
+        "x1": 80.3030014038086,
+        "y1": 643.517578125,
+        "x2": 238.2808074951172,
+        "y2": 653.57763671875
+      },
+      "snippet_for_email": "van Lamsweerde (2001) notes that 'Goals provide a precise criterion for sufficient completeness of a requirements [specification].' This insight has direct implications for how we teach students to evaluate and validate requirements artifacts."
+    },
+    {
+      "page": 2,
+      "text": "Unlike requirements, a goal may in general require the cooperation of a hybrid combination of multiple agents to achieve it. In a train transportation system, for example, the high-level goal of safe transportation will typically require the cooperation of on board train controllers, the train tracking system, station computers, the communication infrastructure, passengers, and so forth.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The multi-agent nature of goals connects directly to software testing education, particularly system-level and integration testing where cooperative agent behavior must be validated. It also raises accessibility and end-user programming questions about non-software agents.",
+      "importance": 7,
+      "rect": {
+        "x1": 45.996551513671875,
+        "y1": 378.5650939941406,
+        "x2": 211.25054931640625,
+        "y2": 388.5243225097656
+      },
+      "snippet_for_email": "van Lamsweerde (2001) observes that 'a goal may in general require the cooperation of a hybrid combination of multiple agents to achieve it,' illustrated with a train safety example. This multi-stakeholder framing is valuable for teaching requirements validation and system testing strategies."
+    },
+    {
+      "page": 1,
+      "text": "requirements definition must say why a system is needed, based on current or foreseen conditions, which may be internal operations or an external market. It must say what system features will serve and satisfy this context. And it must say how the system is to be constructed",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This classic why-what-how framing from Ross and Schoman is a powerful pedagogical heuristic for teaching requirements elicitation. It provides a memorable structure that could anchor RE course modules or LLM-assisted tutoring prompts.",
+      "importance": 7,
+      "rect": {
+        "x1": 51.17381286621094,
+        "y1": 465.9398193359375,
+        "x2": 285.3404846191406,
+        "y2": 475.8990173339844
+      },
+      "snippet_for_email": "Citing Ross and Schoman, van Lamsweerde (2001) recalls that 'requirements definition must say why a system is needed...what system features will serve and satisfy this context...and how the system is to be constructed.' This three-part heuristic remains a compelling scaffold for teaching requirements elicitation."
+    },
+    {
+      "page": 1,
+      "text": "In my work, I focus on user goals first, and then I come up with use cases to satisfy them; by the end of the elaboration period, I expect to have at least one set of system interaction use cases for each user goal I have identified",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This practitioner heuristic (goals before use cases) represents a concrete pedagogical sequence that could be operationalized in RE courses or encoded into LLM tutoring systems to guide students through requirements elicitation activities.",
+      "importance": 7,
+      "rect": {
+        "x1": 502.2160339355469,
+        "y1": 220.55613708496094,
+        "x2": 549.5650634765625,
+        "y2": 230.51535034179688
+      },
+      "snippet_for_email": "van Lamsweerde (2001) cites Fowler's practice of focusing 'on user goals first, and then...com[ing] up with use cases to satisfy them.' This goal-first methodology offers a concrete instructional sequence applicable to both RE pedagogy and AI-assisted requirements tutoring tools."
+    },
+    {
+      "page": 2,
+      "text": "Goals also cover different types of concerns: functional concerns associated with the services to be provided, and non-functional concerns associated with quality of service --such as safety, security, accuracy, performance, and so forth.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The functional/non-functional goal distinction is central to software testing education, as test strategies differ substantially between these types. This framing could guide how instructors scaffold test planning exercises tied to requirements.",
+      "importance": 7,
+      "rect": {
+        "x1": 45.99552917480469,
+        "y1": 243.33811950683594,
+        "x2": 285.465576171875,
+        "y2": 253.2973175048828
+      },
+      "snippet_for_email": "van Lamsweerde (2001) distinguishes that 'Goals also cover different types of concerns: functional concerns associated with the services to be provided, and non-functional concerns associated with quality of service—such as safety, security, accuracy, performance.' This taxonomy is foundational for aligning requirements specification with software testing curricula."
+    },
+    {
+      "page": 1,
+      "text": "Many informal system development methodologies from the good old times included some form of goal-based analysis, called context analysis, definition study, participative analysis, and so forth.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The historical grounding of participative analysis within GORE connects to end-user programming and accessibility research, where stakeholder participation in goal articulation remains a challenge particularly relevant to non-technical users.",
+      "importance": 6,
+      "rect": {
+        "x1": 45.635498046875,
+        "y1": 520.99560546875,
+        "x2": 285.2958068847656,
+        "y2": 530.9547729492188
+      },
+      "snippet_for_email": "van Lamsweerde (2001) notes that early methodologies included 'participative analysis' as a form of goal-based analysis. This historical connection to stakeholder participation is directly relevant to current research on end-user programming and accessible requirements elicitation methods."
+    },
+    {
+      "page": 1,
+      "text": "Experience with such approaches and tool support are briefly discussed as well.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The mention of tool support for GORE signals an area where educational technology research can contribute—particularly in developing adaptive, goal-oriented RE tools for student use, connecting to novel methodologies in educational technology.",
+      "importance": 5,
+      "rect": {
+        "x1": 107.38056945800781,
+        "y1": 381.2255859375,
+        "x2": 282.7789001464844,
+        "y2": 391.1847839355469
+      },
+      "snippet_for_email": "van Lamsweerde (2001) briefly addresses tool support for goal-oriented RE approaches. This points toward opportunities for educational technology research developing adaptive, goal-oriented tooling to support student learning in requirements engineering courses."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 6,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

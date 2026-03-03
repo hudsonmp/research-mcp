@@ -1,0 +1,748 @@
+{
+  "total_researchers": 21,
+  "ranking_method": "semantic_similarity_from_notes",
+  "ranked_at": "2026-02-18T12:31:54.169096",
+  "metadata": {
+    "queries_used": 19,
+    "top_k_per_query": 25,
+    "min_similarity": 0.3,
+    "min_avg_similarity": 0.35
+  },
+  "researchers": [
+    {
+      "name": "['Kelly Rivers']",
+      "total_semantic_score": 3.560134530067444,
+      "avg_similarity": 0.35601345300674436,
+      "paper_count": 10,
+      "papers": [
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.31065988540649414,
+          "query": "automated feedback systems for programming assignments and c"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.31065988540649414,
+          "query": "automated feedback systems for programming assignments and c"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.4252541661262512,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.4252541661262512,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.38595473766326904,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.38595473766326904,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3551003336906433,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3551003336906433,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3030981421470642,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3030981421470642,
+          "query": "intelligent tutoring systems for software engineering"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "name": "['Justin Chow'",
+      "total_semantic_score": 2.915073812007904,
+      "avg_similarity": 0.364384226500988,
+      "paper_count": 8,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "name": "'Carl Ka To'",
+      "total_semantic_score": 2.915073812007904,
+      "avg_similarity": 0.364384226500988,
+      "paper_count": 8,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "name": "'David Weintrop'",
+      "total_semantic_score": 2.915073812007904,
+      "avg_similarity": 0.364384226500988,
+      "paper_count": 8,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "name": "'Tovi Grossman']",
+      "total_semantic_score": 2.915073812007904,
+      "avg_similarity": 0.364384226500988,
+      "paper_count": 8,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "name": "'Kenneth Koedinger'",
+      "total_semantic_score": 2.6490172147750854,
+      "avg_similarity": 0.37843103068215506,
+      "paper_count": 7,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.30388909578323364,
+          "query": "collaborative learning and pair programming in CS education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "name": "['Hua Shen'",
+      "total_semantic_score": 2.345128118991852,
+      "avg_similarity": 0.39085468649864197,
+      "paper_count": 6,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "name": "'Tongshuang Wu'",
+      "total_semantic_score": 2.345128118991852,
+      "avg_similarity": 0.39085468649864197,
+      "paper_count": 6,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "name": "['Runlong Ye'",
+      "total_semantic_score": 1.5748748779296875,
+      "avg_similarity": 0.3937187194824219,
+      "paper_count": 4,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "name": "'Xiaoning Wang'",
+      "total_semantic_score": 1.5748748779296875,
+      "avg_similarity": 0.3937187194824219,
+      "paper_count": 4,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "name": "'Microsoft Research'",
+      "total_semantic_score": 1.5748748779296875,
+      "avg_similarity": 0.3937187194824219,
+      "paper_count": 4,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "name": "'Paul Denny'",
+      "total_semantic_score": 1.5748748779296875,
+      "avg_similarity": 0.3937187194824219,
+      "paper_count": 4,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "name": "'Michelle Craig']",
+      "total_semantic_score": 1.5748748779296875,
+      "avg_similarity": 0.3937187194824219,
+      "paper_count": 4,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "name": "['Programming Is Hard'",
+      "total_semantic_score": 0.8396052122116089,
+      "avg_similarity": 0.41980260610580444,
+      "paper_count": 2,
+      "papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.48895353078842163,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.35065168142318726,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "name": "'Least It Used'",
+      "total_semantic_score": 0.8396052122116089,
+      "avg_similarity": 0.41980260610580444,
+      "paper_count": 2,
+      "papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.48895353078842163,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.35065168142318726,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "name": "['Robert Mc'",
+      "total_semantic_score": 0.46680599451065063,
+      "avg_similarity": 0.46680599451065063,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "name": "'Jan Erik Mostr'",
+      "total_semantic_score": 0.46680599451065063,
+      "avg_similarity": 0.46680599451065063,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "name": "'Mark Ratcliffe'",
+      "total_semantic_score": 0.46680599451065063,
+      "avg_similarity": 0.46680599451065063,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "name": "'Carol Zander']",
+      "total_semantic_score": 0.46680599451065063,
+      "avg_similarity": 0.46680599451065063,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "name": "['Rishabh Singh'",
+      "total_semantic_score": 0.40718257427215576,
+      "avg_similarity": 0.40718257427215576,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "its-test-cases.pdf",
+          "title": "Automated feedback generation for introductory programming assignments",
+          "similarity": 0.40718257427215576,
+          "query": "automated feedback systems for programming assignments and c"
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "name": "'Armando Solar-Lezama']",
+      "total_semantic_score": 0.40718257427215576,
+      "avg_similarity": 0.40718257427215576,
+      "paper_count": 1,
+      "papers": [
+        {
+          "filename": "its-test-cases.pdf",
+          "title": "Automated feedback generation for introductory programming assignments",
+          "similarity": 0.40718257427215576,
+          "query": "automated feedback systems for programming assignments and c"
+        }
+      ],
+      "rank": 21
+    }
+  ]
+}

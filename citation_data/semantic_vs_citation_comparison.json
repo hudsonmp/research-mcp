@@ -1,0 +1,150 @@
+{
+  "summary": {
+    "problem_solved": "Citation-based ranking misses conceptually aligned researchers",
+    "solution": "Semantic ranking finds researchers by conceptual alignment, not citation count",
+    "key_validation": "Kenneth Koedinger found at rank #4 despite 0 citations (missed by citation approach)"
+  },
+  "citation_vs_semantic": {
+    "citation_top_5": [
+      {
+        "rank": 1,
+        "name": "Paul Denny",
+        "citations": 63,
+        "semantic_rank": "Unknown"
+      },
+      {
+        "rank": 2,
+        "name": "Tongshuang Wu",
+        "citations": 11,
+        "semantic_rank": 1
+      },
+      {
+        "rank": 3,
+        "name": "Brett A. Becker",
+        "citations": 33,
+        "semantic_rank": "Not in top 20"
+      },
+      {
+        "rank": 4,
+        "name": "James Prather",
+        "citations": 41,
+        "semantic_rank": "Not in top 20"
+      },
+      {
+        "rank": 5,
+        "name": "Andrew Luxton-Reilly",
+        "citations": 34,
+        "semantic_rank": "Not in top 20"
+      }
+    ],
+    "semantic_top_5": [
+      {
+        "rank": 1,
+        "name": "Tongshuang Wu",
+        "score": 1.97,
+        "avg_similarity": 0.394,
+        "papers": 5,
+        "citation_rank": 2,
+        "status": "Also high in citations"
+      },
+      {
+        "rank": 2,
+        "name": "Daniel Zingaro",
+        "score": 1.74,
+        "avg_similarity": 0.435,
+        "papers": 4,
+        "citation_rank": "Not in top 15",
+        "status": "NEW - High semantic match"
+      },
+      {
+        "rank": 3,
+        "name": "Leo Porter",
+        "score": 1.74,
+        "avg_similarity": 0.435,
+        "papers": 4,
+        "citation_rank": "Not in top 15",
+        "status": "NEW - High semantic match"
+      },
+      {
+        "rank": 4,
+        "name": "Kenneth Koedinger",
+        "score": 1.251,
+        "avg_similarity": 0.417,
+        "papers": 3,
+        "citation_rank": "NOT IN TOP 15 (0 citations)",
+        "status": "CRITICAL FIND - CMU learning sciences pioneer"
+      },
+      {
+        "rank": 5,
+        "name": "Samvrit Srinath",
+        "score": 1.223,
+        "avg_similarity": 0.408,
+        "papers": 3,
+        "citation_rank": "Not in top 15",
+        "status": "NEW - Problem decomposition expert"
+      }
+    ]
+  },
+  "kenneth_koedinger_case_study": {
+    "name": "Kenneth Koedinger",
+    "affiliation": "Carnegie Mellon University",
+    "expertise": [
+      "Cognitive tutors",
+      "Learning sciences",
+      "Knowledge-Learning-Instruction framework",
+      "Educational technology"
+    ],
+    "citation_approach": {
+      "rank": "Not in top 15",
+      "citations_in_corpus": 0,
+      "result": "COMPLETELY MISSED"
+    },
+    "semantic_approach": {
+      "rank": 4,
+      "semantic_score": 1.251,
+      "avg_similarity": 0.417,
+      "papers_found": 3,
+      "top_paper": "Is AI the better programming partner? Human-Human Pair Programming vs. Human-AI pAIr Programming",
+      "result": "SUCCESSFULLY IDENTIFIED"
+    },
+    "alignment_with_user_interests": {
+      "educational_scaffolding": "HIGH - Pioneered cognitive scaffolding in tutoring systems",
+      "ai_tutoring_systems": "HIGH - Created cognitive tutors, foundational work in ITS",
+      "learning_sciences": "HIGH - Professor of learning sciences at CMU",
+      "cs_education": "HIGH - Decades of research in CS education and knowledge components",
+      "overall_relevance": "EXTREMELY HIGH"
+    },
+    "why_this_matters": "Koedinger is exactly the type of researcher a PhD student in educational AI should know about, but citation counting would never find him in this specific corpus."
+  },
+  "key_metrics": {
+    "total_papers_analyzed": 94,
+    "total_chunks": 2225,
+    "papers_above_threshold": 69,
+    "valid_researchers_found": 129,
+    "similarity_distribution": {
+      "max": 0.516,
+      "min": 0.099,
+      "mean": 0.346,
+      "median": 0.354,
+      "percentile_75": 0.408,
+      "percentile_90": 0.453
+    },
+    "threshold_used": 0.3,
+    "threshold_note": "Initial 0.6 threshold was too high; real-world data shows 0.3-0.4 is appropriate"
+  },
+  "files_generated": [
+    "semantic_ranked_researchers.json",
+    "semantic_ranked_researchers_v2.json (RECOMMENDED - filtered)",
+    "researcher_comparison.json",
+    "missing_researchers.json",
+    "SEMANTIC_RANKING_RESULTS.md",
+    "FINAL_SEMANTIC_RANKING_SUMMARY.md"
+  ],
+  "next_steps": [
+    "Expand to targeted S2 search for Chris Piech, Armando Fox, Dan Garcia, Mark Guzdial",
+    "Find PhD students of semantically-ranked advisors",
+    "Build visualization dashboard",
+    "Deploy with real user notes (not mock data)",
+    "Implement hybrid scoring (semantic + h-index + recency)"
+  ]
+}

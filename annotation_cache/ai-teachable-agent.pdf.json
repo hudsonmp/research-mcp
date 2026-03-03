@@ -1,0 +1,209 @@
+{
+  "filename": "ai-teachable-agent.pdf",
+  "title": "arXiv:2309.14534v3  [cs.HC]  11 Mar 2024",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "we propose a top-down methodology in which we use versatile Large Language Models (LLMs) to simulate tutees. Recent advances in LLMs show their remarkable capabilities in making contextual dialogues, role mimicry, and learning from demonstrations. Teachable agents equipped with the LLM capabilities can perform more believable and natural tutoring interactions (e.g., writing and explaining arbitrary code on request)",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This top-down LLM-as-tutee methodology is directly applicable to AI/LLMs in CS education research and offers a novel scaffolding approach that PhD students could extend to domains like requirements engineering or software testing.",
+      "importance": 10,
+      "rect": {
+        "x1": 109.91871643066406,
+        "y1": 689.6593627929688,
+        "x2": 294.0438537597656,
+        "y2": 698.6257934570312
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) propose 'a top-down methodology in which we use versatile Large Language Models (LLMs) to simulate tutees,' enabling 'more believable and natural tutoring interactions (e.g., writing and explaining arbitrary code on request).' This methodology could be adapted for requirements elicitation or testing education contexts."
+    },
+    {
+      "page": 2,
+      "text": "We also added Mode-shifting, in which AlgoBo periodically shifts to a questioner mode and asks questions to prompt learners' elaboration and sense-making. Lastly, TeachYou has a Teaching Helper that provides metacognitive feedback and suggestions to learners on their teaching method in real-time through dialogue analysis.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Mode-shifting and the Teaching Helper represent novel metacognitive scaffolding mechanisms in an LLM-based system, directly relevant to metacognitive scaffolding in STEM education and adaptive learning methodology research interests.",
+      "importance": 10,
+      "rect": {
+        "x1": 453.24261474609375,
+        "y1": 437.67205810546875,
+        "x2": 559.1883544921875,
+        "y2": 446.54833984375
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) introduce 'Mode-shifting, in which AlgoBo periodically shifts to a questioner mode,' combined with 'a Teaching Helper that provides metacognitive feedback and suggestions to learners on their teaching method in real-time.' These mechanisms offer a replicable template for metacognitive scaffolding in CS and software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "AlgoBo's questions led to knowledge-dense conversations (effect size=0.71)",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The moderate-to-large effect size (Cohen's d=0.71) provides strong empirical evidence that LLM-initiated 'why/how' questions meaningfully improve learning outcomes in programming education, a key finding for AI in CS education researchers.",
+      "importance": 10,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) report that 'AlgoBo's questions led to knowledge-dense conversations (effect size=0.71),' demonstrating a statistically meaningful impact of LLM-driven metacognitive questioning on programming learning outcomes. This empirical result strengthens the case for integrating structured LLM agents into CS curricula."
+    },
+    {
+      "page": 1,
+      "text": "LBT with teachable AI agents (i.e., virtual tutees) can offer many advantages over LBT with humans. Teachable agents can bring scalability to LBT with their around-the-clock availability and motivate learners' participation in LBT by reducing psychological barriers, such as the fear of making mistakes while teaching and the pressure of responding in real-time",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly supports the use of AI agents in CS education by identifying concrete pedagogical advantages over human-to-human LBT, relevant to both AI/LLMs in CS education and metacognitive scaffolding research interests.",
+      "importance": 9,
+      "rect": {
+        "x1": 460.350830078125,
+        "y1": 632.1995239257812,
+        "x2": 538.3589477539062,
+        "y2": 641.2017211914062
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) found that 'Teachable agents can bring scalability to LBT with their around-the-clock availability and motivate learners' participation in LBT by reducing psychological barriers, such as the fear of making mistakes while teaching.' This has strong implications for scaling programming education with LLM-based tutees."
+    },
+    {
+      "page": 2,
+      "text": "disseminating teachable agents to diverse subjects is challenging in practice due to the effort-intensive authoring of the agents' knowledge model and sophisticated behaviors to elicit desired learning experiences beyond a tutoring simulation. Conventional authoring methods require extensive mapping of agents' knowledge states and high programming skills, precluding teachers and education researchers from tweaking teachable agents",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a critical barrier to scaling teachable agents across subjects, directly relevant to end-user programming, accessibility, and educational technology research gaps that PhD students could address.",
+      "importance": 9,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 591.0960083007812,
+        "x2": 294.0453796386719,
+        "y2": 599.9722900390625
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) identify a key barrier: 'Conventional authoring methods require extensive mapping of agents' knowledge states and high programming skills, precluding teachers and education researchers from tweaking teachable agents for their needs and context.' This gap offers rich PhD research opportunities in accessible educational tool design."
+    },
+    {
+      "page": 2,
+      "text": "we built a teachable agent, 'AlgoBo', that can exhibit prescribed misconceptions and knowledge level and 'TeachYou', an LBT environment for introductory algorithm learning. As learners correctly teach AlgoBo, our Reflect-Respond prompting pipeline instructs AlgoBo to fix its misconceptions and write code based on what it is taught.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The Reflect-Respond pipeline for simulating misconceptions is a novel methodology directly relevant to adaptive learning and scaffolding in CS education, and could inform similar systems for debugging education or requirements validation pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 412.7748107910156,
+        "y1": 360.95904541015625,
+        "x2": 482.6583557128906,
+        "y2": 369.8353271484375
+      },
+      "snippet_for_email": "In Jin et al. (CHI '24), the authors describe how 'our Reflect-Respond prompting pipeline instructs AlgoBo to fix its misconceptions and write code based on what it is taught,' demonstrating a novel adaptive scaffolding mechanism. This approach is highly relevant to researchers designing LLM-based tools for programming or software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "Our dialogue analysis revealed that role-playing led learners to self-explain their knowledge but was limited to knowledge-telling, achieving only the rudimentary benefits of doing LBT. Participants struggled to build new knowledge because the teachable agent excelled in writing code even without being taught and did not ask questions that could prompt elaboration and knowledge-building.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This formative study finding reveals a critical limitation of using raw LLMs (e.g., ChatGPT) as tutees in programming education, establishing the research gap that motivates constrained LLM agents — highly relevant to AI/LLMs in CS education.",
+      "importance": 9,
+      "rect": {
+        "x1": 317.9549865722656,
+        "y1": 273.1534423828125,
+        "x2": 558.2041015625,
+        "y2": 282.2090759277344
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) found that 'Participants struggled to build new knowledge because the teachable agent excelled in writing code even without being taught and did not ask questions that could prompt elaboration and knowledge-building.' This underscores the need for carefully constrained LLM agents in programming education contexts."
+    },
+    {
+      "page": 2,
+      "text": "In our formative study, we asked 15 programming novices to conduct LBT with ChatGPT prompted to perform the role of a tutee. We found that there are needs for 1) confining the knowledge level of LLM agents, 2) agent-initiated 'why' and 'how' questions, and 3) in-conversation feedback on learners' teaching methods.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This three-part formative finding provides a design framework for LLM-based educational agents in CS, offering actionable requirements analogous to requirements engineering for educational system design, and valuable for PhD researchers scoping their own studies.",
+      "importance": 9,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 218.35943603515625,
+        "x2": 558.1983032226562,
+        "y2": 227.41506958007812
+      },
+      "snippet_for_email": "Through a formative study, Jin et al. (CHI '24) identified three critical design requirements for LLM tutees: 'confining the knowledge level of LLM agents,' 'agent-initiated why and how questions,' and 'in-conversation feedback on learners' teaching methods.' These requirements provide a concrete design scaffold for future LLM-based CS education research."
+    },
+    {
+      "page": 2,
+      "text": "The flexible interaction allows learners to formulate free-form questions and try diverse teaching methods, improving their knowledge construction and metacognition",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding connects LLM flexibility to improved metacognition and knowledge construction, directly relevant to metacognitive scaffolding in STEM education and novel methodologies in educational technology research interests.",
+      "importance": 8,
+      "rect": {
+        "x1": 516.5005493164062,
+        "y1": 152.74000549316406,
+        "x2": 558.203857421875,
+        "y2": 161.61630249023438
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) demonstrate that 'flexible interaction allows learners to formulate free-form questions and try diverse teaching methods, improving their knowledge construction and metacognition.' This supports the value of open-ended LLM interaction over scripted tutoring in STEM education scaffolding."
+    },
+    {
+      "page": 2,
+      "text": "The participants also commented about the lack of metacognitive guidance and reflection for effective LBT.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This user-reported gap in metacognitive support identifies a concrete open problem in LLM-based learning environments, highly relevant to metacognitive scaffolding in STEM education and adaptive learning methodology research.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.6860046386719,
+        "y1": 338.9576110839844,
+        "x2": 558.2047119140625,
+        "y2": 347.9463806152344
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) report that study participants 'commented about the lack of metacognitive guidance and reflection for effective LBT,' identifying metacognitive scaffolding as an underserved area in current LLM-based programming education tools. This gap presents a clear PhD research opportunity."
+    },
+    {
+      "page": 1,
+      "text": "we conducted a between-subjects study with 40 algorithm novices, where the participants studied binary search with either TeachYou or a baseline system without Mode-shifting",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The between-subjects controlled study design provides a methodological template for empirically evaluating LLM-based educational tools in CS education, useful for PhD students designing rigorous studies in software engineering pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) employed 'a between-subjects study with 40 algorithm novices' to evaluate their LLM-based teachable agent, providing a rigorous empirical methodology. This experimental design could be adapted for evaluating LLM tools in requirements engineering or software testing education research."
+    },
+    {
+      "page": 2,
+      "text": "we discuss design implications, cost-efficiency, and personalization of LLM-based teachable agents",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The explicit discussion of personalization and cost-efficiency in LLM-based agents points to future research directions relevant to adaptive learning systems, accessibility, and scalable CS education — all priority research interests.",
+      "importance": 7,
+      "rect": {
+        "x1": 182.23294067382812,
+        "y1": 174.63429260253906,
+        "x2": 295.0329284667969,
+        "y2": 183.54222106933594
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) explicitly discuss 'design implications, cost-efficiency, and personalization of LLM-based teachable agents' as forward-looking considerations. These themes represent open research directions for PhD students interested in scalable, personalized AI tools for CS and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "prior non-LLM LBT systems that adopted prescripted and limited interaction channels. The flexible interaction allows learners to formulate free-form questions and try diverse teaching methods",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The contrast between prescripted prior systems and free-form LLM interactions is directly relevant to end-user programming and accessibility research, highlighting how LLMs lower barriers for both learners and tool designers.",
+      "importance": 7,
+      "rect": {
+        "x1": 396.6784362792969,
+        "y1": 141.78102111816406,
+        "x2": 549.6264038085938,
+        "y2": 150.65731811523438
+      },
+      "snippet_for_email": "Jin et al. (CHI '24) contrast LLM-based agents with 'prior non-LLM LBT systems that adopted prescripted and limited interaction channels,' arguing that flexible LLM interaction enables diverse teaching methods. This distinction is particularly relevant to accessibility and end-user programming research in educational technology."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

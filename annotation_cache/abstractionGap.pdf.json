@@ -1,0 +1,194 @@
+{
+  "filename": "abstractionGap.pdf",
+  "title": "“What It Wants Me To Say”: Bridging the Abstraction Gap Between End-",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "We propose grounded abstraction matching, which bridges the abstraction gap by translating the code back into a systematic and predictable naturalistic utterance.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Grounded abstraction matching is a novel scaffolding methodology that mirrors metacognitive scaffolding principles in STEM education — giving learners feedback that connects their intent to system behavior. This is highly relevant to adaptive learning and worked-example research in educational technology.",
+      "importance": 10,
+      "rect": {
+        "x1": 249.39764404296875,
+        "y1": 398.12841796875,
+        "x2": 294.047119140625,
+        "y2": 407.1840515136719
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) propose 'grounded abstraction matching, which bridges the abstraction gap by translating the code back into a systematic and predictable naturalistic utterance.' This novel feedback mechanism closely parallels metacognitive scaffolding strategies studied in STEM education research."
+    },
+    {
+      "page": 2,
+      "text": "the grounded approach improves end-users' understanding of the scope and capabilities of the code-generating model, and the kind of language needed to use it effectively.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This empirical finding demonstrates that structured feedback from LLMs improves learner mental models — a critical outcome for CS education research. It suggests grounded feedback mechanisms could be adapted for teaching programming, debugging, or requirements specification.",
+      "importance": 10,
+      "rect": {
+        "x1": 102.56287384033203,
+        "y1": 463.8814392089844,
+        "x2": 265.5762939453125,
+        "y2": 472.93707275390625
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) empirically found that 'the grounded approach improves end-users' understanding of the scope and capabilities of the code-generating model, and the kind of language needed to use it effectively.' This result supports the design of metacognitive scaffolding in LLM-based CS education environments."
+    },
+    {
+      "page": 1,
+      "text": "Code-generating large language models map natural language to code. However, only a small portion of the infinite space of naturalistic utterances is effective at guiding code generation. For non-expert end-user programmers, learning this is the challenge of abstraction matching.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly frames the core usability problem of LLMs for end-user programming, which is central to both CS education research and end-user programming accessibility. It identifies a fundamental barrier non-experts face when using AI coding tools.",
+      "importance": 9,
+      "rect": {
+        "x1": 178.86801147460938,
+        "y1": 149.98599243164062,
+        "x2": 300.40399169921875,
+        "y2": 165.41799926757812
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) found that 'only a small portion of the infinite space of naturalistic utterances is effective at guiding code generation. For non-expert end-user programmers, learning this is the challenge of abstraction matching.' This has direct implications for how we scaffold LLM-based programming instruction."
+    },
+    {
+      "page": 3,
+      "text": "An interface supports grounded abstraction matching if the user's naturalistic utterance is mapped to a system action, and then mapped back to a naturalistic utterance that is an editable example of how to consistently invoke the same action. This gives a grounded example of the level of abstraction at which the system expresses its solutions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This formal definition of grounded abstraction matching describes a feedback loop analogous to worked examples in educational technology, where learners see a corrected or normalized version of their query. It is directly applicable to designing LLM-based CS education tools.",
+      "importance": 9,
+      "rect": {
+        "x1": 77.89299774169922,
+        "y1": 320.7984313964844,
+        "x2": 232.73928833007812,
+        "y2": 329.85406494140625
+      },
+      "snippet_for_email": "In CHI '23, Liu et al. define grounded abstraction matching as a system where 'the user's naturalistic utterance is mapped to a system action, and then mapped back to a naturalistic utterance that is an editable example of how to consistently invoke the same action.' This worked-example feedback loop has strong implications for LLM-assisted programming pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Lab and field studies have shown that the mapping between natural language and code is poorly understood, that generated code can contain subtle bugs, and that generated code can be difficult to verify.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a significant open problem in LLM-assisted programming: code verification and bug detection by non-experts. This is directly relevant to software testing education and the challenge of teaching students to critically evaluate LLM-generated code.",
+      "importance": 9,
+      "rect": {
+        "x1": 545.2151489257812,
+        "y1": 536.302001953125,
+        "x2": 558.2024536132812,
+        "y2": 545.1782836914062
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) note that 'generated code can contain subtle bugs, and that generated code can be difficult to verify,' pointing to a critical research gap at the intersection of software testing education and LLM-assisted programming that warrants further investigation."
+    },
+    {
+      "page": 1,
+      "text": "This involves 'matching' the utterance to the right level of 'abstraction', by specifying the utterance at a level of granularity and detail that matches the set of actions the system can take, and selecting suitable words and grammar.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The concept of matching utterance granularity to system capability is directly analogous to requirements elicitation challenges, where stakeholders must specify requirements at the right abstraction level. This paper offers transferable insights for requirements engineering pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) describe how users must match utterances 'to the right level of abstraction, by specifying the utterance at a level of granularity and detail that matches the set of actions the system can take.' This abstraction-matching challenge mirrors core difficulties in teaching requirements specification and elicitation."
+    },
+    {
+      "page": 2,
+      "text": "Solutions (detailed in Section 2) include showing example commands, teaching users techniques such as breaking down their problem, operating with a restricted vocabulary and grammar, and incorporating other interface elements (e.g., graphical menus) to help users formulate their query. Each has drawbacks: examples are not necessarily reflective of user interests and do not help the user generalize to a wider range of utterances, tutorials take time, and restricted grammar reduces user flexibility.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage critically evaluates existing scaffolding approaches for natural language interfaces, identifying limitations of current pedagogical strategies like examples and tutorials. It opens space for novel educational technology research combining adaptive scaffolding with LLM feedback.",
+      "importance": 8,
+      "rect": {
+        "x1": 409.1835632324219,
+        "y1": 689.5924072265625,
+        "x2": 558.2039184570312,
+        "y2": 698.6480102539062
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) critique existing approaches, noting that 'examples are not necessarily reflective of user interests and do not help the user generalize to a wider range of utterances, tutorials take time, and restricted grammar reduces user flexibility.' This gap motivates new research in adaptive scaffolding for LLM-based educational tools."
+    },
+    {
+      "page": 2,
+      "text": "In a between-subjects, think-aloud study (n=24), we compare grounded abstraction matching to an ungrounded alternative based on previously established query framing principles.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The between-subjects think-aloud study design is a rigorous empirical methodology for evaluating educational interventions. PhD students in CS education or HCI could replicate or extend this design to study LLM scaffolding in classroom programming or requirements engineering contexts.",
+      "importance": 8,
+      "rect": {
+        "x1": 119.24659729003906,
+        "y1": 431.0892333984375,
+        "x2": 295.0282897949219,
+        "y2": 440.033203125
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) employed 'a between-subjects, think-aloud study (n=24)' to compare scaffolding approaches for LLM-based programming, offering a replicable empirical methodology that CS education researchers could adapt to study LLM tools in programming or requirements engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "Programming languages are an extremely powerful form of user interface. They also happen to be extremely difficult to learn, especially for non-expert end-user programmers who lack training in computing.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing of programming language learnability directly connects to CS education research on barriers to entry for novice programmers. It motivates LLM-based tools as an accessibility intervention and highlights the population that educational scaffolding must serve.",
+      "importance": 7,
+      "rect": {
+        "x1": 317.9549865722656,
+        "y1": 415.6194152832031,
+        "x2": 558.3687744140625,
+        "y2": 424.675048828125
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) ground their work in the observation that programming languages 'happen to be extremely difficult to learn, especially for non-expert end-user programmers who lack training in computing,' motivating LLM-based accessibility tools and the need for educational scaffolding research."
+    },
+    {
+      "page": 2,
+      "text": "Natural language is already known to the user, and ostensibly requires little conscious investment of effort or learning. This prospect can be realized through large language models: deep neural networks using the transformer architecture, trained on large corpora, fine-tuned to generate code from natural language.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage articulates the promise of LLMs as a low-barrier programming interface, which is foundational to research on AI-assisted CS education and end-user programming accessibility. It contextualizes LLMs as pedagogical tools, not merely development tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 455.08599853515625,
+        "y1": 459.4554443359375,
+        "x2": 558.4328002929688,
+        "y2": 468.5110778808594
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) argue that natural language 'requires little conscious investment of effort or learning' and can be mapped to code via LLMs, framing LLM-based programming as an accessibility and educational opportunity relevant to CS education researchers studying AI-assisted learning environments."
+    },
+    {
+      "page": 2,
+      "text": "We examine this challenge in the specific context of data analysis in spreadsheets, in a system that maps the user's natural language query to Python code using the Codex generator, executes the code, and shows the result.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The spreadsheet-to-Python code generation context is a concrete instantiation of end-user programming with LLMs. This setting is directly relevant to research on end-user programming accessibility and could inspire similar tool designs in CS education for teaching data analysis or programming fundamentals.",
+      "importance": 7,
+      "rect": {
+        "x1": 143.03240966796875,
+        "y1": 365.3150329589844,
+        "x2": 294.0429992675781,
+        "y2": 374.2859191894531
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) studied 'a system that maps the user's natural language query to Python code using the Codex generator, executes the code, and shows the result' in a spreadsheet context — a concrete end-user programming setting with direct implications for LLM-assisted CS education tool design."
+    },
+    {
+      "page": 3,
+      "text": "The user observes this grounded utterance (which influences",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Though truncated in the provided text, this passage introduces the observational learning loop at the core of grounded abstraction matching — a mechanism directly relevant to how worked examples and metacognitive feedback operate in adaptive learning systems for STEM education.",
+      "importance": 6,
+      "rect": {
+        "x1": 67.7688980102539,
+        "y1": 518.0374145507812,
+        "x2": 294.0432434082031,
+        "y2": 527.093017578125
+      },
+      "snippet_for_email": "Liu et al. (CHI '23) describe a user interaction loop in which 'the user observes this grounded utterance,' creating an observational learning cycle that parallels worked-example and metacognitive scaffolding techniques studied in STEM educational technology research."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

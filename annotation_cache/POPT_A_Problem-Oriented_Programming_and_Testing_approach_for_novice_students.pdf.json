@@ -1,0 +1,209 @@
+{
+  "filename": "POPT_A_Problem-Oriented_Programming_and_Testing_approach_for_novice_students.pdf",
+  "title": "POPT: A Problem-Oriented Programming and",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "On average 60.74% of the full test suite passed when executed against POPT first submission, while only on average 22.60% of the full test suite passed when executed against non-POPT first submissions.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This quantitative result demonstrates a significant improvement in code quality from integrating testing into early programming education, providing strong empirical evidence for the effectiveness of the POPT methodology relevant to software testing education research.",
+      "importance": 10,
+      "rect": {
+        "x1": 78.8508529663086,
+        "y1": 164.0716094970703,
+        "x2": 298.3040466308594,
+        "y2": 174.96449279785156
+      },
+      "snippet_for_email": "In their ICSE 2013 study, Lustosa Neto et al. found that 'on average 60.74% of the full test suite passed when executed against POPT first submission, while only on average 22.60% passed against non-POPT first submissions' — a compelling empirical result for researchers studying software testing education."
+    },
+    {
+      "page": 1,
+      "text": "POPT main goal is to improve the traditional method of teaching introductory programming that concentrates mainly on implementation and neglects testing. According to POPT, students' skills must be developed by dealing with ill-defined problems, from which students are stimulated to develop test cases in a table-like manner in order to enlighten the problems' requirements",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This directly connects software testing education with requirements elicitation pedagogy — two of the core research interests. The use of ill-defined problems as a teaching scaffold bridges RE pedagogy and CS1 education in a novel way.",
+      "importance": 9,
+      "rect": {
+        "x1": 142.70510864257812,
+        "y1": 289.2469482421875,
+        "x2": 168.92361450195312,
+        "y2": 299.0771179199219
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) describe how 'students' skills must be developed by dealing with ill-defined problems, from which students are stimulated to develop test cases in a table-like manner in order to enlighten the problems' requirements.' This intersection of testing and requirements pedagogy may align closely with your research agenda."
+    },
+    {
+      "page": 1,
+      "text": "studies have also pinpointed that students have difficulties in dealing with ill-defined problems and requirements specification. Some of these difficulties include: identifying and eliminating ambiguities in software specifications; and formulating questions to clarify requirements.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage explicitly identifies a research gap at the intersection of requirements engineering pedagogy and introductory programming education, motivating novel instructional approaches and PhD-level investigations into RE skill development for novice programmers.",
+      "importance": 9,
+      "rect": {
+        "x1": 115.86859893798828,
+        "y1": 676.9515380859375,
+        "x2": 145.74876403808594,
+        "y2": 687.8444213867188
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) highlight that 'students have difficulties in dealing with ill-defined problems and requirements specification,' including 'identifying and eliminating ambiguities' and 'formulating questions to clarify requirements' — framing an open research gap in RE pedagogy for novice programmers."
+    },
+    {
+      "page": 1,
+      "text": "This approach is supported by a tool called TestBoot, which brings the concepts of FIT Tables to enable novice students to define simple table-based input-output test cases without the need to learn the API of specific testing frameworks, or change the program structure to enable the use of assertions embedded in the code",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "TestBoot exemplifies an end-user programming and accessibility design principle — abstracting technical complexity to make testing accessible to novices. This is directly relevant to end-user programming research and educational technology tool design.",
+      "importance": 9,
+      "rect": {
+        "x1": 328.52099609375,
+        "y1": 456.3916015625,
+        "x2": 569.0549926757812,
+        "y2": 467.2844543457031
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) describe TestBoot as enabling 'novice students to define simple table-based input-output test cases without the need to learn the API of specific testing frameworks' — a notable example of accessibility-oriented educational tool design relevant to end-user programming research."
+    },
+    {
+      "page": 2,
+      "text": "POPT students spent more time to submit the first version when compared to non-POPT students. Non-POPT Students took on average 45.58 minutes (after receiving an ill-defined problem specification) to submit the first version while POPT students took on average 100.41 minutes to submit the first version.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The increased time-on-task before first submission suggests POPT fosters deeper metacognitive engagement and reflection — directly relevant to metacognitive scaffolding research in STEM education and programming pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 78.8508529663086,
+        "y1": 213.75160217285156,
+        "x2": 105.56379699707031,
+        "y2": 224.6444854736328
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) report that 'POPT students took on average 100.41 minutes to submit the first version' versus 45.58 minutes for non-POPT students, suggesting the approach promotes deeper problem reflection — a finding with clear implications for metacognitive scaffolding research."
+    },
+    {
+      "page": 2,
+      "text": "The number of versions submitted by non-POPT are on average twice the number of versions submitted by POPT students. Non-POPT students submitted on average 13.75 versions (standard deviation=5.52), while the POPT students submitted on average 7.08 versions (standard deviation=5.37).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Fewer iterative submissions with higher initial quality indicates that the POPT scaffolding approach reduces trial-and-error coding behavior, a key concern in adaptive learning and worked-example research in educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 78.8508529663086,
+        "y1": 317.9115905761719,
+        "x2": 298.3592834472656,
+        "y2": 328.804443359375
+      },
+      "snippet_for_email": "According to Lustosa Neto et al. (ICSE 2013), 'non-POPT students submitted on average 13.75 versions...while POPT students submitted on average 7.08 versions,' indicating that structured testing scaffolds significantly reduce trial-and-error programming — relevant to adaptive learning and scaffolding research."
+    },
+    {
+      "page": 1,
+      "text": "As such difficulties are likely to persist along the students' future professional activities, there is a need for teaching approaches aiming at improving such skills on students. Traditionally, programming courses focus on well-defined problem solving, learning of programming language syntax, and programming and do not enable the student to develop the skills needed",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage articulates a systemic curriculum gap — traditional CS1 courses fail to prepare students for real-world requirements ambiguity — directly motivating research into novel pedagogical approaches combining RE and testing education.",
+      "importance": 8,
+      "rect": {
+        "x1": 385.2977600097656,
+        "y1": 260.3116149902344,
+        "x2": 569.2112426757812,
+        "y2": 271.2044677734375
+      },
+      "snippet_for_email": "As Lustosa Neto et al. (ICSE 2013) argue, difficulties with ill-defined problems 'are likely to persist along the students' future professional activities,' yet 'programming courses focus on well-defined problem solving...and do not enable the student to develop the skills needed' — a gap your research could directly address."
+    },
+    {
+      "page": 1,
+      "text": "students are stimulated to develop test cases in a table-like manner. Such tests help the student to enlighten the problems' specifications as well as improve the quality of generated code.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The table-based test case approach functions as a concrete scaffolding mechanism that simultaneously supports requirements clarification and code quality — an intersection of cognitive scaffolding, RE pedagogy, and testing education that is highly novel.",
+      "importance": 8,
+      "rect": {
+        "x1": 453.239013671875,
+        "y1": 410.07159423828125,
+        "x2": 488.0627746582031,
+        "y2": 420.9644470214844
+      },
+      "snippet_for_email": "In POPT, Lustosa Neto et al. (ICSE 2013) describe how 'students are stimulated to develop test cases in a table-like manner' and that 'such tests help the student to enlighten the problems' specifications as well as improve the quality of generated code' — a dual-purpose scaffolding mechanism worth examining in your research."
+    },
+    {
+      "page": 1,
+      "text": "undergraduate curriculums often relegate testing topics more advanced and separated courses, leaving students perhaps to think that testing are either hard, less important, or optional.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a curricular sequencing problem in CS education that creates misconceptions about software testing — a motivating gap for researchers designing integrated testing curricula and studying student attitudes toward software quality.",
+      "importance": 7,
+      "rect": {
+        "x1": 239.4004364013672,
+        "y1": 630.87158203125,
+        "x2": 298.42962646484375,
+        "y2": 641.7644653320312
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) note that 'undergraduate curriculums often relegate testing topics [to] more advanced and separated courses, leaving students perhaps to think that testing are either hard, less important, or optional' — a systemic issue your research could help address through early integration of testing concepts."
+    },
+    {
+      "page": 2,
+      "text": "each POPT student implemented on average approximately 16 input-output test cases. Such information added to the facts that POPT students (i) submitted fewer versions than non-POPT, and (ii) spent more time to submit the first version, which achieved a higher external quality when compared to non-POPT, lead us to think that POPT stimulated",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The correlation between test case generation activity and code quality outcomes provides empirical grounding for the value of integrating testing into early programming education, supporting further research on scaffolded test-first approaches.",
+      "importance": 7,
+      "rect": {
+        "x1": 101.49232482910156,
+        "y1": 484.95159912109375,
+        "x2": 122.0795669555664,
+        "y2": 495.8444519042969
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) found that 'each POPT student implemented on average approximately 16 input-output test cases' and this correlated with fewer submissions and higher initial code quality — empirical evidence that structured test generation scaffolds meaningful learning in CS1 contexts."
+    },
+    {
+      "page": 2,
+      "text": "Considering the last submitted version, on average 78.04% of the full test suite passed when executed against POPT versions, while on average 82.45% of the full test suite passed when executed against non-POPT versions. The medians for such metric were 92.31% for POPT and 94.23% for non-POPT.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The convergence of final quality scores between POPT and non-POPT groups suggests the approach primarily improves early-stage problem understanding rather than final output quality, an important nuance for researchers designing scaffolded learning interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 78.8508529663086,
+        "y1": 389.4316101074219,
+        "x2": 129.623291015625,
+        "y2": 400.324462890625
+      },
+      "snippet_for_email": "Notably, Lustosa Neto et al. (ICSE 2013) found that by final submission, POPT (78.04%) and non-POPT (82.45%) groups showed similar test pass rates, suggesting POPT's advantage lies in improved early problem comprehension rather than final code quality — a distinction important for scaffolding research design."
+    },
+    {
+      "page": 1,
+      "text": "There is a growing interest of the Computer Science education community for including testing concepts on introductory programming courses. However, teaching software testing skills for first year students in Computer Science courses can be particularly challenging.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This opening framing directly situates the paper within the software testing education research community and signals its relevance to researchers working at the intersection of CS education and software engineering pedagogy.",
+      "importance": 6,
+      "rect": {
+        "x1": 94.40847778320312,
+        "y1": 237.40695190429688,
+        "x2": 298.16009521484375,
+        "y2": 247.2371063232422
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) open by noting 'there is a growing interest of the Computer Science education community for including testing concepts on introductory programming courses' while acknowledging that 'teaching software testing skills for first year students...can be particularly challenging' — framing the ongoing research opportunity your work could advance."
+    },
+    {
+      "page": 1,
+      "text": "we compared POPT against a Blind Testing approach often used for grading students exercises in programming courses. This study was conducted in an Introductory Programming (IP) course of the Computer Science program of the Federal University of Rio Grande do Norte, Brazil, during the first Semester of 2012.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The controlled comparison design — POPT vs. Blind Testing — provides a replicable empirical methodology for CS education researchers seeking to evaluate novel pedagogical approaches in introductory programming, applicable to future LLM-assisted or adaptive learning studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 555.02392578125,
+        "y1": 548.7915649414062,
+        "x2": 569.0459594726562,
+        "y2": 559.6844482421875
+      },
+      "snippet_for_email": "Lustosa Neto et al. (ICSE 2013) employed a controlled study design comparing 'POPT against a Blind Testing approach often used for grading students exercises in programming courses' — a methodological template that could inform your own experimental designs in CS education research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

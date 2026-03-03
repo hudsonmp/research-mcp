@@ -1,0 +1,164 @@
+{
+  "filename": "Exploratory_testing_a_multiple_case_study.pdf",
+  "title": "Exploratory Testing: A Multiple Case Study",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "The biggest shortcoming of ET was managing test coverage. Further quantitative research on the efficiency and effectiveness of ET is needed.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap is directly actionable for PhD researchers in CS education and software engineering—specifically, how to scaffold coverage tracking in ET for novice testers or in educational contexts using adaptive tools or AI assistance.",
+      "importance": 9,
+      "rect": {
+        "x1": 279.5201721191406,
+        "y1": 376.55584716796875,
+        "x2": 297.06817626953125,
+        "y2": 387.6479797363281
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) identify that 'the biggest shortcoming of ET was managing test coverage' and call for 'further quantitative research on the efficiency and effectiveness of ET,' representing an open PhD-level research opportunity in testing education."
+    },
+    {
+      "page": 1,
+      "text": "To help focus ET efforts and help control test coverage, we must study planning, controlling and tracking ET.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This future work direction maps onto scaffolding and adaptive learning research—designing tools or frameworks that help novice testers (or students) plan, monitor, and adjust their exploratory testing strategies is a clear educational technology opportunity.",
+      "importance": 9,
+      "rect": {
+        "x1": 262.4661865234375,
+        "y1": 411.6659240722656,
+        "x2": 296.9951171875,
+        "y2": 422.758056640625
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) conclude that 'to help focus ET efforts and help control test coverage, we must study planning, controlling and tracking ET'—an agenda well-suited to scaffolding-based educational technology interventions and LLM-assisted testing tools."
+    },
+    {
+      "page": 1,
+      "text": "The main reasons for using ET in the companies were the difficulties in designing test cases for complicated functionality and the need for testing from the end user's viewpoint.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is relevant to both end-user programming research and requirements engineering pedagogy, as it highlights the challenge of specifying test cases for complex systems and the importance of user-centered perspectives in quality assurance.",
+      "importance": 8,
+      "rect": {
+        "x1": 205.80703735351562,
+        "y1": 294.63232421875,
+        "x2": 296.9469299316406,
+        "y2": 305.7244567871094
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) found that 'the main reasons for using ET in the companies were the difficulties in designing test cases for complicated functionality and the need for testing from the end user's viewpoint,' pointing to a gap in formal specification-driven testing approaches."
+    },
+    {
+      "page": 1,
+      "text": "Many benefits of ET have been proposed, such as effectiveness, efficiency, the ability to utilize testers' creativity, and enabling rapid feedback, but there is lack of scientific evidence of these benefits.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The absence of empirical evidence for ET's benefits is a clear research gap for CS education researchers seeking to evaluate ET as a teaching methodology or compare it against scripted testing in educational studies.",
+      "importance": 8,
+      "rect": {
+        "x1": 404.20123291015625,
+        "y1": 222.12918090820312,
+        "x2": 542.5304565429688,
+        "y2": 233.22132873535156
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) note that 'there is lack of scientific evidence' for ET's proposed benefits including 'effectiveness, efficiency...creativity, and enabling rapid feedback,' creating a strong empirical research opportunity for CS education and software engineering educators."
+    },
+    {
+      "page": 2,
+      "text": "Formal testing training of the interviewees: None",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The fact that all practitioners had no formal testing training yet successfully applied ET underscores a critical gap in software testing education and raises questions about how ET could be formally taught, scaffolded, or supported with AI tools for students.",
+      "importance": 8,
+      "rect": {
+        "x1": 77.4000015258789,
+        "y1": 280.760986328125,
+        "x2": 193.44606018066406,
+        "y2": 290.7239990234375
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) reveal that all practitioner interviewees had 'formal testing training: None,' despite successfully applying ET—highlighting a significant gap in software testing education and the potential value of structured pedagogical interventions."
+    },
+    {
+      "page": 1,
+      "text": "Exploratory testing is simultaneous learning, test design, and test execution.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This core definition directly connects to software testing education, as it frames ET as an inherently pedagogical activity combining learning with practice—relevant to how testing could be taught or scaffolded in CS education contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 76.46491241455078,
+        "y1": 530.9656372070312,
+        "x2": 126.88153839111328,
+        "y2": 542.0577392578125
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) define exploratory testing as 'simultaneous learning, test design, and test execution,' framing it as an inherently learning-centered practice with strong implications for software testing education curricula."
+    },
+    {
+      "page": 1,
+      "text": "The perceived benefits of ET include the versatility of testing and the ability to quickly form an overall picture of system quality.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Rapid system-level comprehension is a metacognitive skill relevant to CS education research; this finding suggests ET may foster holistic quality reasoning, an outcome of interest for educational technology and STEM metacognitive scaffolding research.",
+      "importance": 7,
+      "rect": {
+        "x1": 279.3858947753906,
+        "y1": 329.7424011230469,
+        "x2": 296.9570007324219,
+        "y2": 340.83453369140625
+      },
+      "snippet_for_email": "According to Itkonen & Rautiainen (2005), 'the perceived benefits of ET include the versatility of testing and the ability to quickly form an overall picture of system quality,' suggesting ET cultivates system-level metacognitive awareness valuable in educational settings."
+    },
+    {
+      "page": 1,
+      "text": "ET is not a replacement for existing test-case based approaches, but a complementary testing approach suitable for certain situations which are not known due to lack of research.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifying when ET is most appropriate is an open research question directly relevant to curriculum design in software testing education—course designers need evidence to determine which contexts to assign ET versus scripted testing activities.",
+      "importance": 7,
+      "rect": {
+        "x1": 72.0,
+        "y1": 671.4059448242188,
+        "x2": 86.7534408569336,
+        "y2": 682.498046875
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) note that ET is 'a complementary testing approach suitable for certain situations which are not known due to lack of research,' a gap directly relevant to designing evidence-based software testing curricula and educational interventions."
+    },
+    {
+      "page": 1,
+      "text": "ET is not a single testing technique or strategy; it is rather an approach to testing where test design is performed as part of test execution instead of having a test design phase before execution.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This distinction between scripted and unscripted testing is pedagogically significant for software testing education, highlighting how ET mirrors constructivist learning approaches where doing and learning are intertwined.",
+      "importance": 6,
+      "rect": {
+        "x1": 149.49267578125,
+        "y1": 566.0757446289062,
+        "x2": 297.0010986328125,
+        "y2": 577.1678466796875
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) clarify that exploratory testing 'is rather an approach to testing where test design is performed as part of test execution,' a distinction with direct implications for how testing courses structure student activities."
+    },
+    {
+      "page": 2,
+      "text": "We performed seven semi-structured thematic interviews lasting 40-70 minutes with persons that were performing exploratory testing in the case companies.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The qualitative case study methodology using semi-structured interviews is a model approach for PhD researchers studying practitioner perspectives in software testing education or requirements engineering practice, and can be replicated in educational settings.",
+      "importance": 5,
+      "rect": {
+        "x1": 329.7644348144531,
+        "y1": 386.59552001953125,
+        "x2": 346.2513427734375,
+        "y2": 397.6876525878906
+      },
+      "snippet_for_email": "Itkonen & Rautiainen (2005) employed 'seven semi-structured thematic interviews lasting 40-70 minutes' across three companies, providing a replicable qualitative methodology for studying practitioner testing behaviors applicable to CS education research contexts."
+    }
+  ],
+  "total_annotations": 10,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

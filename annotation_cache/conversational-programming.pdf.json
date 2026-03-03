@@ -1,0 +1,209 @@
+{
+  "filename": "conversational-programming.pdf",
+  "title": "Mismatch of Expectations: How Modern Learning Resources Fail",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Conversational programmers represent a class of learners who are not required to write any code, yet try to learn programming to improve their participation in technical conversations.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This defines a novel learner population highly relevant to end-user programming and accessibility research, challenging assumptions embedded in most CS education tools and LLM-based coding assistants about who learners are and what they need.",
+      "importance": 9,
+      "rect": {
+        "x1": 50.599998474121094,
+        "y1": 149.98599243164062,
+        "x2": 166.89199829101562,
+        "y2": 165.41799926757812
+      },
+      "snippet_for_email": "According to Wang et al. (CHI 2018), 'Conversational programmers represent a class of learners who are not required to write any code, yet try to learn programming to improve their participation in technical conversations.' This suggests a significant underserved population whose needs differ fundamentally from those targeted by current CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "modern learning resources usually failed these learners in their pursuits of improving their technical conversations. Our findings point to design opportunities in HCI to invent learner-centered approaches that address the needs of conversational programmers and help them establish common ground in technical conversations.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This directly identifies a gap in educational technology design — existing scaffolding, worked examples, and adaptive learning systems are not designed for non-coding learners, creating a clear PhD research opportunity in learner-centered educational technology.",
+      "importance": 9,
+      "rect": {
+        "x1": 225.9320068359375,
+        "y1": 135.58599853515625,
+        "x2": 350.28802490234375,
+        "y2": 151.01800537109375
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) conclude that 'modern learning resources usually failed these learners,' pointing to 'design opportunities in HCI to invent learner-centered approaches.' This gap is directly relevant to research on adaptive and scaffolded CS education tools."
+    },
+    {
+      "page": 3,
+      "text": "most conversational programmers often do not know where to even begin the learning process and typically seek recommendations from other programmers or rely on popular web search results. This leads them to invest in formal and informal learning strategies that are typically designed for professional or end-user programmers and heavily focus on syntax and logic issues in code.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding exposes a metacognitive scaffolding gap — learners lack strategies to orient themselves, which is directly relevant to research on metacognitive support in STEM education and how LLMs might serve as adaptive entry points for diverse learners.",
+      "importance": 8,
+      "rect": {
+        "x1": 276.12786865234375,
+        "y1": 237.86581420898438,
+        "x2": 297.57177734375,
+        "y2": 248.89154052734375
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) found that 'most conversational programmers often do not know where to even begin the learning process,' relying on resources 'that heavily focus on syntax and logic issues in code.' This suggests a clear role for metacognitive scaffolding and LLM-based guidance tools in CS education."
+    },
+    {
+      "page": 2,
+      "text": "there is a unique class of learners who are motivated to learn programming, but never actually need to write code. These learners are termed as conversational programmers as they seek to acquire programming skills only to engage more effectively in technical conversations or to improve their job marketability (e.g., in marketing, sales, UI design, or management).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This population is directly relevant to end-user programming and accessibility research, as it extends the definition of programming literacy beyond artifact creation and challenges how requirements engineering education could be reframed for non-technical stakeholders.",
+      "importance": 8,
+      "rect": {
+        "x1": 358.5128479003906,
+        "y1": 394.73553466796875,
+        "x2": 519.6757202148438,
+        "y2": 405.7612609863281
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) identify 'a unique class of learners who are motivated to learn programming, but never actually need to write code,' motivated by technical conversation and job marketability. This framing is highly relevant to accessibility in CS education and requirements engineering pedagogy involving non-technical stakeholders."
+    },
+    {
+      "page": 2,
+      "text": "how do conversational programmers actually approach learning programming when their goal is not to write code? To what extent are their learning approaches similar or different from other non-traditional learners, such as end-user programmers? And, do conversational programmers even find it useful to learn programming to improve their technical conversations?",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "These open research questions directly motivate PhD research on goal-misaligned learners, and connect to how LLMs and adaptive systems might better serve learners whose goals are conversational or managerial rather than code-production oriented.",
+      "importance": 8,
+      "rect": {
+        "x1": 423.31005859375,
+        "y1": 532.7554321289062,
+        "x2": 513.8681640625,
+        "y2": 543.7811889648438
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) explicitly ask 'how do conversational programmers actually approach learning programming when their goal is not to write code?' and 'do conversational programmers even find it useful to learn programming?' These unanswered questions represent concrete PhD research opportunities in CS education and HCI."
+    },
+    {
+      "page": 2,
+      "text": "most of what we know about the programming learning process and the challenges that learners face is based on studies of students in the classroom or professionals in industry. Only recently have we started seeing studies into informal learning processes among non-traditional populations, such as designers, high school teachers, and older adults.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This highlights a systemic gap in CS education research methodology — over-reliance on traditional student populations — which is a compelling motivation for PhD research expanding to informal, non-traditional, and end-user programming contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 375.9029235839844,
+        "y1": 252.77560424804688,
+        "x2": 560.511474609375,
+        "y2": 263.80133056640625
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) note that 'most of what we know about the programming learning process...is based on studies of students in the classroom or professionals in industry,' with informal learner populations remaining understudied. This gap motivates new empirical and design research in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Given this increased diversity in learning needs and the backgrounds and skills of programming learners, there have been increased calls to better understand the goals of such diverse learners and their interaction with modern learning resources.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This call for learner-goal-centered research aligns directly with requirements elicitation pedagogy — understanding what learners actually need before designing educational interventions — and supports adaptive, goal-driven educational technology research.",
+      "importance": 7,
+      "rect": {
+        "x1": 391.0300598144531,
+        "y1": 321.77557373046875,
+        "x2": 560.5492553710938,
+        "y2": 332.8013000488281
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) highlight 'increased calls to better understand the goals of such diverse learners and their interaction with modern learning resources.' This framing parallels requirements elicitation principles and motivates goal-driven design of CS education technologies."
+    },
+    {
+      "page": 2,
+      "text": "inspired by the idea of learner-centered design, we investigate the learning needs and strategies of conversational programmers. We took a qualitative approach for this investigation and recruited a broad range of people representing different professions in local companies and educational and non-profit institutions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The learner-centered design framework combined with qualitative interview methodology offers a replicable approach for CS education researchers studying novel populations, and is directly applicable to requirements engineering pedagogy research with non-technical stakeholders.",
+      "importance": 7,
+      "rect": {
+        "x1": 372.0882568359375,
+        "y1": 617.2654418945312,
+        "x2": 529.31689453125,
+        "y2": 628.2911987304688
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) employ 'learner-centered design' as a framework alongside qualitative interviews across diverse professional contexts. This methodology offers a strong model for CS education researchers studying underrepresented learner populations, including in requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "A large focus of these projects has been on improving learners' understanding of programming syntax and logic and facilitating interaction with feature-rich programming environments as these are known to present key challenges for new learners.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies that current CS education tools — and by extension LLM-based coding assistants — are overwhelmingly syntax-focused, missing the higher-level conceptual and communicative needs of non-coding learners such as those in management or requirements roles.",
+      "importance": 7,
+      "rect": {
+        "x1": 435.31005859375,
+        "y1": 189.26553344726562,
+        "x2": 560.5869750976562,
+        "y2": 200.291259765625
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) observe that existing tools focus on 'improving learners' understanding of programming syntax and logic,' neglecting higher-level conceptual needs. This finding is directly relevant to researchers designing LLM-based or scaffolded CS education systems that go beyond syntax instruction."
+    },
+    {
+      "page": 3,
+      "text": "Our key findings illustrate a variety of challenges and misunderstandings that conversational programmers can encounter in technical conversations and that can eventually motivate them to explore programming.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The link between communication breakdown and motivation to learn programming is relevant to requirements engineering education — non-technical stakeholders who misunderstand developer conversations may represent a target population for RE pedagogy interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.99993896484375,
+        "y1": 203.30575561523438,
+        "x2": 287.01416015625,
+        "y2": 214.33148193359375
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) find that 'challenges and misunderstandings in technical conversations...motivate [conversational programmers] to explore programming.' This dynamic is highly relevant to requirements engineering pedagogy, where bridging technical-nontechnical communication is a core educational goal."
+    },
+    {
+      "page": 2,
+      "text": "Considerable research efforts have been devoted to human-computer interaction (HCI) and computing education research towards lowering the barriers to learning programming. Many of these efforts have contributed innovative tools and approaches to support the programming needs of a variety of learners, such as computer science (CS) students, end-user programmers and professional programmers.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This situates the paper within the broader CS education and educational technology landscape, confirming its relevance to researchers studying novel methodologies, scaffolding, and LLM-based tools for diverse programming learners.",
+      "importance": 6,
+      "rect": {
+        "x1": 54.00001525878906,
+        "y1": 517.87548828125,
+        "x2": 217.88189697265625,
+        "y2": 528.9012451171875
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) survey efforts to lower programming barriers for 'CS students, end-user programmers and professional programmers,' then demonstrate these efforts miss an entire learner class — a framing useful for motivating new research in AI-assisted CS education."
+    },
+    {
+      "page": 3,
+      "text": "We carried out 23 interviews (14 female) with a diverse set of participants who did not have a formal degree in CS, did not work in an engineering role, and were not required to write code on the job, but had tried to learn programming.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The deliberate exclusion of formal CS backgrounds and engineering roles makes this sample uniquely relevant to end-user programming and accessibility research, and the participant diversity strengthens generalizability of findings for educational technology design.",
+      "importance": 6,
+      "rect": {
+        "x1": 142.8232879638672,
+        "y1": 61.325592041015625,
+        "x2": 229.4254608154297,
+        "y2": 72.35131072998047
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) conducted '23 interviews with a diverse set of participants who did not have a formal degree in CS...but had tried to learn programming.' This sampling strategy is a useful methodological model for researchers studying non-traditional learners in CS education contexts."
+    },
+    {
+      "page": 3,
+      "text": "Our interviews focused on uncovering the kinds of challenges these conversational programmers faced in technical conversations and how and why they made use of different approaches and modern resources for learning programming.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The interview focus on resource selection rationale and perceived utility offers a methodological template for studying how learners interact with LLM-based tutoring tools, coding assistants, or requirements specification aids in informal learning contexts.",
+      "importance": 6,
+      "rect": {
+        "x1": 148.33998107910156,
+        "y1": 107.30563354492188,
+        "x2": 233.5975799560547,
+        "y2": 118.33135223388672
+      },
+      "snippet_for_email": "Wang et al. (CHI 2018) designed interviews to uncover 'how and why they made use of different approaches and modern resources for learning programming.' This resource-evaluation methodology translates well to studying learner adoption of AI/LLM-based educational tools."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 5,
+    "FUTURE_WORK": 0
+  }
+}

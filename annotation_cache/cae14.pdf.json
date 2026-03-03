@@ -1,0 +1,194 @@
+{
+  "filename": "cae14.pdf",
+  "title": "Instruction",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "the value of the instructor-led classwide discussion was evident in increased student performance over peer-discussion alone (raw gains of 22% compared to 14%). Moreover, the instructor-led discussion was highly valuable for all groups of students (weak, average, and strong) and was of particular value for weak students.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This quantifies the added value of expert instructor intervention beyond peer discussion alone, directly informing scaffolding design in CS education tools — including AI tutors that must decide when and how to intervene. The differential benefit for weak students is especially relevant to adaptive learning research.",
+      "importance": 9,
+      "rect": {
+        "x1": 438.3667297363281,
+        "y1": 465.7447814941406,
+        "x2": 499.4100036621094,
+        "y2": 477.6999816894531
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) found that 'the value of the instructor-led classwide discussion was evident in increased student performance over peer-discussion alone (raw gains of 22% compared to 14%),' with particular benefit for weaker students. This has direct implications for designing adaptive AI scaffolding that replicates expert intervention timing."
+    },
+    {
+      "page": 1,
+      "text": "the largest gains were associated with more challenging PI questions, further suggesting that instructor expertise was valuable when students struggled.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding supports the design of difficulty-adaptive scaffolding systems, including LLM-based tutors that should escalate support on harder problems. It is directly relevant to research on adaptive learning and metacognitive scaffolding in STEM education.",
+      "importance": 8,
+      "rect": {
+        "x1": 229.67674255371094,
+        "y1": 537.9747924804688,
+        "x2": 435.0193176269531,
+        "y2": 549.9299926757812
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) demonstrated that 'the largest gains were associated with more challenging PI questions, further suggesting that instructor expertise was valuable when students struggled.' This supports adaptive scaffolding designs where AI/LLM intervention intensity scales with problem difficulty."
+    },
+    {
+      "page": 2,
+      "text": "measuring gains solely from peer discussion may underestimate the total learning conferred through a PI ConcepTest. Each PI cycle concludes with the instructor providing the correct answer and engaging in a classwide discussion meant to provide students with knowledge uniquely held by a subject matter expert",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a methodological gap in evaluating peer-based learning that equally applies to AI-mediated education research — isolating the contribution of expert (or LLM) explanation versus peer interaction is an open problem for CS education researchers studying LLM tutoring systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 312.7294616699219,
+        "y1": 611.4317626953125,
+        "x2": 416.7833251953125,
+        "y2": 623.386962890625
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) note that 'measuring gains solely from peer discussion may underestimate the total learning conferred,' as instructor expertise uniquely supports concept integration. This gap is directly analogous to open questions about when LLM-generated explanations add value beyond student-to-student interaction."
+    },
+    {
+      "page": 2,
+      "text": "Is peer discussion helping students conceptually, or are students largely copying from neighbors? Recent work by Porter, Bailey-Lee, Simon & Zingaro (2011) used isomorphic questions to verify that students are indeed learning from the peer discussion.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This articulates the central validity threat in peer/collaborative learning research — distinguishing genuine learning from social copying — a problem that re-emerges acutely in AI-assisted education where distinguishing student understanding from LLM-generated answer copying is a live research concern.",
+      "importance": 8,
+      "rect": {
+        "x1": 170.22352600097656,
+        "y1": 524.7567749023438,
+        "x2": 499.4219665527344,
+        "y2": 536.7119750976562
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) ask critically, 'Is peer discussion helping students conceptually, or are students largely copying from neighbors?' This validity question is directly analogous to current open problems in LLM-assisted CS education, where distinguishing genuine learning from answer copying is an urgent research challenge."
+    },
+    {
+      "page": 1,
+      "text": "instructor intervention is particularly useful for low-performing students",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The differential benefit of expert intervention for low-performing students is a critical finding for accessibility and end-user programming research, suggesting that adaptive AI tutoring systems should prioritize higher-quality expert-level scaffolding for novice or struggling programmers.",
+      "importance": 8,
+      "rect": {
+        "x1": 273.4893798828125,
+        "y1": 146.23178100585938,
+        "x2": 409.8867492675781,
+        "y2": 163.44717407226562
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) provide evidence that 'instructor intervention is particularly useful for low-performing students,' a finding with direct implications for designing equitable AI tutoring systems that provide differentiated scaffolding to novice programmers and under-prepared CS students."
+    },
+    {
+      "page": 3,
+      "text": "illuminating each response choice, discussing why the concept is important at large, and aiding students in integrating this concept with other concepts in their construction of increasingly expert-like maps of core disciplinary areas.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This describes expert scaffolding behaviors — elaboration, relevance framing, and conceptual integration — that map directly onto design goals for LLM-based tutoring in programming and requirements engineering education, where expert schema-building is a known pedagogical target.",
+      "importance": 7,
+      "rect": {
+        "x1": 411.4795227050781,
+        "y1": 128.4096221923828,
+        "x2": 499.4219055175781,
+        "y2": 140.3648223876953
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) characterize instructor intervention as 'illuminating each response choice...and aiding students in integrating this concept with other concepts in their construction of increasingly expert-like maps.' This expert scaffolding behavior is a key benchmark for LLM tutoring system design in CS education."
+    },
+    {
+      "page": 1,
+      "text": "isomorphic questions were used to determine the value of a PI question from start to finish: solo vote, group discussion, group vote, and instructor-led classwide discussion.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The isomorphic question methodology — presenting structurally equivalent questions at different points — is a rigorous technique for isolating learning gains that could be adapted to study LLM-assisted debugging or code review exercises where isolating explanation effects is challenging.",
+      "importance": 7,
+      "rect": {
+        "x1": 183.01560974121094,
+        "y1": 436.853759765625,
+        "x2": 499.4100646972656,
+        "y2": 448.8089599609375
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) employed isomorphic questions 'to determine the value of a PI question from start to finish,' isolating gains at each instructional stage. This methodology is directly transferable to controlled studies of LLM-assisted programming instruction or requirements elicitation exercises."
+    },
+    {
+      "page": 1,
+      "text": "A first CS study that measures both peer learning and instructor-led learning. We compare these results with a similar study in biology (Smith, Wood, Krauter & Knight, 2011).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The cross-disciplinary comparison methodology (CS vs. biology) offers a replication and transfer framework useful for PhD researchers designing studies on novel pedagogical interventions across STEM disciplines, including software engineering education.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) present 'a first CS study that measures both peer learning and instructor-led learning,' comparing results with biology. This controlled cross-disciplinary methodology is a useful template for researchers studying scaffolded learning in software engineering or requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "PI in computer science has been found to improve final exam performance (Simon, Parris & Spacco, 2013), reduce failure rates (Porter, Lee & Simon, 2013b), and contribute to improved retention (Porter & Simon, 2013).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This synthesizes the empirical base for Peer Instruction in CS, providing a foundation for PhD researchers to situate new studies on active and technology-mediated learning interventions within an established evidence base.",
+      "importance": 6,
+      "rect": {
+        "x1": 146.20553588867188,
+        "y1": 394.74468994140625,
+        "x2": 368.18975830078125,
+        "y2": 406.69989013671875
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) summarize that 'PI in computer science has been found to improve final exam performance, reduce failure rates, and contribute to improved retention.' This established evidence base provides strong justification for extending PI-informed designs into LLM-assisted CS education research."
+    },
+    {
+      "page": 3,
+      "text": "We conducted a controlled experiment on a large introductory computer science (CS1) class in order to compare peer discussion alone versus peer discussion combined with instructor intervention.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The controlled experimental design comparing isolated vs. combined instructional conditions in a CS1 context is a methodological template directly applicable to PhD research comparing LLM-only versus LLM-plus-instructor hybrid interventions in introductory programming courses.",
+      "importance": 6,
+      "rect": {
+        "x1": 128.41299438476562,
+        "y1": 272.8685302734375,
+        "x2": 499.4545593261719,
+        "y2": 284.82373046875
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) employed 'a controlled experiment on a large introductory computer science (CS1) class to compare peer discussion alone versus peer discussion combined with instructor intervention.' This controlled design is a rigorous methodological template for studies evaluating hybrid human-AI instructional approaches."
+    },
+    {
+      "page": 3,
+      "text": "the CS research community is currently investigating many active and collaborative forms of teaching and learning. For example, the flipped classroom, pair programming, and lectures supported by visualizations have all been advanced as alternatives or complements to traditional lecture-based teaching.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This landscape of active learning approaches in CS education situates Peer Instruction among a family of pedagogical innovations, providing PhD researchers a comparative framework for positioning novel LLM-based or adaptive learning interventions relative to established methods.",
+      "importance": 5,
+      "rect": {
+        "x1": 483.1717224121094,
+        "y1": 560.7886352539062,
+        "x2": 499.4307861328125,
+        "y2": 572.7438354492188
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) contextualize their work within a CS education landscape where 'the flipped classroom, pair programming, and lectures supported by visualizations have all been advanced as alternatives or complements to traditional lecture.' This framing is useful for positioning new AI/LLM-based pedagogical research within the broader CS education literature."
+    },
+    {
+      "page": 4,
+      "text": "Clickers provide students a low-risk, 'fun' technology with which to commit to response choices and engage with the material...teachers can use the graphs to facilitate discussion, and students can use the graphs for purposes of formative feedback.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The dual role of clicker technology — enabling formative feedback for both instructors and students — parallels design goals for real-time LLM-assisted tools in programming education, where immediate, low-stakes feedback is a core feature of adaptive learning and metacognitive scaffolding systems.",
+      "importance": 5,
+      "rect": {
+        "x1": 285.94989013671875,
+        "y1": 301.7595520019531,
+        "x2": 385.68017578125,
+        "y2": 313.7147521972656
+      },
+      "snippet_for_email": "Zingaro & Porter (2014) note that classroom response technology enables students to engage in 'low-risk' commitment to answers while 'teachers can use the graphs to facilitate discussion, and students can use the graphs for purposes of formative feedback.' This dual-feedback dynamic is a key design principle for adaptive LLM-based CS education tools."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

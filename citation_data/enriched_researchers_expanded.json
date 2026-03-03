@@ -1,0 +1,1997 @@
+{
+  "total_researchers": 36,
+  "expansion_method": "semantic_plus_citation",
+  "expanded_at": "2026-02-18T13:05:03.783769",
+  "metadata": {
+    "original_count": 15,
+    "semantic_count": 21,
+    "merged_count": 36,
+    "final_count": 36
+  },
+  "researchers": [
+    {
+      "rank": 1,
+      "name": "Andrew Luxton-Reilly",
+      "score": 8,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "programming education research"
+      ],
+      "citation_count": 34,
+      "why_valuable": "Broad CS education expertise, strong methodological approaches",
+      "s2_enriched": true,
+      "s2_author_id": "1402104736",
+      "s2_h_index": 46,
+      "s2_citation_count": 8042,
+      "s2_paper_count": 185,
+      "s2_url": "https://www.semanticscholar.org/author/1402104736",
+      "phd_students": [
+        {
+          "name": "Burkhard C. W\u00fcnsche",
+          "s2_author_id": "2256514800",
+          "h_index": 5,
+          "citation_count": 78,
+          "paper_count": 19,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Designing Purposeful Computer Graphics Projects using the UN Sustainable Development Goals and Real-World Data",
+            "Exploring Student Difficulties in Ray Tracing through Drawing-Based Tasks",
+            "Evaluating the Use of 360-Degree Video in Education",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2256514800",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2243041721",
+          "h_index": 16,
+          "citation_count": 1214,
+          "paper_count": 47,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions",
+            "Desirable Characteristics for AI Teaching Assistants in Programming Education"
+          ],
+          "url": "https://www.semanticscholar.org/author/2243041721",
+          "confidence": "high"
+        },
+        {
+          "name": "Steffan Hooper",
+          "s2_author_id": "36127169",
+          "h_index": 4,
+          "citation_count": 69,
+          "paper_count": 17,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Designing Purposeful Computer Graphics Projects using the UN Sustainable Development Goals and Real-World Data",
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "Tracing Brilliance: Analysing Student Performance in Ray Tracing and Problem-Solving Capabilities and Approaches",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/36127169",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2281836880",
+          "h_index": 5,
+          "citation_count": 64,
+          "paper_count": 13,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Reactions to LLM-Generated Feedback on Explain in Plain English Problems",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/2281836880",
+          "confidence": "medium"
+        },
+        {
+          "name": "Stephen Macneil",
+          "s2_author_id": "2249761745",
+          "h_index": 11,
+          "citation_count": 876,
+          "paper_count": 28,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Reactions to LLM-Generated Feedback on Explain in Plain English Problems",
+            "Desirable Characteristics for AI Teaching Assistants in Programming Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249761745",
+          "confidence": "medium"
+        },
+        {
+          "name": "Tony Haoran Feng",
+          "s2_author_id": "2277455137",
+          "h_index": 4,
+          "citation_count": 49,
+          "paper_count": 7,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Difficulties in Ray Tracing through Drawing-Based Tasks",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2277455137",
+          "confidence": "medium"
+        },
+        {
+          "name": "Diana Kirk",
+          "s2_author_id": "2238143303",
+          "h_index": 2,
+          "citation_count": 24,
+          "paper_count": 7,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "CSM: A Code Style Model for Computing Educators",
+            "Distilling PEP 8 for Teaching Introductory Programming",
+            "On the comprehensibility of functional decomposition: An empirical study"
+          ],
+          "url": "https://www.semanticscholar.org/author/2238143303",
+          "confidence": "medium"
+        },
+        {
+          "name": "B. W\u00fcnsche",
+          "s2_author_id": "2175110180",
+          "h_index": 6,
+          "citation_count": 105,
+          "paper_count": 33,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Tracing Brilliance: Analysing Student Performance in Ray Tracing and Problem-Solving Capabilities and Approaches",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education"
+          ],
+          "url": "https://www.semanticscholar.org/author/2175110180",
+          "confidence": "medium"
+        },
+        {
+          "name": "J. Prather",
+          "s2_author_id": "144793710",
+          "h_index": 26,
+          "citation_count": 3642,
+          "paper_count": 64,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/144793710",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 9,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 103.0
+    },
+    {
+      "rank": 2,
+      "name": "James Prather",
+      "score": 9,
+      "institution": "Abilene Christian University",
+      "research_areas": [
+        "CS education",
+        "programming assessment",
+        "novice programmers"
+      ],
+      "citation_count": 41,
+      "why_valuable": "Work on assessing programming competence relevant to RE skill development",
+      "s2_enriched": true,
+      "s2_author_id": "144793710",
+      "s2_h_index": 26,
+      "s2_citation_count": 3642,
+      "s2_paper_count": 64,
+      "s2_url": "https://www.semanticscholar.org/author/144793710",
+      "phd_students": [
+        {
+          "name": "Brent N. Reeves",
+          "s2_author_id": "2249760807",
+          "h_index": 8,
+          "citation_count": 756,
+          "paper_count": 13,
+          "papers_with_advisor": 10,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Fostering Responsible AI Use Through Negative Expertise: A Contextualized Autocompletion Quiz",
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "How Instructors Incorporate Generative AI into Teaching Computing",
+            "``Backseat Gaming\" A Study of Co-Regulated Learning within a Collegiate Male Esports Community"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249760807",
+          "confidence": "high"
+        },
+        {
+          "name": "Stephen Macneil",
+          "s2_author_id": "2249761745",
+          "h_index": 11,
+          "citation_count": 876,
+          "paper_count": 28,
+          "papers_with_advisor": 9,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Probing the Unknown: Exploring Student Interactions with Probeable Problems at Scale in Introductory Programming",
+            "Seeing the Forest and the Trees: Solving Visual Graph and Tree Based Data Structure Problems using Large Multimodal Models",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "How Instructors Incorporate Generative AI into Teaching Computing"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249761745",
+          "confidence": "high"
+        },
+        {
+          "name": "Brett A. Becker",
+          "s2_author_id": "2249760349",
+          "h_index": 9,
+          "citation_count": 801,
+          "paper_count": 29,
+          "papers_with_advisor": 7,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Prompts First, Finally",
+            "Self-Regulation, Self-Efficacy, and Fear of Failure Interactions with How Novices Use LLMs to Solve Programming Problems",
+            "Explaining Code with a Purpose: An Integrated Approach for Developing Code Comprehension and Prompting Skills",
+            "Interactions with Prompt Problems: A New Way to Teach Programming with Large Language Models",
+            "Solving Proof Block Problems Using Large Language Models"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249760349",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2281836880",
+          "h_index": 5,
+          "citation_count": 64,
+          "paper_count": 13,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Probing the Unknown: Exploring Student Interactions with Probeable Problems at Scale in Introductory Programming",
+            "Seeing the Forest and the Trees: Solving Visual Graph and Tree Based Data Structure Problems using Large Multimodal Models",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "Prompts First, Finally"
+          ],
+          "url": "https://www.semanticscholar.org/author/2281836880",
+          "confidence": "high"
+        },
+        {
+          "name": "Natalie Kiesler",
+          "s2_author_id": "8449546",
+          "h_index": 11,
+          "citation_count": 624,
+          "paper_count": 30,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2023,
+            2023,
+            2024,
+            2024
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "How Instructors Incorporate Generative AI into Teaching Computing",
+            "Discussing the Changing Landscape of Generative AI in Computing Education",
+            "The Robots Are Here: Navigating the Generative AI Revolution in Computing Education",
+            "Transformed by Transformers: Navigating the AI Coding Revolution for Computing Education: An ITiCSE Working Group Conducted by Humans"
+          ],
+          "url": "https://www.semanticscholar.org/author/8449546",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 5,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 80.0
+    },
+    {
+      "rank": 3,
+      "name": "Paul Denny",
+      "score": 9,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "AI-assisted programming",
+        "code generation"
+      ],
+      "citation_count": 63,
+      "why_valuable": "Extensive work on AI code generation tools in education, directly relevant to RE pedagogy",
+      "s2_enriched": true,
+      "s2_author_id": "2381355363",
+      "s2_h_index": 2,
+      "s2_citation_count": 26,
+      "s2_paper_count": 6,
+      "s2_url": "https://www.semanticscholar.org/author/2381355363",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 66.0
+    },
+    {
+      "rank": 4,
+      "name": "Stephen H. Edwards",
+      "score": 6,
+      "institution": "Virginia Tech",
+      "research_areas": [
+        "Software testing education",
+        "educational technology"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Experience with educational tools for testing and debugging",
+      "s2_enriched": true,
+      "s2_author_id": "1781540",
+      "s2_h_index": 36,
+      "s2_citation_count": 4688,
+      "s2_paper_count": 178,
+      "s2_url": "https://www.semanticscholar.org/author/1781540",
+      "phd_students": [
+        {
+          "name": "Ayaan M. Kazerouni",
+          "s2_author_id": "35016385",
+          "h_index": 9,
+          "citation_count": 295,
+          "paper_count": 25,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2019,
+            2019,
+            2020,
+            2020,
+            2021
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Fast and accurate incremental feedback for students' software tests using selective mutation analysis",
+            "Exploring the Bug Investigation Techniques of Intermediate Student Programmers",
+            "ProgSnap2: A Flexible Format for Programming Process Data",
+            "Assessing Incremental Testing Practices and Their Impact on Project Outcomes",
+            "The Relationship Between Voluntary Practice of Short Programming Exercises and Exam Performance"
+          ],
+          "url": "https://www.semanticscholar.org/author/35016385",
+          "confidence": "high"
+        }
+      ],
+      "phd_student_count": 1,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 65.0
+    },
+    {
+      "rank": 5,
+      "name": "Axel van Lamsweerde",
+      "score": 7,
+      "institution": "Universit\u00e9 catholique de Louvain",
+      "research_areas": [
+        "Goal-oriented requirements engineering"
+      ],
+      "citation_count": 0,
+      "why_valuable": "Pioneer in requirements engineering, foundational work adaptable to education",
+      "s2_enriched": true,
+      "s2_author_id": "1711036",
+      "s2_h_index": 41,
+      "s2_citation_count": 14136,
+      "s2_paper_count": 97,
+      "s2_url": "https://www.semanticscholar.org/author/1711036",
+      "phd_students": [
+        {
+          "name": "Antoine Cailliau",
+          "s2_author_id": "3285870",
+          "h_index": 6,
+          "citation_count": 206,
+          "paper_count": 9,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2020
+          ],
+          "collaboration_span": 9,
+          "shared_paper_titles": [
+            "Adapting Requirements Models to Varying Environments",
+            "Runtime Monitoring and Resolution of Probabilistic Obstacles to System Goals",
+            "Handling knowledge uncertainty in risk-based requirements engineering",
+            "Integrating exception handling in goal models",
+            "Assessing requirements-related risks through probabilistic goals and obstacles"
+          ],
+          "url": "https://www.semanticscholar.org/author/3285870",
+          "confidence": "high"
+        },
+        {
+          "name": "Christophe Damas",
+          "s2_author_id": "50235972",
+          "h_index": 7,
+          "citation_count": 451,
+          "paper_count": 14,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2013,
+            2014,
+            2014,
+            2015
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Generating Process Models in Multi-View Environments",
+            "Process Execution and Enactment in Medical Environments",
+            "Analyzing Critical Decision-Based Processes",
+            "Transformation operators for easier engineering of medical process models"
+          ],
+          "url": "https://www.semanticscholar.org/author/50235972",
+          "confidence": "medium"
+        },
+        {
+          "name": "Bernard Lambeau",
+          "s2_author_id": "3119164",
+          "h_index": 7,
+          "citation_count": 452,
+          "paper_count": 16,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2013,
+            2014,
+            2014,
+            2015
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Generating Process Models in Multi-View Environments",
+            "Process Execution and Enactment in Medical Environments",
+            "Analyzing Critical Decision-Based Processes",
+            "Transformation operators for easier engineering of medical process models"
+          ],
+          "url": "https://www.semanticscholar.org/author/3119164",
+          "confidence": "medium"
+        },
+        {
+          "name": "Dalal Alrajeh",
+          "s2_author_id": "2085721",
+          "h_index": 15,
+          "citation_count": 619,
+          "paper_count": 59,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2012,
+            2016,
+            2020
+          ],
+          "collaboration_span": 9,
+          "shared_paper_titles": [
+            "Adapting Requirements Models to Varying Environments",
+            "Risk-Driven Revision of Requirements Models",
+            "Generating obstacle conditions for requirements completeness"
+          ],
+          "url": "https://www.semanticscholar.org/author/2085721",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 4,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 61.5
+    },
+    {
+      "rank": 6,
+      "name": "Tongshuang Wu",
+      "score": 10,
+      "institution": "Carnegie Mellon University",
+      "research_areas": [
+        "AI/LLM education",
+        "interactive systems"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Leading researcher on LLMs in education, highly cited in your corpus",
+      "s2_enriched": true,
+      "s2_author_id": "35232494",
+      "s2_h_index": 24,
+      "s2_citation_count": 4813,
+      "s2_paper_count": 40,
+      "s2_url": "https://www.semanticscholar.org/author/35232494",
+      "phd_students": [
+        {
+          "name": "Hua Shen",
+          "s2_author_id": "145028030",
+          "h_index": 12,
+          "citation_count": 723,
+          "paper_count": 36,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "ConvXAI : Delivering Heterogeneous AI Explanations via Conversations to Support Human-AI Scientific Writing",
+            "Parachute: Evaluating Interactive Human-LM Co-writing Systems",
+            "ConvXAI : Delivering Heterogeneous AI Explanations via Conversations to Support Human-AI Scientific Writing",
+            "ScatterShot: Interactive In-context Example Curation for Text Transformation",
+            "Are Shortest Rationales the Best Explanations for Human Understanding?"
+          ],
+          "url": "https://www.semanticscholar.org/author/145028030",
+          "confidence": "high"
+        },
+        {
+          "name": "Amanda Bertsch",
+          "s2_author_id": "2138301112",
+          "h_index": 9,
+          "citation_count": 696,
+          "paper_count": 19,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "Bridging the Gap: A Survey on Integrating (Human) Feedback for Natural Language Generation",
+            "LLMs as Workers in Human-Computational Algorithms? Replicating Crowdsourcing Pipelines with LLMs",
+            "Prompt2Model: Generating Deployable Models from Natural Language Instructions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2138301112",
+          "confidence": "medium"
+        },
+        {
+          "name": "Vijay Viswanathan",
+          "s2_author_id": "2061499362",
+          "h_index": 11,
+          "citation_count": 419,
+          "paper_count": 16,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "Large Language Models Enable Few-Shot Clustering",
+            "DataFinder: Scientific Dataset Recommendation from Natural Language Descriptions",
+            "Prompt2Model: Generating Deployable Models from Natural Language Instructions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2061499362",
+          "confidence": "medium"
+        },
+        {
+          "name": "Qianou Ma",
+          "s2_author_id": "2220010195",
+          "h_index": 8,
+          "citation_count": 257,
+          "paper_count": 16,
+          "papers_with_advisor": 1,
+          "collaboration_years": [
+            2023
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "Is AI the better programming partner? Human-Human Pair Programming vs. Human-AI pAIr Programming"
+          ],
+          "url": "https://www.semanticscholar.org/author/2220010195",
+          "confidence": "high",
+          "detection_method": "manual_verification",
+          "note": "Highly productive researcher at CMU, missed by 2-paper threshold"
+        }
+      ],
+      "phd_student_count": 4,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 47.0
+    },
+    {
+      "rank": 7,
+      "name": "Brett A. Becker",
+      "score": 9,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "CS education",
+        "code quality",
+        "automated feedback"
+      ],
+      "citation_count": 33,
+      "why_valuable": "Research on code quality and feedback systems applicable to requirement validation",
+      "s2_enriched": true,
+      "s2_author_id": "2249760349",
+      "s2_h_index": 9,
+      "s2_citation_count": 801,
+      "s2_paper_count": 29,
+      "s2_url": "https://www.semanticscholar.org/author/2249760349",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 46.5
+    },
+    {
+      "rank": 8,
+      "name": "Sami Sarsa",
+      "score": 8,
+      "institution": "University of Helsinki",
+      "research_areas": [
+        "CS education",
+        "LLM assistance in programming"
+      ],
+      "citation_count": 19,
+      "why_valuable": "Studies on LLM usage patterns in programming courses",
+      "s2_enriched": true,
+      "s2_author_id": "1571527353",
+      "s2_h_index": 17,
+      "s2_citation_count": 2020,
+      "s2_paper_count": 36,
+      "s2_url": "https://www.semanticscholar.org/author/1571527353",
+      "phd_students": [
+        {
+          "name": "Charles Koutcheme",
+          "s2_author_id": "2115139304",
+          "h_index": 8,
+          "citation_count": 327,
+          "paper_count": 21,
+          "papers_with_advisor": 7,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023,
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Evaluating Language Models for Generating and Judging Programming Feedback",
+            "Benchmarking Educational Program Repair",
+            "Open Source Language Models Can Provide Feedback: Evaluating LLMs' Ability to Help Students Using GPT-4-As-A-Judge",
+            "Evaluating Distance Measures for Program Repair",
+            "Automated Program Repair Using Generative Models for Code Infilling"
+          ],
+          "url": "https://www.semanticscholar.org/author/2115139304",
+          "confidence": "high"
+        },
+        {
+          "name": "Seth Bernstein",
+          "s2_author_id": "1578073039",
+          "h_index": 8,
+          "citation_count": 737,
+          "paper_count": 11,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/1578073039",
+          "confidence": "medium"
+        },
+        {
+          "name": "Joanne Kim",
+          "s2_author_id": "2190156435",
+          "h_index": 6,
+          "citation_count": 536,
+          "paper_count": 6,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/2190156435",
+          "confidence": "medium"
+        },
+        {
+          "name": "Andrew Tran",
+          "s2_author_id": "2077430978",
+          "h_index": 9,
+          "citation_count": 591,
+          "paper_count": 12,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/2077430978",
+          "confidence": "medium"
+        },
+        {
+          "name": "Nicola Dainese",
+          "s2_author_id": "2278655212",
+          "h_index": 4,
+          "citation_count": 84,
+          "paper_count": 5,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "Evaluating Language Models for Generating and Judging Programming Feedback",
+            "Benchmarking Educational Program Repair",
+            "Open Source Language Models Can Provide Feedback: Evaluating LLMs' Ability to Help Students Using GPT-4-As-A-Judge"
+          ],
+          "url": "https://www.semanticscholar.org/author/2278655212",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 5,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 44.5
+    },
+    {
+      "rank": 9,
+      "name": "Dastyni Loksa",
+      "score": 7,
+      "institution": "University of Washington",
+      "research_areas": [
+        "Self-regulated learning",
+        "problem-solving in programming"
+      ],
+      "citation_count": 16,
+      "why_valuable": "Cognitive frameworks for programming that could inform RE pedagogy",
+      "s2_enriched": true,
+      "s2_author_id": "2764978",
+      "s2_h_index": 14,
+      "s2_citation_count": 1249,
+      "s2_paper_count": 25,
+      "s2_url": "https://www.semanticscholar.org/author/2764978",
+      "phd_students": [
+        {
+          "name": "Zachary Albrecht",
+          "s2_author_id": "73772965",
+          "h_index": 4,
+          "citation_count": 227,
+          "paper_count": 5,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2019,
+            2019,
+            2019
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "BEST PAPER AT SIGCSE 2019 IN THE CS EDUCATION TRACK: First things first: providing metacognitive scaffolding for interpreting problem prompts",
+            "A Closer Look at Metacognitive Scaffolding: Solving Test Cases Before Programming",
+            "First Things First: Providing Metacognitive Scaffolding for Interpreting Problem Prompts"
+          ],
+          "url": "https://www.semanticscholar.org/author/73772965",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 1,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 37.0
+    },
+    {
+      "rank": 10,
+      "name": "Stephen MacNeil",
+      "score": 7,
+      "institution": "UNC Charlotte",
+      "research_areas": [
+        "AI-generated code explanations",
+        "CS education"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Research on using LLMs to generate diverse explanations",
+      "s2_enriched": true,
+      "s2_author_id": "1564555946",
+      "s2_h_index": 17,
+      "s2_citation_count": 1205,
+      "s2_paper_count": 41,
+      "s2_url": "https://www.semanticscholar.org/author/1564555946",
+      "phd_students": [
+        {
+          "name": "Ziheng Huang",
+          "s2_author_id": "2109596233",
+          "h_index": 8,
+          "citation_count": 410,
+          "paper_count": 15,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Memory Sandbox: Transparent and Interactive Memory Management for Conversational Agents",
+            "Prompt Middleware: Mapping Prompts for Large Language Models to UI Affordances",
+            "CausalMapper: Challenging designers to think in systems with Causal Maps and Large Language Model",
+            "DesignNet: a knowledge graph representation of the conceptual design space",
+            "Freeform Templates: Combining Freeform Curation with Structured Templates"
+          ],
+          "url": "https://www.semanticscholar.org/author/2109596233",
+          "confidence": "high"
+        },
+        {
+          "name": "Seth Bernstein",
+          "s2_author_id": "1578073039",
+          "h_index": 8,
+          "citation_count": 737,
+          "paper_count": 11,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2022,
+            2022,
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Prompt Middleware: Mapping Prompts for Large Language Models to UI Affordances",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book",
+            "Automatically Generating CS Learning Materials with Large Language Models"
+          ],
+          "url": "https://www.semanticscholar.org/author/1578073039",
+          "confidence": "high"
+        },
+        {
+          "name": "Andrew Tran",
+          "s2_author_id": "2077430978",
+          "h_index": 9,
+          "citation_count": 591,
+          "paper_count": 12,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2022,
+            2022,
+            2022,
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Prompt Middleware: Mapping Prompts for Large Language Models to UI Affordances",
+            "Using Large Language Models to Automatically Identify Programming Concepts in Code Snippets",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/2077430978",
+          "confidence": "high"
+        },
+        {
+          "name": "Joanne Kim",
+          "s2_author_id": "2190156435",
+          "h_index": 6,
+          "citation_count": 536,
+          "paper_count": 6,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2022,
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Prompt Middleware: Mapping Prompts for Large Language Models to UI Affordances",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book",
+            "Automatically Generating CS Learning Materials with Large Language Models"
+          ],
+          "url": "https://www.semanticscholar.org/author/2190156435",
+          "confidence": "high"
+        }
+      ],
+      "phd_student_count": 4,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 36.5
+    },
+    {
+      "rank": 11,
+      "name": "Eddie Antonio Santos",
+      "score": 7,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "Novice-AI interaction",
+        "programming education"
+      ],
+      "citation_count": 14,
+      "why_valuable": "Studies on how novices interact with AI tools like Copilot",
+      "s2_enriched": true,
+      "s2_author_id": "3406265",
+      "s2_h_index": 12,
+      "s2_citation_count": 1291,
+      "s2_paper_count": 23,
+      "s2_url": "https://www.semanticscholar.org/author/3406265",
+      "phd_students": [
+        {
+          "name": "James Finnie-Ansley",
+          "s2_author_id": "2123500845",
+          "h_index": 6,
+          "citation_count": 1482,
+          "paper_count": 8,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Computing Education in the Era of Generative AI",
+            "My AI Wants to Know if This Will Be on the Exam: Testing OpenAI\u2019s Codex on CS2 Programming Exercises",
+            "\u201cIt\u2019s Weird That it Knows What I Want\u201d: Usability and Interactions with Copilot for Novice Programmers",
+            "Programming Is Hard - Or at Least It Used to Be: Educational Opportunities and Challenges of AI Code Generation"
+          ],
+          "url": "https://www.semanticscholar.org/author/2123500845",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 1,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 32.0
+    },
+    {
+      "rank": 12,
+      "name": "Juho Leinonen",
+      "score": 8,
+      "institution": "University of Helsinki / Aalto",
+      "research_areas": [
+        "AI-assisted programming",
+        "educational technology"
+      ],
+      "citation_count": 29,
+      "why_valuable": "Research on how students use AI coding assistants",
+      "s2_enriched": true,
+      "s2_author_id": "2065579968",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 5,
+      "s2_url": "https://www.semanticscholar.org/author/2065579968",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 29.0
+    },
+    {
+      "rank": 13,
+      "name": "James Finnie-Ansley",
+      "score": 8,
+      "institution": "Victoria University of Wellington",
+      "research_areas": [
+        "Code generation with LLMs",
+        "programming education"
+      ],
+      "citation_count": 20,
+      "why_valuable": "Work on code generation directly applicable to requirement-to-code scenarios",
+      "s2_enriched": true,
+      "s2_author_id": "2333431520",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 1,
+      "s2_url": "https://www.semanticscholar.org/author/2333431520",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 20.0
+    },
+    {
+      "rank": 14,
+      "name": "Philip J. Guo",
+      "score": 8,
+      "institution": "UC San Diego",
+      "research_areas": [
+        "Educational technology",
+        "programming tools (Python Tutor)"
+      ],
+      "citation_count": 12,
+      "why_valuable": "Practical experience with large-scale educational tools, instructor adaptation to AI",
+      "s2_enriched": true,
+      "s2_author_id": "2286278678",
+      "s2_h_index": 2,
+      "s2_citation_count": 27,
+      "s2_paper_count": 3,
+      "s2_url": "https://www.semanticscholar.org/author/2286278678",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 15.0
+    },
+    {
+      "rank": 15,
+      "name": "Juha Sorva",
+      "score": 7,
+      "institution": "Aalto University",
+      "research_areas": [
+        "Cognitive aspects of programming",
+        "program complexity"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Theoretical foundations for understanding programming cognition",
+      "s2_enriched": true,
+      "s2_author_id": "2071660495",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 1,
+      "s2_url": "https://www.semanticscholar.org/author/2071660495",
+      "phd_students": [],
+      "phd_student_count": 0,
+      "source": "citation_mining",
+      "has_semantic_data": false,
+      "composite_score": 11.0
+    },
+    {
+      "name": "['Kelly Rivers']",
+      "semantic_score": 3.560134530067444,
+      "semantic_avg_similarity": 0.35601345300674436,
+      "semantic_paper_count": 10,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.31065988540649414,
+          "query": "automated feedback systems for programming assignments and c"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.31065988540649414,
+          "query": "automated feedback systems for programming assignments and c"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.4252541661262512,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.4252541661262512,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.38595473766326904,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.38595473766326904,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3551003336906433,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3551003336906433,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "hint-generation-important.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3030981421470642,
+          "query": "intelligent tutoring systems for software engineering"
+        },
+        {
+          "filename": "s40593-015-0070-z.pdf",
+          "title": "Data-Driven Hint Generation in Vast Solution Spaces: a Self-Improving Python Programming Tutor",
+          "similarity": 0.3030981421470642,
+          "query": "intelligent tutoring systems for software engineering"
+        }
+      ],
+      "composite_score": 7.120269060134888,
+      "rank": 16
+    },
+    {
+      "name": "['Justin Chow'",
+      "semantic_score": 2.915073812007904,
+      "semantic_avg_similarity": 0.364384226500988,
+      "semantic_paper_count": 8,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "composite_score": 5.830147624015808,
+      "rank": 17
+    },
+    {
+      "name": "'Carl Ka To'",
+      "semantic_score": 2.915073812007904,
+      "semantic_avg_similarity": 0.364384226500988,
+      "semantic_paper_count": 8,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "composite_score": 5.830147624015808,
+      "rank": 18
+    },
+    {
+      "name": "'David Weintrop'",
+      "semantic_score": 2.915073812007904,
+      "semantic_avg_similarity": 0.364384226500988,
+      "semantic_paper_count": 8,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "composite_score": 5.830147624015808,
+      "rank": 19
+    },
+    {
+      "name": "'Tovi Grossman']",
+      "semantic_score": 2.915073812007904,
+      "semantic_avg_similarity": 0.364384226500988,
+      "semantic_paper_count": 8,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31391042470932007,
+          "query": "problem-solving skills development in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.48037534952163696,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.4739154577255249,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.38518786430358887,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.33162128925323486,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31169962882995605,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.3043060302734375,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2302.07427v2.pdf",
+          "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+          "similarity": 0.31405776739120483,
+          "query": "interactive learning environments for computer science"
+        }
+      ],
+      "composite_score": 5.830147624015808,
+      "rank": 20
+    },
+    {
+      "name": "'Kenneth Koedinger'",
+      "semantic_score": 2.6490172147750854,
+      "semantic_avg_similarity": 0.37843103068215506,
+      "semantic_paper_count": 7,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "human-ai-pair-programming.pdf",
+          "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+          "similarity": 0.30388909578323364,
+          "query": "collaborative learning and pair programming in CS education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 5.298034429550171,
+      "rank": 21
+    },
+    {
+      "name": "['Hua Shen'",
+      "semantic_score": 2.345128118991852,
+      "semantic_avg_similarity": 0.39085468649864197,
+      "semantic_paper_count": 6,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 4.690256237983704,
+      "rank": 22
+    },
+    {
+      "name": "'Tongshuang Wu'",
+      "semantic_score": 2.345128118991852,
+      "semantic_avg_similarity": 0.39085468649864197,
+      "semantic_paper_count": 6,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.34379470348358154,
+          "query": "AI and large language models in computer science education"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.5760666131973267,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.32998597621917725,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3153068423271179,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.3118361234664917,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "hypocompass.pdf",
+          "title": "HypoCompass: Large-Language-Model-based Tutor for",
+          "similarity": 0.46813786029815674,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 4.690256237983704,
+      "rank": 23
+    },
+    {
+      "name": "['Runlong Ye'",
+      "semantic_score": 1.5748748779296875,
+      "semantic_avg_similarity": 0.3937187194824219,
+      "semantic_paper_count": 4,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 3.149749755859375,
+      "rank": 24
+    },
+    {
+      "name": "'Xiaoning Wang'",
+      "semantic_score": 1.5748748779296875,
+      "semantic_avg_similarity": 0.3937187194824219,
+      "semantic_paper_count": 4,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 3.149749755859375,
+      "rank": 25
+    },
+    {
+      "name": "'Microsoft Research'",
+      "semantic_score": 1.5748748779296875,
+      "semantic_avg_similarity": 0.3937187194824219,
+      "semantic_paper_count": 4,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 3.149749755859375,
+      "rank": 26
+    },
+    {
+      "name": "'Paul Denny'",
+      "semantic_score": 1.5748748779296875,
+      "semantic_avg_similarity": 0.3937187194824219,
+      "semantic_paper_count": 4,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 3.149749755859375,
+      "rank": 27
+    },
+    {
+      "name": "'Michelle Craig']",
+      "semantic_score": 1.5748748779296875,
+      "semantic_avg_similarity": 0.3937187194824219,
+      "semantic_paper_count": 4,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.403495192527771,
+          "query": "code comprehension and debugging strategies for students"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.4266945719718933,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.409862220287323,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "2401.11314v2.pdf",
+          "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+          "similarity": 0.3348228931427002,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 3.149749755859375,
+      "rank": 28
+    },
+    {
+      "name": "['Programming Is Hard'",
+      "semantic_score": 0.8396052122116089,
+      "semantic_avg_similarity": 0.41980260610580444,
+      "semantic_paper_count": 2,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.48895353078842163,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.35065168142318726,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 1.6792104244232178,
+      "rank": 29
+    },
+    {
+      "name": "'Least It Used'",
+      "semantic_score": 0.8396052122116089,
+      "semantic_avg_similarity": 0.41980260610580444,
+      "semantic_paper_count": 2,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.48895353078842163,
+          "query": "code generation and AI assistants in programming education"
+        },
+        {
+          "filename": "coding-is-hard-used-to-be.pdf",
+          "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+          "similarity": 0.35065168142318726,
+          "query": "code generation and AI assistants in programming education"
+        }
+      ],
+      "composite_score": 1.6792104244232178,
+      "rank": 30
+    },
+    {
+      "name": "['Robert Mc'",
+      "semantic_score": 0.46680599451065063,
+      "semantic_avg_similarity": 0.46680599451065063,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "composite_score": 0.9336119890213013,
+      "rank": 31
+    },
+    {
+      "name": "'Jan Erik Mostr'",
+      "semantic_score": 0.46680599451065063,
+      "semantic_avg_similarity": 0.46680599451065063,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "composite_score": 0.9336119890213013,
+      "rank": 32
+    },
+    {
+      "name": "'Mark Ratcliffe'",
+      "semantic_score": 0.46680599451065063,
+      "semantic_avg_similarity": 0.46680599451065063,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "composite_score": 0.9336119890213013,
+      "rank": 33
+    },
+    {
+      "name": "'Carol Zander']",
+      "semantic_score": 0.46680599451065063,
+      "semantic_avg_similarity": 0.46680599451065063,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "gradRE.pdf",
+          "title": "Can graduating students design software systems?",
+          "similarity": 0.46680599451065063,
+          "query": "assessment methods for programming competence and software s"
+        }
+      ],
+      "composite_score": 0.9336119890213013,
+      "rank": 34
+    },
+    {
+      "name": "['Rishabh Singh'",
+      "semantic_score": 0.40718257427215576,
+      "semantic_avg_similarity": 0.40718257427215576,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "its-test-cases.pdf",
+          "title": "Automated feedback generation for introductory programming assignments",
+          "similarity": 0.40718257427215576,
+          "query": "automated feedback systems for programming assignments and c"
+        }
+      ],
+      "composite_score": 0.8143651485443115,
+      "rank": 35
+    },
+    {
+      "name": "'Armando Solar-Lezama']",
+      "semantic_score": 0.40718257427215576,
+      "semantic_avg_similarity": 0.40718257427215576,
+      "semantic_paper_count": 1,
+      "citation_count": 0,
+      "source": "semantic_only",
+      "has_semantic_data": true,
+      "papers": [
+        {
+          "filename": "its-test-cases.pdf",
+          "title": "Automated feedback generation for introductory programming assignments",
+          "similarity": 0.40718257427215576,
+          "query": "automated feedback systems for programming assignments and c"
+        }
+      ],
+      "composite_score": 0.8143651485443115,
+      "rank": 36
+    }
+  ]
+}

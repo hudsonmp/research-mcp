@@ -1,0 +1,194 @@
+{
+  "filename": "requirementEngineeringRoadmap.pdf",
+  "title": "Requirements engineering: a roadmap",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Requirements engineering is the branch of software engineering concerned with the real-world goals for, functions of, and constraints on software systems. It is also concerned with the relationship of these factors to precise specifications of software behavior, and to their evolution over time and across software families.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This foundational definition of RE is essential for framing requirements engineering pedagogy research, establishing what students must learn about goals, constraints, and specification — directly relevant to curriculum design for RE education.",
+      "importance": 9,
+      "rect": {
+        "x1": 50.599998474121094,
+        "y1": 135.58599853515625,
+        "x2": 172.84402465820312,
+        "y2": 151.01800537109375
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) define RE as 'the branch of software engineering concerned with the real-world goals for, functions of, and constraints on software systems,' providing a canonical framing for designing RE pedagogy around real-world goal elicitation and specification."
+    },
+    {
+      "page": 2,
+      "text": "Bridging the gap between requirements elicitation approaches based on contextual enquiry and more formal specification and analysis techniques.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly identified gap — bridging informal elicitation and formal specification — is a central research problem in RE education, where students must learn to transition from qualitative stakeholder interviews to rigorous formal models.",
+      "importance": 9,
+      "rect": {
+        "x1": 97.67880249023438,
+        "y1": 167.04615783691406,
+        "x2": 520.7554931640625,
+        "y2": 184.5234375
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) identify a key open research issue as 'bridging the gap between requirements elicitation approaches based on contextual enquiry and more formal specification and analysis techniques,' a challenge that remains unresolved in RE pedagogy research."
+    },
+    {
+      "page": 4,
+      "text": "Stakeholders (including paying customers, users and developers) may be numerous and distributed. Their goals may vary and conflict, depending on their perspectives of the environment in which they work and the tasks they wish to accomplish.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This highlights the social complexity of requirements elicitation, directly relevant to pedagogy research on teaching students to navigate conflicting stakeholder needs — a core challenge in RE education and a potential focus for scaffolding interventions.",
+      "importance": 8,
+      "rect": {
+        "x1": 37.439998626708984,
+        "y1": 349.4239196777344,
+        "x2": 89.4913330078125,
+        "y2": 361.91015625
+      },
+      "snippet_for_email": "As Nuseibeh & Easterbrook (ICSE 2000) note, stakeholder 'goals may vary and conflict, depending on their perspectives,' underscoring why RE pedagogy must explicitly teach conflict negotiation and multi-perspective elicitation skills."
+    },
+    {
+      "page": 4,
+      "text": "Their goals may not be explicit or may be difficult to articulate, and, inevitably, satisfaction of these goals may be constrained by a variety of factors outside their control.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The implicit, hard-to-articulate nature of stakeholder goals represents a key pedagogical challenge for teaching elicitation; this gap motivates research into AI/LLM tools that could help students surface tacit requirements through guided dialogue.",
+      "importance": 8,
+      "rect": {
+        "x1": 98.87999725341797,
+        "y1": 393.58392333984375,
+        "x2": 183.1791534423828,
+        "y2": 406.0701599121094
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) identify that stakeholder 'goals may not be explicit or may be difficult to articulate,' pointing to a persistent challenge that modern LLM-based educational tools could address through conversational elicitation scaffolding."
+    },
+    {
+      "page": 2,
+      "text": "Better modelling and analysis of problem domains, as opposed to the behaviour of software.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap highlights a persistent RE education challenge: teaching students to model the problem domain rather than jumping to software solutions — directly relevant to designing worked examples and scaffolding that keep learners focused on domain understanding.",
+      "importance": 8,
+      "rect": {
+        "x1": 97.68000030517578,
+        "y1": 125.04596710205078,
+        "x2": 189.54466247558594,
+        "y2": 142.52325439453125
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) identify as a priority 'better modelling and analysis of problem domains, as opposed to the behaviour of software,' a distinction that remains a central difficulty in RE pedagogy and novice learner misconceptions."
+    },
+    {
+      "page": 1,
+      "text": "RE is the process of discovering that purpose, by identifying stakeholders and their needs, and documenting these in a form that is amenable to analysis, communication, and subsequent implementation.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This process-oriented definition maps directly onto teachable RE activities — discovery, identification, and documentation — providing a clear instructional framework for sequencing RE pedagogy and designing scaffolded learning experiences.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) characterize RE as 'the process of discovering that purpose, by identifying stakeholders and their needs, and documenting these in a form that is amenable to analysis, communication, and subsequent implementation,' offering a direct scaffold for sequencing RE instructional activities."
+    },
+    {
+      "page": 2,
+      "text": "Multi-disciplinary training for requirements practitioners.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This research pointer directly advocates for multi-disciplinary RE training, supporting curriculum design that integrates cognitive science, communication, and formal methods — highly relevant to PhD research on RE pedagogy and educational program design.",
+      "importance": 7,
+      "rect": {
+        "x1": 96.95643615722656,
+        "y1": 247.6858673095703,
+        "x2": 389.05157470703125,
+        "y2": 265.16314697265625
+      },
+      "snippet_for_email": "Among their key research pointers, Nuseibeh & Easterbrook (ICSE 2000) explicitly call for 'multi-disciplinary training for requirements practitioners,' providing foundational justification for interdisciplinary RE education research programs."
+    },
+    {
+      "page": 2,
+      "text": "Development of richer models for capturing and analysing non-functional requirements.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Non-functional requirements (NFRs) are notoriously difficult to teach and validate; this identified gap is directly relevant to software testing education, where students must learn to specify and verify quality attributes like performance and security.",
+      "importance": 7,
+      "rect": {
+        "x1": 97.91958618164062,
+        "y1": 151.92591857910156,
+        "x2": 531.4207153320312,
+        "y2": 169.4031982421875
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) flag the 'development of richer models for capturing and analysing non-functional requirements' as a key open problem, with direct implications for how we teach NFR specification and testability in software engineering courses."
+    },
+    {
+      "page": 4,
+      "text": "The primary measure of success of a software system is the degree to which it meets the purpose for which it was intended.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This principle grounds software testing education in requirements: tests are only meaningful relative to intended purpose. It supports pedagogical approaches that link testing curricula to requirements validation, reinforcing the RE-testing connection for students.",
+      "importance": 7,
+      "rect": {
+        "x1": 37.20000076293945,
+        "y1": 260.1439208984375,
+        "x2": 274.67724609375,
+        "y2": 272.6301574707031
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) establish that 'the primary measure of success of a software system is the degree to which it meets the purpose for which it was intended,' a principle that should anchor how software testing education is framed around requirements."
+    },
+    {
+      "page": 2,
+      "text": "Better understanding of the impact of software architectural choices on the prioritisation and evolution of requirements.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The interplay between architecture and requirements prioritization is rarely taught explicitly; this gap suggests research opportunities in adaptive learning systems that help students iteratively refine requirements as architectural constraints become clearer.",
+      "importance": 7,
+      "rect": {
+        "x1": 97.6776123046875,
+        "y1": 193.92604064941406,
+        "x2": 515.7872314453125,
+        "y2": 211.4033203125
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) identify the need for 'better understanding of the impact of software architectural choices on the prioritisation and evolution of requirements,' suggesting a rich area for educational research on teaching iterative, architecture-aware RE."
+    },
+    {
+      "page": 4,
+      "text": "in practice, they are actually interleaved, iterative, and may span the entire software systems development life cycle.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The iterative, interleaved nature of RE activities challenges linear pedagogical approaches; this finding motivates adaptive and metacognitive scaffolding designs that help students manage nonlinear, ongoing requirements work rather than treating it as a one-time phase.",
+      "importance": 7,
+      "rect": {
+        "x1": 150.72000122070312,
+        "y1": 476.8639221191406,
+        "x2": 160.36634826660156,
+        "y2": 489.35015869140625
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) emphasize that RE activities 'are actually interleaved, iterative, and may span the entire software systems development life cycle,' highlighting why static, phase-based RE instruction is insufficient and adaptive pedagogical scaffolding is needed."
+    },
+    {
+      "page": 2,
+      "text": "Reuse of requirements models to facilitate the development of system families and the selection of COTS.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Requirements model reuse is an underexplored topic in RE pedagogy; teaching students to recognize and apply reusable patterns connects to end-user programming accessibility, where reusable templates can lower barriers for non-expert stakeholders.",
+      "importance": 6,
+      "rect": {
+        "x1": 97.67760467529297,
+        "y1": 220.80592346191406,
+        "x2": 218.59585571289062,
+        "y2": 238.283203125
+      },
+      "snippet_for_email": "Nuseibeh & Easterbrook (ICSE 2000) call for 'reuse of requirements models to facilitate the development of system families,' pointing toward a pedagogical opportunity to teach pattern-based RE that could also benefit end-user and domain-expert stakeholders."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 0,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 5,
+    "FUTURE_WORK": 1
+  }
+}

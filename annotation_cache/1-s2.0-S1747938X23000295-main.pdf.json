@@ -1,0 +1,164 @@
+{
+  "filename": "1-s2.0-S1747938X23000295-main.pdf",
+  "title": "Educational Research Review",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "inquiry-based instruction is most effective when supplemented with guidance that can be personalized based on these moderating factors and can even involve providing direct instruction.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly supports the design rationale for metacognitive scaffolding and adaptive learning systems in CS education, including LLM-based tutors that can switch between guided inquiry and direct explanation depending on student needs during programming or debugging tasks.",
+      "importance": 10,
+      "rect": {
+        "x1": 420.14886474609375,
+        "y1": 523.9358520507812,
+        "x2": 507.26568603515625,
+        "y2": 535.6636962890625
+      },
+      "snippet_for_email": "According to de Jong et al. (2023), 'inquiry-based instruction is most effective when supplemented with guidance that can be personalized based on these moderating factors and can even involve providing direct instruction.' This empirically motivates AI-driven adaptive scaffolding in CS education research."
+    },
+    {
+      "page": 1,
+      "text": "the effectiveness of each approach depends on moderating factors such as the learning goal, the domain involved, and students' prior knowledge and other student characteristics.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This moderating-factors framework is highly relevant to adaptive learning and scaffolding research in CS education, particularly for designing LLM-assisted tutoring systems that personalize instruction based on student prior knowledge in programming or requirements engineering.",
+      "importance": 9,
+      "rect": {
+        "x1": 425.5910339355469,
+        "y1": 504.83050537109375,
+        "x2": 507.27642822265625,
+        "y2": 516.558349609375
+      },
+      "snippet_for_email": "de Jong et al. (2023) in Educational Research Review find that instructional effectiveness 'depends on moderating factors such as the learning goal, the domain involved, and students' prior knowledge,' directly motivating adaptive scaffolding systems in CS and software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "a combination of inquiry and direct instruction may often be the best approach to support student learning. We conclude that policy makers rightfully advocate inquiry-based instruction, particularly when students' investigations are supplemented with direct instruction at appropriate junctures.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This conclusion validates hybrid pedagogical models relevant to PhD research in CS education, where combining inquiry-based labs with direct LLM-delivered instruction at key moments (e.g., during debugging or requirements elicitation exercises) could optimize learning outcomes.",
+      "importance": 9,
+      "rect": {
+        "x1": 452.74658203125,
+        "y1": 543.0411376953125,
+        "x2": 507.28790283203125,
+        "y2": 554.7689819335938
+      },
+      "snippet_for_email": "de Jong et al. (2023) conclude that 'a combination of inquiry and direct instruction may often be the best approach,' with direct instruction most effective 'at appropriate junctures.' This empirical grounding is highly relevant to designing hybrid AI-assisted CS education systems."
+    },
+    {
+      "page": 1,
+      "text": "inquiry-based instruction produces better overall results for acquiring conceptual knowledge than does direct instruction. We show that this conclusion holds for controlled, correlational, and program-based studies.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is directly relevant to CS education pedagogy debates, as the inquiry vs. direct instruction question parallels debates in programming education about whether students learn better by exploring code or receiving explicit instruction. This supports inquiry-based approaches in requirements engineering and software testing education.",
+      "importance": 8,
+      "rect": {
+        "x1": 287.0918884277344,
+        "y1": 476.0876159667969,
+        "x2": 507.27069091796875,
+        "y2": 487.81549072265625
+      },
+      "snippet_for_email": "In a 2023 Educational Research Review article, de Jong et al. argue that 'inquiry-based instruction produces better overall results for acquiring conceptual knowledge than does direct instruction,' with evidence holding across controlled, correlational, and program-based studies. This has direct implications for CS education design."
+    },
+    {
+      "page": 2,
+      "text": "Moving beyond this polemical debate, we critically examine the conditions under which inquiry-based methods and direct instruction can enhance student learning. Based on this analysis, we make recommendations for future research, instructional design, and classroom practice",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This explicit call for research on conditions moderating instructional effectiveness opens PhD-level research opportunities in CS education, particularly in identifying when LLM-based direct instruction vs. guided inquiry best serves students learning programming, testing, or requirements engineering.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.9877014160156,
+        "y1": 248.30528259277344,
+        "x2": 507.6098937988281,
+        "y2": 261.3363952636719
+      },
+      "snippet_for_email": "de Jong et al. (2023) call for research into 'conditions under which inquiry-based methods and direct instruction can enhance student learning,' presenting substantial PhD research opportunities for identifying optimal instructional conditions in AI-assisted CS and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "inquiry can serve different learning goals. Inquiry itself can be seen as the goal of learning in an instructional context, so that students learn what inquiry is, how to perform its various tasks and engage in disciplinary practices and procedures",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This distinction between inquiry-as-goal vs. inquiry-as-means maps directly onto requirements engineering education, where students must both learn elicitation processes (inquiry as goal) and use those processes to construct domain knowledge (inquiry as means), informing curriculum design for RE pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 39.00469970703125,
+        "y1": 352.9591064453125,
+        "x2": 175.73733520507812,
+        "y2": 365.9902038574219
+      },
+      "snippet_for_email": "de Jong et al. (2023) distinguish between inquiry as a learning goal versus inquiry as a means to construct knowledge, noting students must 'learn what inquiry is, how to perform its various tasks.' This framework is directly applicable to structuring requirements engineering elicitation pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Chinn and Duncan (2021) identified six components that characterize inquiry learning. The first is that students generate knowledge that is new to them by carrying out an investigation.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This six-component framework for characterizing inquiry learning provides a structured analytical lens applicable to evaluating end-user programming environments and CS education tools, helping researchers assess whether LLM-assisted coding environments genuinely support inquiry-based knowledge generation.",
+      "importance": 7,
+      "rect": {
+        "x1": 199.443603515625,
+        "y1": 415.7180480957031,
+        "x2": 487.3937683105469,
+        "y2": 428.7491455078125
+      },
+      "snippet_for_email": "Building on Chinn and Duncan (2021), de Jong et al. (2023) offer a six-component framework characterizing inquiry learning where 'students generate knowledge that is new to them by carrying out an investigation,' providing a rigorous basis for evaluating inquiry in CS education interventions."
+    },
+    {
+      "page": 2,
+      "text": "they emphasized that in traditional instruction, explanation precedes experimentation, while experimentation is performed in a 'cookbook' manner",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The 'cookbook' criticism of traditional lab instruction directly parallels critiques of rote programming assignments and step-by-step debugging tutorials in CS education, supporting arguments for more open-ended, inquiry-driven programming tasks that mirror authentic software engineering practice.",
+      "importance": 7,
+      "rect": {
+        "x1": 379.8954162597656,
+        "y1": 436.63714599609375,
+        "x2": 507.5843811035156,
+        "y2": 449.6682434082031
+      },
+      "snippet_for_email": "de Jong et al. (2023) highlight that traditional instruction relegates experimentation to a 'cookbook' manner, a critique equally applicable to CS education where scripted programming assignments limit genuine inquiry, motivating more open-ended software development and testing pedagogies."
+    },
+    {
+      "page": 2,
+      "text": "researchers have advanced many definitions and derivative approaches for both inquiry-based and direct instruction. The complexity is further exacerbated for inquiry-based instruction, because inquiry can serve different learning goals",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The definitional ambiguity identified here is a recognized gap that parallels challenges in CS education research where terms like 'active learning,' 'project-based learning,' and 'inquiry' are used inconsistently, creating a research gap for standardizing methodologies in software engineering education studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 291.5126037597656,
+        "y1": 331.9833679199219,
+        "x2": 507.59637451171875,
+        "y2": 345.01446533203125
+      },
+      "snippet_for_email": "de Jong et al. (2023) identify that 'researchers have advanced many definitions and derivative approaches for both inquiry-based and direct instruction,' a definitional gap that equally affects CS and software engineering education research and motivates more rigorous methodological frameworks."
+    },
+    {
+      "page": 2,
+      "text": "The question of how to best teach science (or more generally STEM) topics has resulted in a long-standing and sometimes quite fierce debate. This debate centers on whether inquiry-based instruction is a more productive form of instruction than direct instruction.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Framing this as a STEM-wide debate explicitly includes CS education, making this paper's evidence base directly applicable to researchers designing programming education interventions and to PhD students seeking theoretical grounding for novel CS pedagogy research.",
+      "importance": 6,
+      "rect": {
+        "x1": 50.966224670410156,
+        "y1": 143.7080841064453,
+        "x2": 341.6763916015625,
+        "y2": 156.73919677734375
+      },
+      "snippet_for_email": "de Jong et al. (2023) frame the inquiry vs. direct instruction debate as applying broadly across 'STEM topics,' providing CS education researchers with a robust empirical literature base for justifying inquiry-oriented approaches to teaching programming, testing, and software engineering."
+    }
+  ],
+  "total_annotations": 10,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 1
+  }
+}

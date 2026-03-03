@@ -1,0 +1,71 @@
+{
+  "llms4re": {
+    "pdf_path": "/Users/hudsonmitchell-pullman/Desktop/Research/Papers/llms4re.pdf",
+    "queries": {
+      "test query for library": {
+        "snippets": [
+          {
+            "text": "DeMillo, et al., \"Hints on Test Data Selection: Help for the Practicing Programmer,\" Computer, vol. 11, pp. 34-41, 1978.",
+            "page": 6,
+            "type": "related_work",
+            "relevance_score": -0.28537750244140625,
+            "email_formatted": "As discussed in Toward practical mutation analysis for evaluating the quality of student-written software tests:\n\n    \"DeMillo, et al., \"Hints on Test Data Selection: Help for the Practicing Programmer,\" Computer, vol. 11, pp. 34-41, 1978.\"\n    (Source: Toward practical mutation analysis for evaluating the quality of student-written software tests, p. 6)",
+            "context_before": "[12] R. A.",
+            "context_after": "[13] A. J."
+          },
+          {
+            "text": "The steps to select the requirements-based test cases are summarized as follows [2]: 1. Start with normal test cases from the specification and an identification of system functions. 2.",
+            "page": 8,
+            "type": "methodology_description",
+            "relevance_score": -0.2964797019958496,
+            "email_formatted": "In their work on Software Quality Journal 6, (1997) 137\u2013149,  describe:\n\n    \"The steps to select the requirements-based test cases are summarized as follows [2]: 1. Start with normal test cases from the specification and an identification of system functions. 2.\"\n    (Source: Software Quality Journal 6, (1997) 137\u2013149, p. 8)",
+            "context_before": "A functional test matrix may be used to select a minimal set of functional test cases that cover the system functions. This matrix can provide systematic planning and coverage of normal cases so as to obtain a complete functional test set.",
+            "context_after": "Create a minimal set that exercises all inputs/outputs and covers the list of system functions. 3."
+          },
+          {
+            "text": "After generating the test cases, we parse them into an AST (abstract syntax tree) representation to discard syntactically incorrect tests. T \u2032 f = {ti \u2208Tf | AST-PARSE(ti) \u0338= \u2205} (2) At the end of this step, we have a test suite T \u2032 f where every function has multiple tests with probability information, and all tests are free of syntax errors. B.",
+            "page": 9,
+            "type": "methodology_description",
+            "relevance_score": -0.3010503053665161,
+            "email_formatted": "In their work on Toward Automated Validation of Language Model Synthesized Test Cases using Semantic Entropy, Hamed Taherkhani et al. describe:\n\n    \"After generating the test cases, we parse them into an AST (abstract syntax tree) representation to discard syntactically incorrect tests. T \u2032 f = {ti \u2208Tf | AST-PARSE(ti) \u0338= \u2205} (2) At the end of this step, we have a test suite T \u2032 f where every function has multiple tests with probability information, and all tests are free of syntax errors. B.\"\n    (Source: Toward Automated Validation of Language Model Synthesized Test Cases using Semantic Entropy, p. 9)",
+            "context_before": ", wim) and the top five token candidates with their probabilities, denoted as P(wij) = {(wn ij, pn ij)}5 n=1. We obtain these token candidates and probabilities using the transformers library or OpenAI\u2019s API.",
+            "context_after": "Initial Test Suite Evaluation In this step, we evaluate the generated test suite in terms of validity, mutation score, and code coverage (see Section IV-C). First, we run each test on its corresponding function\u2019s ground-truth code (the solution given in the dataset) to annotate each test with valid or invalid labels and measure the validity rate for the test suite."
+          }
+        ],
+        "extracted_at": "1767232156.5170166"
+      },
+      "initial outreach AI-assisted requirements engineering education": {
+        "snippets": [
+          {
+            "text": "Herein, we contribute a systematic literature review of the field of Requirements Engineering Education. Our work allows researchers to gain an overview of the current state of the art and provides educators with insights on how to teach which RE technique. We consider three research goals: Goal 1: develop a systematic map of the current state of REE research; Goal 2: report on current practices and their learning out- comes; and Goal 3: evaluate how REE has changed over the previous decade.",
+            "page": 2,
+            "type": "methodology_description",
+            "relevance_score": 0.3021354675292969,
+            "email_formatted": "In their work on A systematic literature review of requirements engineering education, Marian Daun describe:\n\n    \"Herein, we contribute a systematic literature review of the field of Requirements Engineering Education. Our work allows researchers to gain an overview of the current state of the art and provides educators with insights on how to teach which RE technique. We consider three research goals: Goal 1: develop a systematic map of the current state of REE research; Goal 2: report on current practices and their learning out- comes; and Goal 3: evaluate how REE has changed over the previous decade.\"\n    (Source: A systematic literature review of requirements engineering education, p. 2)",
+            "context_before": "Marian Daun marian.daun@paluno.uni-due.de Alicia M. Grubb amgrubb@smith.edu Viktoria Stenkova viktoria.stenkova@paluno.uni-due.de Bastian Tenbergen bastian.tenbergen@oswego.edu 1 paluno\u2011The Ruhr Institute for Software Technology, University of Duisburg-Essen, 45127 Essen, Germany 2 Department of Computer Science, Smith College, Northampton, MA 01063, USA 3 Department of Computer Science, State University of New York, Oswego, NY 13126, USA 146 Requirements Engineering (2023) 28:145\u2013175 1 3 are the most effective, who the learners are, and what learn- ing outcomes to strive for.",
+            "context_after": "We further elaborate on these goals in Sect. 3."
+          },
+          {
+            "text": "In: Proceedings of the 1st international workshop on requirements engineering education and training (REET), 2005 97. Lavallee M, Robillard P-N, Mirsalari R (2013) Performing sys- tematic literature reviews with novices: an iterative approach. IEEE Trans Educ 57(3):175\u2013181 172 Requirements Engineering (2023) 28:145\u2013175 1 3 98.",
+            "page": 31,
+            "type": "methodology_description",
+            "relevance_score": 0.1863996386528015,
+            "email_formatted": "In their work on A systematic literature review of requirements engineering education, Marian Daun describe:\n\n    \"In: Proceedings of the 1st international workshop on requirements engineering education and training (REET), 2005 97. Lavallee M, Robillard P-N, Mirsalari R (2013) Performing sys- tematic literature reviews with novices: an iterative approach. IEEE Trans Educ 57(3):175\u2013181 172 Requirements Engineering (2023) 28:145\u2013175 1 3 98.\"\n    (Source: A systematic literature review of requirements engineering education, p. 31)",
+            "context_before": "In: 2020 10th International workshop on requirements engineering education and training (REET), pp 1\u20138 96. Lami G (2005) Teaching requirements engineering in the small: an under-graduate course experience.",
+            "context_after": "Liang P, De Graaf O (2010) Experiences of using role playing and wiki in requirements engineering course projects. In: Pro- ceedings of 18th international IEEE requirements engineering conference, pp 1\u20136 99."
+          },
+          {
+            "text": "In fact, little attention has been given to explicitly training end-users on requirements engineering in the context of prompt programs, including both natural-language-to- code and natural-language driven GPT applications. While several tools like EvalLM [26] and EvalGen [63] have explored extracting user criteria to support prompt evaluation, the concept of require- ments has not yet been fully emphasized in the context of prompt construction. We aim to address this gap by introducing the ROPE paradigm and developing a requirement-focused training mecha- nism to help end-users more effectively instruct LLMs to achieve their desired goals.",
+            "page": 11,
+            "type": "methodology_description",
+            "relevance_score": 0.16033482551574707,
+            "email_formatted": "In their work on What Should We Engineer in Prompts? Training Humans in, Weirui Peng et al. describe:\n\n    \"In fact, little attention has been given to explicitly training end-users on requirements engineering in the context of prompt programs, including both natural-language-to- code and natural-language driven GPT applications. While several tools like EvalLM [26] and EvalGen [63] have explored extracting user criteria to support prompt evaluation, the concept of require- ments has not yet been fully emphasized in the context of prompt construction. We aim to address this gap by introducing the ROPE paradigm and developing a requirement-focused training mecha- nism to help end-users more effectively instruct LLMs to achieve their desired goals.\"\n    (Source: What Should We Engineer in Prompts? Training Humans in, p. 11)",
+            "context_before": "impact on prompt authors.",
+            "context_after": "3 The ROPE Paradigm We offer our definition of Requirement-Oriented Prompt Engineer- ing (ROPE) and describe why, when, and who need it, and why we propose a training toward ROPE in this work. ROPE is a human- LLM partnering strategy where humans maintain agency and con- trol of the goals via specifying requirements for LLM prompts."
+          }
+        ],
+        "extracted_at": "1767232156.5170166"
+      }
+    }
+  }
+}

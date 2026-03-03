@@ -1,0 +1,194 @@
+{
+  "filename": "endUserSoftwareEngineering.pdf",
+  "title": "The state of the art in end-user soware engineering",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "Most programs today are written not by professional software developers, but by people with expertise in other domains working towards goals for which they need computational support.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This foundational finding directly motivates end-user programming research and establishes the scale of the non-professional programming population, highly relevant to accessibility and end-user programming research interests.",
+      "importance": 9,
+      "rect": {
+        "x1": 106.45210266113281,
+        "y1": 279.958984375,
+        "x2": 411.35711669921875,
+        "y2": 287.9290771484375
+      },
+      "snippet_for_email": "Ko et al. (2011) note that 'Most programs today are written not by professional software developers, but by people with expertise in other domains working towards goals for which they need computational support.' This framing is central to understanding accessibility challenges in programming education."
+    },
+    {
+      "page": 2,
+      "text": "the potential of educating users about software engineering principles.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly names educating end users in SE principles as a crosscutting research issue, opening a clear PhD research opportunity at the intersection of SE pedagogy, educational technology, and end-user programming.",
+      "importance": 9,
+      "rect": {
+        "x1": 406.535888671875,
+        "y1": 379.5771789550781,
+        "x2": 500.96087646484375,
+        "y2": 387.5472717285156
+      },
+      "snippet_for_email": "Ko et al. (2011) identify as an open crosscutting issue 'the potential of educating users about software engineering principles,' suggesting a significant and underexplored research agenda relevant to CS education and requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "they do face many of the same software engineering challenges, including understanding their requirements, as well as making decisions about design, reuse, integration, testing, and debugging.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This directly connects end-user programming to core software engineering pedagogy topics including requirements elicitation, testing, and debugging — all central to CS education research interests listed.",
+      "importance": 8,
+      "rect": {
+        "x1": 255.7742462158203,
+        "y1": 319.8014831542969,
+        "x2": 500.9925231933594,
+        "y2": 327.7715759277344
+      },
+      "snippet_for_email": "As Ko et al. (2011) observe, end-user programmers 'face many of the same software engineering challenges, including understanding their requirements, as well as making decisions about design, reuse, integration, testing, and debugging.' This motivates extending SE pedagogy research to non-professional contexts."
+    },
+    {
+      "page": 3,
+      "text": "by 2012 in the United States there will be fewer than 3 million professional programmers, but more than 55 million people using spreadsheets and databases at work, many writing formulas and queries to support their job",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The scale disparity between professional and end-user programmers underscores the societal importance of end-user software engineering research and justifies broad educational interventions for non-CS populations.",
+      "importance": 8,
+      "rect": {
+        "x1": 490.0129089355469,
+        "y1": 162.94723510742188,
+        "x2": 500.8980407714844,
+        "y2": 172.9098358154297
+      },
+      "snippet_for_email": "Ko et al. (2011) highlight a striking disparity: 'fewer than 3 million professional programmers, but more than 55 million people using spreadsheets and databases at work.' This statistic powerfully motivates research into scalable educational tools for end-user programmers."
+    },
+    {
+      "page": 2,
+      "text": "The article also addresses several crosscutting issues in the design of EUSE tools, including the roles of risk, reward, and domain complexity, and self-efficacy in the design of EUSE tools",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Self-efficacy as a design variable in EUSE tools connects directly to metacognitive scaffolding research in STEM education, offering a theoretical bridge between educational psychology and tool design.",
+      "importance": 8,
+      "rect": {
+        "x1": 486.8266296386719,
+        "y1": 359.6519470214844,
+        "x2": 500.9974670410156,
+        "y2": 367.6220397949219
+      },
+      "snippet_for_email": "Ko et al. (2011) address 'the roles of risk, reward, and domain complexity, and self-efficacy in the design of EUSE tools,' providing a theoretical framework that aligns with metacognitive scaffolding approaches in STEM education research."
+    },
+    {
+      "page": 3,
+      "text": "Because their programs contain errors, they test, verify and debug their programs. They also face critical consequences to failure.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Directly ties end-user programming to software testing education needs, noting that testing and debugging are essential activities even for non-professional programmers facing real-world consequences.",
+      "importance": 8,
+      "rect": {
+        "x1": 437.9223327636719,
+        "y1": 393.0833435058594,
+        "x2": 500.94873046875,
+        "y2": 403.04595947265625
+      },
+      "snippet_for_email": "Ko et al. (2011) emphasize that end-user programmers, because 'their programs contain errors, they test, verify and debug their programs' and 'face critical consequences to failure,' making software testing education a pressing concern beyond professional CS training."
+    },
+    {
+      "page": 1,
+      "text": "What makes these 'end-user programmers' different from their professional counterparts is their goals: professionals are paid to ship and maintain software over time; end users, in contrast, write programs to support some goal in their own domains of expertise.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The goal-oriented distinction between end-user and professional programmers has direct implications for requirements engineering pedagogy, since end users' requirements emerge from domain tasks rather than formal specification processes.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Ko et al. (2011) draw a critical distinction: unlike professionals, end-user programmers 'write programs to support some goal in their own domains of expertise.' This reframes how requirements elicitation and specification should be taught and supported for non-professional programming populations."
+    },
+    {
+      "page": 1,
+      "text": "a Texas oil firm lost millions of dollars in an acquisition deal through an error in a spreadsheet formula",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Illustrates the high-stakes consequences of end-user programming errors, directly motivating research into testing education and verification tools for non-professional programmers.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Ko et al. (2011) document real-world consequences of end-user software errors, noting that 'a Texas oil firm lost millions of dollars in an acquisition deal through an error in a spreadsheet formula.' This underscores the urgency of software testing education beyond professional developer populations."
+    },
+    {
+      "page": 2,
+      "text": "End-user programmers might be secretaries, accountants, children, teachers, interaction designers, scientists or anyone else who finds themselves writing programs to support their work or hobbies.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The breadth of end-user programmer types highlights the accessibility dimension of programming education, directly relevant to research on lowering barriers to programming for diverse, non-CS populations.",
+      "importance": 7,
+      "rect": {
+        "x1": 348.05535888671875,
+        "y1": 309.8388671875,
+        "x2": 432.72174072265625,
+        "y2": 317.8089599609375
+      },
+      "snippet_for_email": "Ko et al. (2011) characterize end-user programmers as including 'secretaries, accountants, children, teachers, interaction designers, scientists,' emphasizing that programming accessibility and education must serve radically diverse populations beyond traditional CS students."
+    },
+    {
+      "page": 2,
+      "text": "This article summarizes and classifies research on these activities, defining the area of End-User Software Engineering (EUSE) and related terminology.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This survey methodology — systematically classifying and synthesizing a research area — serves as a model for literature review approaches in PhD research on CS education and SE pedagogy.",
+      "importance": 6,
+      "rect": {
+        "x1": 193.892822265625,
+        "y1": 339.7267150878906,
+        "x2": 270.99237060546875,
+        "y2": 347.6968078613281
+      },
+      "snippet_for_email": "Ko et al. (2011) provide a comprehensive survey that 'summarizes and classifies research' on end-user software engineering activities, offering both a methodological model and a foundational literature base for PhD researchers entering this interdisciplinary space."
+    },
+    {
+      "page": 3,
+      "text": "Programming experience is an independent concern. For example, despite their considerable programming skills, many system administrators view programming as only a means to keeping a network and other services online.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Decoupling programming expertise from professional identity challenges assumptions in CS education research about who needs programming instruction and what motivates learning.",
+      "importance": 6,
+      "rect": {
+        "x1": 245.99691772460938,
+        "y1": 316.3683166503906,
+        "x2": 500.89697265625,
+        "y2": 326.3309326171875
+      },
+      "snippet_for_email": "Ko et al. (2011) find that 'programming experience is an independent concern,' noting that even skilled programmers like system administrators treat programming instrumentally. This challenges CS education researchers to design curricula that serve diverse motivational contexts."
+    },
+    {
+      "page": 3,
+      "text": "Web applications created by small-business owners to promote their businesses do just the opposite if they contain bad links or pages that display incorrectly, resulting in loss of revenue and credibility",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Illustrates real-world testing and quality assurance failures by end-user programmers, motivating research into accessible testing education and tools for non-technical creators.",
+      "importance": 6,
+      "rect": {
+        "x1": 297.7745056152344,
+        "y1": 436.9128112792969,
+        "x2": 500.8879699707031,
+        "y2": 446.87542724609375
+      },
+      "snippet_for_email": "Ko et al. (2011) document how end-user-created 'web applications...do just the opposite [of their intent] if they contain bad links or pages that display incorrectly, resulting in loss of revenue and credibility.' This case motivates accessible software testing education for non-professional developers."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "filename": "requirement-engineering.pdf",
+  "title": "Viewpoints:",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "A good requirements engineer will collect information about whatever is being studied from a number of different sources and will recognise that these sources may have different, often equally valid, perspectives.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This description of expert RE practice is precisely the kind of tacit knowledge that metacognitive scaffolding aims to make explicit for novices — it identifies the cognitive skills that RE education tools, including LLM-based tutors, should target and develop.",
+      "importance": 9,
+      "rect": {
+        "x1": 308.19903564453125,
+        "y1": 657.129150390625,
+        "x2": 402.6889953613281,
+        "y2": 671.8031616210938
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) characterize expert RE as the ability to 'recognise that sources may have different, often equally valid, perspectives' — articulating the tacit metacognitive skill that RE pedagogy and LLM-based tutoring tools must make explicit and teachable for novice software engineers."
+    },
+    {
+      "page": 1,
+      "text": "problems with specifications are probably the principal reason for project failure where systems are delivered late, do not meet the real needs of their users, and perform in an unsatisfactory way",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This foundational finding directly motivates requirements engineering pedagogy — teaching students why RE matters is grounded in decades of empirical failure data, making it essential framing for RE education courses and curriculum design.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) note that 'problems with specifications are probably the principal reason for project failure where systems are delivered late, do not meet the real needs of their users, and perform in an unsatisfactory way.' This motivates the centrality of RE pedagogy in any software engineering curriculum."
+    },
+    {
+      "page": 2,
+      "text": "A viewpoint-based approach to requirements engineering recognises that all information about the system requirements cannot be discovered by considering the system from a single perspective. Rather, we need to collect and organise requirements from a number of different viewpoints.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This multi-perspective principle aligns with metacognitive scaffolding in STEM education, where learners are prompted to consider problems from multiple angles — an LLM tutor could simulate different stakeholder viewpoints to develop students' elicitation skills.",
+      "importance": 8,
+      "rect": {
+        "x1": 87.71499633789062,
+        "y1": 335.17010498046875,
+        "x2": 440.5069580078125,
+        "y2": 349.8441162109375
+      },
+      "snippet_for_email": "As Sommerville & Sawyer (1997) argue, 'all information about the system requirements cannot be discovered by considering the system from a single perspective,' a principle that maps naturally onto metacognitive scaffolding designs where AI tutors simulate diverse stakeholder viewpoints for student practice."
+    },
+    {
+      "page": 1,
+      "text": "Improving the quality of specifications can be achieved in two ways: By improving the requirements engineering process so that errors are not introduced into the specification. By improving the organisation and presentation of the specification itself so that it is more amenable to validation.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This two-pronged framework (process improvement + presentation improvement) provides a clear pedagogical structure for teaching RE — courses and LLM tools can be designed to address both dimensions, making this a useful organizing principle for curriculum and tool design.",
+      "importance": 8,
+      "rect": {
+        "x1": 87.71600341796875,
+        "y1": 624.9640502929688,
+        "x2": 179.7639617919922,
+        "y2": 639.6380615234375
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) identify two dimensions for improving specification quality — process and presentation — noting these are 'more amenable to validation.' This dual framework offers a principled structure for designing RE pedagogy and AI-assisted specification review tools."
+    },
+    {
+      "page": 3,
+      "text": "Recognising these perspectives and reconciling differences between them is essential if the analysis is to be valid. Viewpoint-oriented approaches are simply a means of formalising this intuitive multi-perspective analysis.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The framing of viewpoints as formalizations of intuitive analysis connects to metacognitive scaffolding — making implicit expert reasoning explicit for novice learners is a core goal of scaffolded instruction and worked examples in STEM education.",
+      "importance": 8,
+      "rect": {
+        "x1": 119.26399993896484,
+        "y1": 137.42303466796875,
+        "x2": 440.38714599609375,
+        "y2": 152.0970458984375
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) position viewpoint methods as 'formalising intuitive multi-perspective analysis,' which directly parallels metacognitive scaffolding goals in STEM education — making tacit expert reasoning visible and teachable to novices, a design principle for AI tutoring systems."
+    },
+    {
+      "page": 2,
+      "text": "Viewpoints are entities which may be used to structure the process of requirements elicitation and to structure the requirements specification.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The viewpoint concept directly maps to scaffolding methodologies in RE education — students can be taught elicitation by adopting structured viewpoint roles, offering a pedagogically tractable framework for complex stakeholder analysis exercises.",
+      "importance": 7,
+      "rect": {
+        "x1": 126.48999786376953,
+        "y1": 182.424072265625,
+        "x2": 440.6502380371094,
+        "y2": 197.09808349609375
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) define viewpoints as 'entities which may be used to structure the process of requirements elicitation and to structure the requirements specification,' offering a ready-made scaffolding framework adaptable for RE pedagogy and LLM-assisted elicitation tools."
+    },
+    {
+      "page": 2,
+      "text": "Systems usage is heterogeneous – there is no such thing as a typical user. Viewpoints may organise system requirements from different classes of system end-user and other system stakeholders.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This argument for heterogeneous user representation is directly relevant to end-user programming and accessibility research, highlighting that RE methods must account for diverse user populations including those with accessibility needs.",
+      "importance": 7,
+      "rect": {
+        "x1": 87.72598266601562,
+        "y1": 445.0821533203125,
+        "x2": 440.551025390625,
+        "y2": 459.75616455078125
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) emphasize that 'there is no such thing as a typical user,' and that viewpoints must represent diverse end-user classes — a foundational argument for accessibility-centered RE and end-user programming research agendas."
+    },
+    {
+      "page": 2,
+      "text": "Viewpoints may be used to structure the requirements description and expose conflicts between different requirements.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Conflict exposure through structured viewpoints is highly relevant to software testing education — requirements conflicts are a root cause of defects, and teaching students to detect them via viewpoints parallels validation and verification skills taught in testing courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 87.72598266601562,
+        "y1": 612.128173828125,
+        "x2": 369.094970703125,
+        "y2": 626.8021850585938
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) find that viewpoints can 'expose conflicts between different requirements,' a capability directly relevant to requirements validation pedagogy and software testing education, where students must learn to identify specification defects early."
+    },
+    {
+      "page": 1,
+      "text": "We discuss the practical problems of introducing viewpoint-oriented requirements engineering into industrial software engineering practice and why these have prevented the widespread use of existing approaches.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The gap between academic RE methods and industrial adoption is a persistent open problem — understanding these barriers is essential for researchers designing RE pedagogy that prepares students for real-world practice rather than idealized classroom scenarios.",
+      "importance": 7,
+      "rect": {
+        "x1": 225.74705505371094,
+        "y1": 285.447021484375,
+        "x2": 410.50775146484375,
+        "y2": 297.4530029296875
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) explicitly address 'practical problems of introducing viewpoint-oriented requirements engineering into industrial practice,' identifying adoption barriers that remain a critical research gap for RE education researchers aiming to bridge academic methods and industry needs."
+    },
+    {
+      "page": 1,
+      "text": "We then introduce a new model of viewpoints called Preview. Preview viewpoints are flexible, generic entities which can be used in different ways and in different application domains.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The Preview model's flexibility and domain-generality make it a strong candidate for adaptation into educational tools and LLM-based RE tutors, as domain-agnostic scaffolds are more transferable across student projects and course contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 101.16000366210938,
+        "y1": 318.32403564453125,
+        "x2": 289.2689208984375,
+        "y2": 330.33001708984375
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) introduce the Preview model of 'flexible, generic entities which can be used in different ways and in different application domains,' a design characteristic that makes it directly adaptable for domain-general LLM-assisted RE tutoring and adaptive learning platforms."
+    },
+    {
+      "page": 1,
+      "text": "the novel characteristics of the Preview viewpoints model and the associated processes of requirements discovery, analysis and negotiation",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Requirements discovery, analysis, and negotiation map onto three distinct pedagogical learning objectives that could each be targeted by separate LLM-assisted exercises or scaffolded modules in a RE course, offering a structured decomposition for curriculum designers.",
+      "importance": 7,
+      "rect": {
+        "x1": 175.77001953125,
+        "y1": 340.2840270996094,
+        "x2": 410.6517639160156,
+        "y2": 352.2900085449219
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) decompose RE into 'requirements discovery, analysis and negotiation' as distinct Preview processes — a natural mapping onto progressive scaffolding stages and distinct LLM tutoring interaction modes for RE education research."
+    },
+    {
+      "page": 2,
+      "text": "Viewpoints may be used to encapsulate different models of the system each of which provides some specification information.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Encapsulating partial models within viewpoints mirrors modular worked-example design in educational technology, where learners engage with decomposed sub-problems — this structural parallel could inform how RE exercises are scaffolded in LLM-assisted environments.",
+      "importance": 6,
+      "rect": {
+        "x1": 87.72598266601562,
+        "y1": 580.085205078125,
+        "x2": 440.4629211425781,
+        "y2": 594.7592163085938
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) describe how 'viewpoints may be used to encapsulate different models of the system,' a modular knowledge structure that parallels worked-example decomposition in educational technology and could guide LLM-based RE tutoring tool design."
+    },
+    {
+      "page": 4,
+      "text": "In practice, if too many viewpoints are identified, it is difficult to manage the",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This hints at a known scalability and cognitive load problem in viewpoint-based RE — directly relevant to adaptive learning and scaffolding research, where managing complexity for learners is a central challenge and an open PhD research opportunity.",
+      "importance": 6,
+      "rect": {
+        "x1": 87.72000122070312,
+        "y1": 111.50702667236328,
+        "x2": 268.6479187011719,
+        "y2": 126.1810302734375
+      },
+      "snippet_for_email": "Sommerville & Sawyer (1997) flag that in practice 'if too many viewpoints are identified, it is difficult to manage,' pointing to an unresolved complexity and cognitive load challenge that represents a meaningful research gap for adaptive RE education tools and scaffolded LLM tutors."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

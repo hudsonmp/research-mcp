@@ -1,0 +1,209 @@
+{
+  "filename": "problem-decomppdf.pdf",
+  "title": "arXiv:2511.05764v1  [cs.CY]  7 Nov 2025",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "problem decomposition becomes important for articulating requirements–what should each portion of their code do? Being able to clearly express the requirements of a problem and understand what the program is intended to do is critical for effective prompting",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Explicitly links problem decomposition to requirements elicitation and specification, directly connecting CS1 pedagogy to requirements engineering concepts. Highly relevant to researchers studying RE pedagogy and LLM-assisted programming.",
+      "importance": 10,
+      "rect": {
+        "x1": 341.0677490234375,
+        "y1": 502.91387939453125,
+        "x2": 558.2019653320312,
+        "y2": 511.8802795410156
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) argue that 'problem decomposition becomes important for articulating requirements' and that 'being able to clearly express the requirements of a problem...is critical for effective prompting,' bridging introductory CS education and requirements engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "We created Question Suites, multi-part scaffolded sequences of questions that guide students through a structured problem-solving process from conceptual understanding to architectural design. Each suite begins with a conceptual probe—a non-programming task ensuring that students understood the problem context—followed by component-level tasks (debugging, testing, interface design)",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Introduces a novel scaffolding methodology (Question Suites) for teaching decomposition, directly relevant to researchers studying metacognitive scaffolding, worked examples, and adaptive learning in STEM education.",
+      "importance": 10,
+      "rect": {
+        "x1": 195.7434844970703,
+        "y1": 119.3528823852539,
+        "x2": 295.02899169921875,
+        "y2": 128.31927490234375
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) introduce 'Question Suites, multi-part scaffolded sequences of questions that guide students through a structured problem-solving process from conceptual understanding to architectural design,' offering a replicable methodology for scaffolded CS education research."
+    },
+    {
+      "page": 1,
+      "text": "students can now generate correct code for almost any CS1 question with a single prompt. This capability has caused many to reconsider CS1 learning objectives. These educators are shifting focus away from some of the traditional learning objectives of CS1 courses that emphasize mastering language constructs, debugging syntax errors, and writing code from scratch",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly addresses the paradigm shift caused by LLMs in CS education, establishing why traditional CS1 pedagogy must evolve. Critical context for researchers studying AI/LLMs in programming education.",
+      "importance": 9,
+      "rect": {
+        "x1": 396.32476806640625,
+        "y1": 349.4898681640625,
+        "x2": 558.36865234375,
+        "y2": 358.4562683105469
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) note that 'students can now generate correct code for almost any CS1 question with a single prompt,' prompting a fundamental rethinking of CS1 learning objectives away from syntax mastery toward higher-order design skills."
+    },
+    {
+      "page": 1,
+      "text": "problem decomposition is not consistently taught across introductory computer science courses and is instead often reserved for upper-division software engineering courses. In addition, existing pedagogical materials and assessment formats are not designed for a context where students have powerful code-generation tools available",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a clear curricular gap in decomposition instruction and assessment, especially in the GenAI context. This gap represents a significant PhD research opportunity in CS education and software engineering pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 151.91299438476562,
+        "y1": 82.76910400390625,
+        "x2": 331.710693359375,
+        "y2": 99.98450469970703
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) identify that 'problem decomposition is not consistently taught across introductory computer science courses' and that 'existing pedagogical materials and assessment formats are not designed for a context where students have powerful code-generation tools,' pointing to an open research area."
+    },
+    {
+      "page": 1,
+      "text": "There is not yet a consensus among educators on how to best teach and assess the skill of decomposition, particularly in introductory computing.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly states a lack of scholarly consensus on decomposition pedagogy and assessment, making this a high-priority open research question for PhD students in CS education and requirements engineering pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 92.51046752929688,
+        "y1": 316.9158630371094,
+        "x2": 294.378173828125,
+        "y2": 325.88226318359375
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) confirm that 'there is not yet a consensus among educators on how to best teach and assess the skill of decomposition, particularly in introductory computing,' establishing a clear open research problem suitable for doctoral investigation."
+    },
+    {
+      "page": 2,
+      "text": "we asked students to create Decomposition Diagrams that required students to reason about program design in a purely visual, code-free format. Students created diagrams showing each function required for a program and how these functions related to each other, without needing to implement the functions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Presents a novel code-free, visual assessment modality for program design reasoning, relevant to end-user programming accessibility research and alternative assessment methodologies in educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 142.22955322265625,
+        "y1": 217.98287963867188,
+        "x2": 294.0438537597656,
+        "y2": 227.3941192626953
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) describe a novel assessment in which 'students create Decomposition Diagrams...in a purely visual, code-free format,' enabling reasoning about program architecture without implementation—an approach with implications for end-user programming and accessible CS education."
+    },
+    {
+      "page": 1,
+      "text": "treating architectural thinking as a foundational competency alongside traditional programming skills such as code writing from scratch, code tracing, and code explaining",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Elevates architectural/decomposition thinking to the same status as traditional programming skills in CS1, representing a significant pedagogical reorientation relevant to curriculum design researchers and CS education PhD students.",
+      "importance": 8,
+      "rect": {
+        "x1": 444.88848876953125,
+        "y1": 689.2158813476562,
+        "x2": 558.2042236328125,
+        "y2": 698.1822509765625
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) position 'architectural thinking as a foundational competency alongside traditional programming skills such as code writing from scratch, code tracing, and code explaining,' signaling a major shift in introductory CS curriculum design."
+    },
+    {
+      "page": 2,
+      "text": "component-level tasks (debugging, testing, interface design) that build familiarity with individual pieces, culminating in an architectural decomposition question where students select appropriate helper functions",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Embeds debugging, software testing, and interface design tasks within the scaffolded learning sequence, directly relevant to researchers in software testing education and CS1 curriculum design.",
+      "importance": 8,
+      "rect": {
+        "x1": 212.50526428222656,
+        "y1": 174.14688110351562,
+        "x2": 294.04473876953125,
+        "y2": 183.11328125
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) integrate 'component-level tasks (debugging, testing, interface design)' into their scaffolded Question Suites, offering a model for embedding software testing and interface reasoning education within introductory programming courses."
+    },
+    {
+      "page": 1,
+      "text": "The proliferation of Generative AI (GenAI) tools like GitHub Copilot has caused a paradigm shift in computing education. While novices historically have spent large portions of their programming time writing code from scratch and struggling with syntax, a new reality has emerged",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Establishes the macro-level motivation for the study, directly relevant to AI/LLM in CS education researchers and those examining how generative AI tools are reshaping introductory programming pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 317.6860046386719,
+        "y1": 305.65386962890625,
+        "x2": 558.2058715820312,
+        "y2": 314.6202697753906
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) document that 'the proliferation of Generative AI tools like GitHub Copilot has caused a paradigm shift in computing education,' providing empirical grounding for research on LLM integration in introductory programming courses."
+    },
+    {
+      "page": 1,
+      "text": "existing pedagogical materials and assessment formats are not designed for a context where students have powerful code-generation tools available, leading some to consider course redesigns that include problem decomposition as a key learning objective",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Points toward an ongoing wave of course redesign efforts integrating decomposition as a core learning objective in the GenAI era, representing a rich area for future educational technology and curriculum research.",
+      "importance": 8,
+      "rect": {
+        "x1": 415.0475158691406,
+        "y1": 590.5848999023438,
+        "x2": 491.9264831542969,
+        "y2": 599.55126953125
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) note that the field is actively considering 'course redesigns that include problem decomposition as a key learning objective' in response to GenAI tools, identifying a timely direction for future research in CS education and educational technology."
+    },
+    {
+      "page": 1,
+      "text": "A challenge unique to problem decomposition questions is their necessarily lengthy context, and we detail our approach to addressing this problem using Question Suites: scaffolded sequences of questions that help students understand a question's context before attempting to decompose it.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a specific pedagogical challenge—context length in decomposition assessment—and proposes a scaffolding solution, opening avenues for research on adaptive learning and context management in CS education tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 77.92981719970703,
+        "y1": 371.7098693847656,
+        "x2": 294.0405578613281,
+        "y2": 380.67626953125
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) highlight 'a challenge unique to problem decomposition questions...their necessarily lengthy context,' addressing it with scaffolded Question Suites—a finding with implications for adaptive learning system design in CS education."
+    },
+    {
+      "page": 1,
+      "text": "We outline the learning objectives used to design our questions and describe how we addressed challenges encountered in early iterations. We present our decomposition assessment materials and reflections on them for educators who wish to teach problem decomposition to beginner programmers.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Signals that the paper provides shareable, practitioner-oriented assessment materials and learning objectives, making it a practical resource for CS education researchers designing or studying decomposition curricula.",
+      "importance": 7,
+      "rect": {
+        "x1": 109.7607192993164,
+        "y1": 437.4638671875,
+        "x2": 294.04705810546875,
+        "y2": 446.4302673339844
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) share 'decomposition assessment materials and reflections...for educators who wish to teach problem decomposition to beginner programmers,' offering directly reusable resources for CS education and requirements engineering pedagogy researchers."
+    },
+    {
+      "page": 2,
+      "text": "A seminal contribution is Parnas's work on modularization, which argued for information hiding as the primary criterion for decomposition. This principle dictates",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Grounds the pedagogical work in classical software engineering theory (Parnas's information hiding), connecting CS1 decomposition instruction to foundational software engineering and requirements engineering principles.",
+      "importance": 6,
+      "rect": {
+        "x1": 166.4141387939453,
+        "y1": 513.8729248046875,
+        "x2": 242.87326049804688,
+        "y2": 522.8392944335938
+      },
+      "snippet_for_email": "Srinath et al. (ACE 2026) anchor their decomposition pedagogy in 'Parnas's work on modularization, which argued for information hiding as the primary criterion for decomposition,' linking CS1 instruction to established software engineering theory relevant to RE pedagogy researchers."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

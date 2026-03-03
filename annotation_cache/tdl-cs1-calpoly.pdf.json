@@ -1,0 +1,209 @@
+{
+  "filename": "tdl-cs1-calpoly.pdf",
+  "title": "Test-Driven Learning in Early Programming Courses",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Results from this research indicate that a test-first approach can increase student testing and programmer performance, but that early programmers are very reluctant to adopt a test-first approach, even after having positive experiences using TDD.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is central to software testing education research, revealing a critical gap between positive TDD experiences and actual adoption behavior in novice programmers. It has direct implications for designing scaffolded interventions and motivational frameworks in CS education.",
+      "importance": 9,
+      "rect": {
+        "x1": 88.91045379638672,
+        "y1": 356.5043640136719,
+        "x2": 249.2049560546875,
+        "y2": 365.9150085449219
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) found that 'a test-first approach can increase student testing and programmer performance, but that early programmers are very reluctant to adopt a test-first approach, even after having positive experiences using TDD.' This suggests motivational scaffolding is a critical open problem in testing education."
+    },
+    {
+      "page": 1,
+      "text": "this research demonstrates that TDL can be applied in CS1/2, but suggests that a more pervasive implementation of TDL may be necessary to motivate and establish disciplined testing practice among early programmers.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This conclusion directly identifies a research gap regarding the intensity and pervasiveness of TDL implementation needed for behavior change, opening avenues for adaptive learning and scaffolding research in introductory CS courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 169.25936889648438,
+        "y1": 398.3460388183594,
+        "x2": 294.134033203125,
+        "y2": 407.7566833496094
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) conclude that 'a more pervasive implementation of TDL may be necessary to motivate and establish disciplined testing practice among early programmers,' pointing to an open research opportunity in scaffolded testing pedagogy for CS1/CS2 contexts."
+    },
+    {
+      "page": 1,
+      "text": "Despite the growing interest and tool support for TDD, relatively little has been written regarding how to teach TDD, and whether a test-first or test-last development approach is better in early programming courses.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly stated research gap in TDD pedagogy remains relevant today, especially as LLMs introduce new modalities for teaching testing, debugging, and code verification in introductory courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) identify that 'relatively little has been written regarding how to teach TDD, and whether a test-first or test-last development approach is better in early programming courses'—a gap that remains open and is now intersecting with LLM-based CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Test-driven learning (TDL) has been proposed as a pedagogical approach for teaching TDD without imposing significant additional instruction time.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "TDL as a low-overhead pedagogical methodology is highly relevant to educational technology researchers seeking scalable, time-efficient scaffolding techniques for programming courses, including those exploring LLM-assisted instruction.",
+      "importance": 8,
+      "rect": {
+        "x1": 91.00768280029297,
+        "y1": 262.3580017089844,
+        "x2": 294.1161193847656,
+        "y2": 271.7686462402344
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) describe Test-Driven Learning as 'a pedagogical approach for teaching TDD without imposing significant additional instruction time,' offering a lightweight scaffolding model relevant to novel CS education methodologies."
+    },
+    {
+      "page": 1,
+      "text": "TDL proposes to use automated unit tests in lecture, lab, and exercise examples. TDL may be applied at any level of instruction from beginning programming through professional training courses.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The cross-level applicability of TDL as a worked-example methodology aligns with research interests in scaffolding and worked examples in STEM education, and suggests a framework extensible to LLM-generated test scaffolds.",
+      "importance": 8,
+      "rect": {
+        "x1": 318.1085205078125,
+        "y1": 553.7695922851562,
+        "x2": 557.1475830078125,
+        "y2": 563.18017578125
+      },
+      "snippet_for_email": "According to Janzen & Saiedian (SIGCSE 2008), 'TDL proposes to use automated unit tests in lecture, lab, and exercise examples' and 'may be applied at any level of instruction,' making it a promising scaffold for adaptive CS education systems."
+    },
+    {
+      "page": 1,
+      "text": "The empirical TDD studies in academia have predominately focused on more advanced students in software engineering, capstone, and graduate courses.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap highlights that TDD/TDL research at the CS1/CS2 level is underexplored, making it a fertile PhD research area combining software testing education and early programming pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 541.3018188476562,
+        "y1": 344.551025390625,
+        "x2": 557.1654663085938,
+        "y2": 353.961669921875
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) note that 'empirical TDD studies in academia have predominately focused on more advanced students,' signaling an underexplored area for PhD research in testing education at the introductory programming level."
+    },
+    {
+      "page": 1,
+      "text": "Edwards [5, 4], however, proposed the use of TDD throughout the undergraduate computing curriculum. His work focused on the use of automated grading systems as a mechanism to encourage and assess TDD use while providing rapid student feedback.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Automated grading and rapid feedback connect directly to AI/LLM-assisted code review and assessment research, and represent an existing pedagogical infrastructure that LLM tools could augment for testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 327.0810546875,
+        "y1": 386.3927307128906,
+        "x2": 486.51513671875,
+        "y2": 395.8033752441406
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) reference Edwards' work on 'automated grading systems as a mechanism to encourage and assess TDD use while providing rapid student feedback,' a foundational approach relevant to AI-augmented programming education research."
+    },
+    {
+      "page": 2,
+      "text": "Automated testing and test-first/test-last concepts were presented in week six of a sixteen week CS1 course... Both a test-first and a test-last application of automated unit testing was presented. Students were asked to complete a pre-experiment survey.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The experimental design—introducing testing midway through a course with controlled group assignment—provides a replicable methodological template for CS education researchers studying scaffolded testing interventions or LLM-assisted debugging workflows.",
+      "importance": 7,
+      "rect": {
+        "x1": 64.06742095947266,
+        "y1": 184.15609741210938,
+        "x2": 154.0241241455078,
+        "y2": 193.5667266845703
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) describe a controlled experimental design where 'automated testing and test-first/test-last concepts were presented in week six of a sixteen week CS1 course,' offering a replicable methodology for CS education intervention research."
+    },
+    {
+      "page": 2,
+      "text": "The labs applied the TDL approach of introducing concepts and constructs through the use of automated unit tests. The labs introduced the difference between test-first and test-last programming, and gave students hands-on experience with both approaches.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This hands-on, lab-based TDL implementation exemplifies active learning scaffolding in programming education, directly relevant to researchers designing worked-example or adaptive learning systems for CS1 courses.",
+      "importance": 7,
+      "rect": {
+        "x1": 186.10887145996094,
+        "y1": 351.52294921875,
+        "x2": 294.1340637207031,
+        "y2": 360.93359375
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) describe labs that 'applied the TDL approach of introducing concepts and constructs through the use of automated unit tests,' demonstrating a concrete scaffolded active-learning methodology applicable to introductory programming education research."
+    },
+    {
+      "page": 1,
+      "text": "This experiment was designed to examine the ability of beginning programmers to adopt the test-first and test-last development approaches, and to determine if the approach used affects the quality of software produced at this level.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The dual focus on adoption behavior and software quality outcomes provides a methodological model for PhD research studying how pedagogical interventions translate into measurable skill development among novice programmers.",
+      "importance": 7,
+      "rect": {
+        "x1": 327.0810546875,
+        "y1": 696.7296142578125,
+        "x2": 557.1395874023438,
+        "y2": 706.1401977539062
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) designed their experiment 'to examine the ability of beginning programmers to adopt the test-first and test-last development approaches, and to determine if the approach used affects the quality of software produced,' offering a rigorous methodological template for CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Wellington et al. developed an Eclipse plug-in [13] to simplify the writing of test cases for early programmers.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Tool-based scaffolding for early programmers connects to end-user programming and accessibility research interests, and foreshadows current LLM-based IDE integrations designed to lower barriers to testing and code verification.",
+      "importance": 6,
+      "rect": {
+        "x1": 501.72332763671875,
+        "y1": 449.1602783203125,
+        "x2": 557.1654052734375,
+        "y2": 458.5709228515625
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) reference an 'Eclipse plug-in to simplify the writing of test cases for early programmers,' an early example of accessibility-focused tooling in CS education that parallels current LLM-assisted programming environments."
+    },
+    {
+      "page": 2,
+      "text": "None of the 140 students reported previous experiences with writing automated tests in either a test-first or test-last approach.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of participants with no prior automated testing experience ensures clean measurement of instructional effects, a methodological consideration directly relevant to researchers designing controlled studies of LLM-assisted or scaffolded testing education.",
+      "importance": 6,
+      "rect": {
+        "x1": 263.4464111328125,
+        "y1": 126.87005615234375,
+        "x2": 294.1250915527344,
+        "y2": 136.2806854248047
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) note that 'none of the 140 students reported previous experiences with writing automated tests,' ensuring baseline equivalence—a key methodological control point for replication in LLM-augmented testing education research."
+    },
+    {
+      "page": 1,
+      "text": "TDD gained popularity as a core practice in eXtreme Programming (XP) [2], but is emerging as a stand-alone practice that can be integrated into a variety of development processes.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Positioning TDD as a transferable, process-agnostic practice is relevant to requirements engineering pedagogy, where iterative specification and validation parallel TDD's test-before-implement cycle.",
+      "importance": 6,
+      "rect": {
+        "x1": 449.91119384765625,
+        "y1": 250.4046630859375,
+        "x2": 557.1654663085938,
+        "y2": 259.8153076171875
+      },
+      "snippet_for_email": "Janzen & Saiedian (SIGCSE 2008) note that TDD 'is emerging as a stand-alone practice that can be integrated into a variety of development processes,' highlighting its relevance beyond XP and its potential alignment with requirements validation and specification pedagogy."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 6,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

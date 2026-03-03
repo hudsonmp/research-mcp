@@ -1,0 +1,148 @@
+{
+  "total_notes": 4,
+  "total_authors": 5,
+  "min_similarity": 0.3,
+  "top_k_papers_per_note": 10,
+  "ranked_authors": [
+    {
+      "name": "['Mohammad Amin Zadenoori'",
+      "weighted_score": 0.3706040263175965,
+      "avg_similarity": 0.33691275119781494,
+      "paper_count": 1,
+      "unique_papers": 1,
+      "matching_papers": [
+        {
+          "filename": "llms4re.pdf",
+          "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+          "similarity": 0.33691275119781494
+        }
+      ],
+      "note_alignments": [
+        {
+          "note_title": "Research Ideas on AI in Education",
+          "note_doc_id": "test_doc_1",
+          "similarity": 0.33691275119781494
+        }
+      ]
+    },
+    {
+      "name": "'Jacek D\u0105browski'",
+      "weighted_score": 0.3706040263175965,
+      "avg_similarity": 0.33691275119781494,
+      "paper_count": 1,
+      "unique_papers": 1,
+      "matching_papers": [
+        {
+          "filename": "llms4re.pdf",
+          "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+          "similarity": 0.33691275119781494
+        }
+      ],
+      "note_alignments": [
+        {
+          "note_title": "Research Ideas on AI in Education",
+          "note_doc_id": "test_doc_1",
+          "similarity": 0.33691275119781494
+        }
+      ]
+    },
+    {
+      "name": "'Waad Alhoshan'",
+      "weighted_score": 0.3706040263175965,
+      "avg_similarity": 0.33691275119781494,
+      "paper_count": 1,
+      "unique_papers": 1,
+      "matching_papers": [
+        {
+          "filename": "llms4re.pdf",
+          "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+          "similarity": 0.33691275119781494
+        }
+      ],
+      "note_alignments": [
+        {
+          "note_title": "Research Ideas on AI in Education",
+          "note_doc_id": "test_doc_1",
+          "similarity": 0.33691275119781494
+        }
+      ]
+    },
+    {
+      "name": "'Liping Zhao'",
+      "weighted_score": 0.3706040263175965,
+      "avg_similarity": 0.33691275119781494,
+      "paper_count": 1,
+      "unique_papers": 1,
+      "matching_papers": [
+        {
+          "filename": "llms4re.pdf",
+          "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+          "similarity": 0.33691275119781494
+        }
+      ],
+      "note_alignments": [
+        {
+          "note_title": "Research Ideas on AI in Education",
+          "note_doc_id": "test_doc_1",
+          "similarity": 0.33691275119781494
+        }
+      ]
+    },
+    {
+      "name": "'Alessio Ferrari']",
+      "weighted_score": 0.3706040263175965,
+      "avg_similarity": 0.33691275119781494,
+      "paper_count": 1,
+      "unique_papers": 1,
+      "matching_papers": [
+        {
+          "filename": "llms4re.pdf",
+          "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+          "similarity": 0.33691275119781494
+        }
+      ],
+      "note_alignments": [
+        {
+          "note_title": "Research Ideas on AI in Education",
+          "note_doc_id": "test_doc_1",
+          "similarity": 0.33691275119781494
+        }
+      ]
+    }
+  ],
+  "note_to_papers_mapping": {
+    "test_doc_1": {
+      "title": "Research Ideas on AI in Education",
+      "matches": [
+        {
+          "text": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review Mohammad Amin Zadenoori1a, Jacek D\u0105browski2b, Waad Alhoshan3c, Liping Zhao4d, Alessio Ferrari5e aDepartment of Statistics, University of Padova, Via Cesare Battisti 241, Padova, 35121, Italy bLero, the Research Ireland Centre for Software, University of Limerick, Limerick, V94 T9PX, Ireland cImam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, 13317, Saudi Arabia dUniversity of Manchester, Oxford Road, Manchester, M13 9PL, United Kingdom eUniversity College Dublin (UCD), Belfield, Dublin 4, Dublin, D04 V1W8, Ireland Abstract Large Language Models (LLMs) are finding applications in numerous do- mains, and Requirements Engineering (RE) is increasingly benefiting from their capabilities to assist with complex, language-intensive tasks. This pa- per presents a systematic literature review of 74 primary studies published between 2023 and 2024, examining how LLMs are being applied in RE. The study categorizes the literature according to several dimensions, including publication trends, supported RE activities, prompting strategies, and eval- uation methods. Our findings indicate notable patterns, among which we ob- serve substantial differences compared to previous works leveraging standard Natural Language Processing (NLP) techniques. Most of the studies focus on using LLMs for requirements elicitation and validation, rather than defect detection and classification, which were dominant in the past. Researchers have also broadened their focus and addressed novel tasks, e.g., test gener- ation, exploring the integration of RE with other software engineering (SE) 1amin.zadenoori@unipd.it 2jacek.dabrowski@lero.ie 3wmaboud@imamu.edu.sa 4liping.zhao@manchester.ac.uk 5alessio.ferrari@ucd.ie Preprint submitted to Elsevier September 16, 2025 arXiv:2509.11446v1 [cs.SE] 14 Sep 2025 disciplines. Although requirements specifications remain the primary focus, other artifacts are increasingly considered, including issues from issue track- ing systems, regulations, and technical manuals. The studies mostly rely on GPT-based models, and often use Zero-shot or Few-shot prompting. They are usually evaluated in controlled environments, with limited use in industry settings and limited integration in complex workflows. Our study outlines important future directions, such as leveraging the potential to expand the influence of RE in SE, exploring less-studied tasks, improving prompting methods, and testing in real-world environments, considering the usefulness of these tools, besides their performance. Our contribution also helps re- searchers and practitioners use LLMs more effectively in RE, by providing a list of identified tools leveraging LLMs for RE, as well as datasets. Keywords: Requirements engineering, Large language models, Prompt engineering, Systematic literature review. 1. Introduction The central role of Natural Language Processing (NLP) in Requirements Engineering (RE) has been consistently studied [1, 2]. Early observations, such as Abbott and Moorhead\u2019s [3] assertion that \u201cnatural language is the most suitable language for requirements\u201d, laid the groundwork for its adop- tion in RE. However, traditional NLP approaches\u2014\u2013those preceding the ad- vent of deep learning, such as rule-based systems and statistical methods\u2014\u2013 often struggled to handle the nuances, ambiguities, and complexities inherent in real-world requirements documents. These limitations stemmed from their reliance on predefined rules or shallow statistical models, which lacked the ability to deeply contextualize language. The introduction of deep learning marked a shift in NLP capabilities, en- abling more robust handling of linguistic intricacies through neural network architectures and word embeddings [4]. This evolution progressed further with the development of transformer-based models, exemplified by BERT (Bidirectional Encoder Representations from Transformers) [5], which intro- duced bidirectional context understanding, enhancing tasks like requirements classification [6] and traceability [7] in RE. Generative Large Language Mod- els (LLMs) made another step forward. These models are designed to create new content, such as text, by predicting and generating sequences of words based on vast training data. Prominent examples of LLMs include OpenAI\u2019s 2 GPT models (e.g., ChatGPT [8]), Meta\u2019s LLaMA [9], and DeepSeek-R1 [10]. While BERT, a bidirectional-only",
+          "metadata": {
+            "abstract": "Large Language Models (LLMs) are finding applications in numerous do- mains, and Requirements Engineering (RE) is increasingly benefiting from their capabilities to assist with complex, language-intensive tasks. This pa- per presents a systematic literature review of 74 primary studies published between 2023 and 2024, examining how LLMs are being applied in RE. The study categorizes the literature according to several dimensions, including publication trends, supported RE activities, prompting s",
+            "title": "Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review",
+            "filepath": "/Users/hudsonmitchell-pullman/Desktop/Research/Papers/llms4re.pdf",
+            "authors": "['Mohammad Amin Zadenoori', 'Jacek D\u0105browski', 'Waad Alhoshan', 'Liping Zhao', 'Alessio Ferrari']",
+            "filename": "llms4re.pdf",
+            "chunk_id": "0",
+            "year": "2023",
+            "page": "1"
+          },
+          "similarity": 0.33691275119781494,
+          "id": "llms4re.pdf_0"
+        }
+      ]
+    },
+    "test_doc_2": {
+      "title": "Notes on PhD Student Mentoring",
+      "matches": []
+    },
+    "test_note_1": {
+      "title": "AI in Software Engineering Education",
+      "matches": []
+    },
+    "test_note_2": {
+      "title": "Human-Computer Interaction Research",
+      "matches": []
+    }
+  },
+  "analyzed_at": "2026-02-18T12:10:07.833160"
+}

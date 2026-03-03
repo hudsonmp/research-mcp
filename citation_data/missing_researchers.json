@@ -1,0 +1,345 @@
+{
+  "high_value_missing": [
+    {
+      "name": "Open Access Support",
+      "semantic_score": 5.537,
+      "avg_similarity": 0.395,
+      "paper_count": 14,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.40) across 14 paper(s) in requirements, programming, education",
+      "top_paper": {
+        "filename": "coding-is-hard-used-to-be.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+        "similarity": 0.4810773006715621,
+        "final_score": 0.4810773006715621,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "semantic_score": 5.37,
+      "avg_similarity": 0.413,
+      "paper_count": 13,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.41) across 13 paper(s) in AI/LLM, requirements, education",
+      "top_paper": {
+        "filename": "human-ai-pair-programming.pdf",
+        "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+        "similarity": 0.44852638326943833,
+        "final_score": 0.44852638326943833,
+        "year": "2023",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Total Citations",
+      "semantic_score": 3.942,
+      "avg_similarity": 0.394,
+      "paper_count": 10,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.39) across 10 paper(s) in education, requirements",
+      "top_paper": {
+        "filename": "conversational-programming.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+        "similarity": 0.45915249395535024,
+        "final_score": 0.45915249395535024,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Total Downloads",
+      "semantic_score": 3.942,
+      "avg_similarity": 0.394,
+      "paper_count": 10,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.39) across 10 paper(s) in education, requirements",
+      "top_paper": {
+        "filename": "conversational-programming.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3173574.3174085",
+        "similarity": 0.45915249395535024,
+        "final_score": 0.45915249395535024,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Stanford University",
+      "semantic_score": 3.209,
+      "avg_similarity": 0.357,
+      "paper_count": 9,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.36) across 9 paper(s) in AI/LLM, requirements, programming",
+      "top_paper": {
+        "filename": "ai-teachable-agent.pdf",
+        "title": "Teach AI How to Code: Using Large Language Models as",
+        "similarity": 0.4073434613926029,
+        "final_score": 0.4073434613926029,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Harvard University",
+      "semantic_score": 2.304,
+      "avg_similarity": 0.461,
+      "paper_count": 5,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.46) across 5 paper(s) in education, AI/LLM",
+      "top_paper": {
+        "filename": "cs50-ai-harvard.pdf",
+        "title": "Teaching CS50 with AI",
+        "similarity": 0.4858686247122708,
+        "final_score": 0.4858686247122708,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Federal University",
+      "semantic_score": 1.454,
+      "avg_similarity": 0.364,
+      "paper_count": 4,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.36) across 4 paper(s) in programming, education, requirements",
+      "top_paper": {
+        "filename": "kaosAI.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3701625.3701686",
+        "similarity": 0.4535354830436649,
+        "final_score": 0.4535354830436649,
+        "year": "2026",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Kenneth Koedinger",
+      "semantic_score": 1.251,
+      "avg_similarity": 0.417,
+      "paper_count": 3,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.42) across 3 paper(s) in AI/LLM, programming",
+      "top_paper": {
+        "filename": "human-ai-pair-programming.pdf",
+        "title": " Is AI the better programming partner?  Human-Human Pair Programming vs. Human-AI pAIr Programming",
+        "similarity": 0.44852638326943833,
+        "final_score": 0.44852638326943833,
+        "year": "2023",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Chenyang Yang",
+      "semantic_score": 1.134,
+      "avg_similarity": 0.378,
+      "paper_count": 3,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.38) across 3 paper(s) in AI/LLM, programming, requirements",
+      "top_paper": {
+        "filename": "rope.pdf",
+        "title": "What Should We Engineer in Prompts? Training Humans in",
+        "similarity": 0.4355793444173803,
+        "final_score": 0.4355793444173803,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "La Jolla",
+      "semantic_score": 0.982,
+      "avg_similarity": 0.491,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.49) across 2 paper(s) in AI/LLM, programming, requirements",
+      "top_paper": {
+        "filename": "3568813.3600138.pdf",
+        "title": "From \"Ban It Till We Understand It\" to \"Resistance is Futile\":  How University Programming Instructors Plan to Adapt as More Students Use AI Code Generation and Explanation Tools such as ChatGPT and GitHub Copilot",
+        "similarity": 0.4912185946052479,
+        "final_score": 0.4912185946052479,
+        "year": "2023",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Daniel Zingaro",
+      "semantic_score": 0.924,
+      "avg_similarity": 0.462,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.46) across 2 paper(s) in AI/LLM",
+      "top_paper": {
+        "filename": "cs1-llm.pdf",
+        "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+        "similarity": 0.5162938509438569,
+        "final_score": 0.5162938509438569,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Leo Porter",
+      "semantic_score": 0.924,
+      "avg_similarity": 0.462,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.46) across 2 paper(s) in AI/LLM",
+      "top_paper": {
+        "filename": "cs1-llm.pdf",
+        "title": "CS1-LLM: Integrating LLMs into CS1 Instruction",
+        "similarity": 0.5162938509438569,
+        "final_score": 0.5162938509438569,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "North Carolina State",
+      "semantic_score": 0.883,
+      "avg_similarity": 0.442,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s) in AI/LLM, programming",
+      "top_paper": {
+        "filename": "3626253.3635592.pdf",
+        "title": "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises",
+        "similarity": 0.44172102002841906,
+        "final_score": 0.44172102002841906,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "University College Dublin",
+      "semantic_score": 0.881,
+      "avg_similarity": 0.44,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s)",
+      "top_paper": {
+        "filename": "coding-is-hard-used-to-be.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+        "similarity": 0.4810773006715621,
+        "final_score": 0.4810773006715621,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Abilene Christian University",
+      "semantic_score": 0.881,
+      "avg_similarity": 0.44,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.44) across 2 paper(s)",
+      "top_paper": {
+        "filename": "coding-is-hard-used-to-be.pdf",
+        "title": "Latest updates: h\ue03cps://dl.acm.org/doi/10.1145/3545945.3569759",
+        "similarity": 0.4810773006715621,
+        "final_score": 0.4810773006715621,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Hua Shen",
+      "semantic_score": 0.802,
+      "avg_similarity": 0.401,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.40) across 2 paper(s) in AI/LLM",
+      "top_paper": {
+        "filename": "rope.pdf",
+        "title": "What Should We Engineer in Prompts? Training Humans in",
+        "similarity": 0.4355793444173803,
+        "final_score": 0.4355793444173803,
+        "year": "2025",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Ann Arbor",
+      "semantic_score": 0.754,
+      "avg_similarity": 0.377,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.38) across 2 paper(s) in AI/LLM, programming",
+      "top_paper": {
+        "filename": "2302.07427v2.pdf",
+        "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+        "similarity": 0.38782114964006253,
+        "final_score": 0.38782114964006253,
+        "year": "2023",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "Ton de Jong",
+      "semantic_score": 0.74,
+      "avg_similarity": 0.37,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.37) across 2 paper(s) in requirements, education",
+      "top_paper": {
+        "filename": "1-s2.0-S1747938X23000295-main.pdf",
+        "title": "Let's talk evidence \u2013 The case for combining inquiry-based and direct instruction",
+        "similarity": 0.3838485903704329,
+        "final_score": 0.3838485903704329,
+        "year": "2023",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "United States",
+      "semantic_score": 0.715,
+      "avg_similarity": 0.358,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.36) across 2 paper(s) in AI/LLM, programming",
+      "top_paper": {
+        "filename": "ai-teachable-agent.pdf",
+        "title": "Teach AI How to Code: Using Large Language Models as",
+        "similarity": 0.4073434613926029,
+        "final_score": 0.4073434613926029,
+        "year": "2024",
+        "is_priority": false
+      }
+    },
+    {
+      "name": "San Luis Obispo",
+      "semantic_score": 0.616,
+      "avg_similarity": 0.308,
+      "paper_count": 2,
+      "citation_count": 0,
+      "institution": "Unknown",
+      "why_relevant": "High semantic match (avg: 0.31) across 2 paper(s)",
+      "top_paper": {
+        "filename": "test-first-re.pdf",
+        "title": "A Model of How Students Engineer Test Cases With Feedback",
+        "similarity": 0.3080329948583911,
+        "final_score": 0.3080329948583911,
+        "year": "2025",
+        "is_priority": false
+      }
+    }
+  ],
+  "explanation": "Researchers with high semantic scores but not in citation-based top 15"
+}

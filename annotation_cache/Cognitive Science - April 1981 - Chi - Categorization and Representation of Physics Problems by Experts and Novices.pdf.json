@@ -1,0 +1,194 @@
+{
+  "filename": "Cognitive Science - April 1981 - Chi - Categorization and Representation of Physics Problems by Experts and Novices.pdf",
+  "title": "Categorization",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "experts initially abstract physics principles to approach and solve a problem representation, whereas novices base their representation and approaches on the problem's literal features.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This principle-vs-surface distinction maps directly onto CS education: novice programmers focus on syntactic/literal code features while experts see underlying algorithmic principles, informing how LLM-based tutors should scaffold code review and debugging tasks.",
+      "importance": 10,
+      "rect": {
+        "x1": 319.4415283203125,
+        "y1": 360.90826416015625,
+        "x2": 346.1447448730469,
+        "y2": 371.5567626953125
+      },
+      "snippet_for_email": "Chi et al. (1981) demonstrated that 'experts initially abstract physics principles to approach and solve a problem representation, whereas novices base their representation and approaches on the problem's literal features.' This expert-novice distinction is foundational for designing adaptive LLM-based programming tutors."
+    },
+    {
+      "page": 1,
+      "text": "experts and novices begin their problem representations with specifiobly different problem categories, and completion of the representations depends on the knowledge associated with the categories.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This core finding about expert-novice differences in problem categorization directly informs how CS educators might scaffold programming and debugging instruction, as novices and experts literally see problems differently at a representational level.",
+      "importance": 9,
+      "rect": {
+        "x1": 139.80101013183594,
+        "y1": 341.4678649902344,
+        "x2": 345.822509765625,
+        "y2": 352.1163635253906
+      },
+      "snippet_for_email": "Chi, Feltovich, and Glaser (1981) found that 'experts and novices begin their problem representations with specifiably different problem categories, and completion of the representations depends on the knowledge associated with the categories.' This has direct implications for designing scaffolded CS education curricula."
+    },
+    {
+      "page": 2,
+      "text": "the representation is constructed in the context of the knowledge available for a particular type of problem. The knowledge useful for a particular problem is indexed when a given physics problem is categorized as a specific type.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This knowledge-indexing hypothesis underpins the design of worked examples and scaffolding systems: adaptive learning tools for CS students should help them build correct categorical schemas that index relevant programming or testing knowledge.",
+      "importance": 9,
+      "rect": {
+        "x1": 287.5228576660156,
+        "y1": 496.32470703125,
+        "x2": 370.4872131347656,
+        "y2": 509.9981994628906
+      },
+      "snippet_for_email": "Chi et al. (1981) hypothesize that 'the representation is constructed in the context of the knowledge available for a particular type of problem,' with knowledge indexed upon categorization. This has significant implications for designing adaptive scaffolding in CS education platforms."
+    },
+    {
+      "page": 1,
+      "text": "expert-novice differences may be related to poorly formed, qualitatively different, or nonexistent categories in the novice representation.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identifies a clear research gap transferable to CS education: we need to understand what categorical schemas novice programmers, requirements engineers, and software testers hold, and how to remediate poorly formed ones—an open PhD research opportunity.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Chi et al. (1981) identify that 'expert-novice differences may be related to poorly formed, qualitatively different, or nonexistent categories in the novice representation.' Investigating analogous categorical deficits in CS students—particularly in requirements elicitation and software testing—represents a compelling PhD research direction."
+    },
+    {
+      "page": 1,
+      "text": "problem schemata exist and can be viewed as interrelated sets of knowledge that unify superficially disparate problems by some underlying features.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The concept of problem schemata as unifying structures is foundational for metacognitive scaffolding in STEM education and directly relevant to designing LLM prompts or tutoring systems that help students build appropriate schemas for programming or testing problems.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Chi et al. (1981) establish that 'problem schemata exist and can be viewed as interrelated sets of knowledge that unify superficially disparate problems by some underlying features.' This schema theory directly informs the design of metacognitive scaffolding tools for CS education, including LLM-based tutors."
+    },
+    {
+      "page": 2,
+      "text": "the quality of a problem representation influences the ease with which a problem can be solved (Hayes & Simon, 1976; Newell & Simon, 1972). In physics, Simon and Simon (1978) have attributed the expert's 'physical intuition' to the quality of the problem representation.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Problem representation quality as a predictor of solution success is directly relevant to requirements engineering pedagogy, where eliciting and specifying requirements well is essentially a representational task that novice students struggle with.",
+      "importance": 8,
+      "rect": {
+        "x1": 207.11932373046875,
+        "y1": 229.92596435546875,
+        "x2": 252.58663940429688,
+        "y2": 243.59945678710938
+      },
+      "snippet_for_email": "Chi et al. (1981) note that 'the quality of a problem representation influences the ease with which a problem can be solved,' attributing expert intuition to representational quality. This foundational insight supports research into how students represent software requirements before attempting specification."
+    },
+    {
+      "page": 2,
+      "text": "canonical object frame is a knowledge structure that augments the information about an object stated in a problem with associated information from the knowledge base.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The canonical object frame concept is directly analogous to how LLMs and knowledge-based tutoring systems could represent requirements entities or code components, bridging classical cognitive science to modern AI-assisted educational technology design.",
+      "importance": 8,
+      "rect": {
+        "x1": 327.78558349609375,
+        "y1": 357.3655090332031,
+        "x2": 370.2366638183594,
+        "y2": 371.03900146484375
+      },
+      "snippet_for_email": "Chi et al. (1981) describe the 'canonical object frame' as 'a knowledge structure that augments the information about an object stated in a problem with associated information from the knowledge base.' This construct offers a theoretical grounding for how LLM-based CS tutors might represent and scaffold student understanding of code or requirements objects."
+    },
+    {
+      "page": 3,
+      "text": "much of expert power lies in the expert's ability to quickly establish correspondence between externally presented events and internal models for these events.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This characterization of expert power as pattern-matching to internal models is highly relevant to end-user programming and accessibility research, where the goal is often to help non-expert users build sufficient internal models to interact with software systems effectively.",
+      "importance": 8,
+      "rect": {
+        "x1": 134.75030517578125,
+        "y1": 94.4573974609375,
+        "x2": 298.9090881347656,
+        "y2": 107.96414184570312
+      },
+      "snippet_for_email": "Chi et al. (1981) argue that 'much of expert power lies in the expert's ability to quickly establish correspondence between externally presented events and internal models for these events.' This insight is particularly relevant for end-user programming research, where building adequate internal models is the central accessibility challenge."
+    },
+    {
+      "page": 1,
+      "text": "A problem representation is a cognitive structure corresponding to a problem, constructed by a solver on the basis of his domain-related knowledge and its organization.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This foundational definition of problem representation provides a theoretical anchor for designing CS education research studies, particularly in requirements engineering where the 'problem' is the client's need and the representation is the specification artifact.",
+      "importance": 8,
+      "rect": {
+        "x1": 269.7382507324219,
+        "y1": 370.6275329589844,
+        "x2": 341.8606872558594,
+        "y2": 381.2760314941406
+      },
+      "snippet_for_email": "Chi et al. (1981) define a problem representation as 'a cognitive structure corresponding to a problem, constructed by a solver on the basis of his domain-related knowledge and its organization.' This definition provides a rigorous theoretical foundation for studying how CS students construct requirements specifications or mental models of code behavior."
+    },
+    {
+      "page": 3,
+      "text": "Hinsley, Hayes, and Simon (1978) found that college students can categorize algebra word problems into types, and that this categorization can occur very quickly, sometimes even after reading just the first phrase of the problem statement.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Rapid problem categorization parallels how expert software engineers quickly recognize requirement patterns or bug types, suggesting that training pattern recognition early is critical—relevant to both requirements pedagogy and software testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 154.09669494628906,
+        "y1": 152.17709350585938,
+        "x2": 372.1165771484375,
+        "y2": 165.683837890625
+      },
+      "snippet_for_email": "Citing Hinsley et al. (1978), Chi et al. (1981) note that problem categorization 'can occur very quickly, sometimes even after reading just the first phrase.' This rapid schema activation has implications for understanding how expert developers recognize requirement smells or bug patterns, and how to teach this skill."
+    },
+    {
+      "page": 2,
+      "text": "a representation can contain embellishments, inferences, and abstractions (Heller & Greeno, 1979). Since embellishment is one way of judging a solver's 'understanding' of a problem (Greeno, 1977), it is possible that with increasing experience in a domain, the representation becomes more enriched.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The idea that richer problem representations signal deeper understanding is directly applicable to assessing student understanding in requirements engineering and software testing education, and could inform how AI systems evaluate student-generated specifications or test cases.",
+      "importance": 7,
+      "rect": {
+        "x1": 287.0524597167969,
+        "y1": 90.7256088256836,
+        "x2": 366.8324279785156,
+        "y2": 104.39910888671875
+      },
+      "snippet_for_email": "Chi et al. (1981) note that a problem representation 'can contain embellishments, inferences, and abstractions,' and that 'with increasing experience in a domain, the representation becomes more enriched.' This developmental view of representational richness could inform automated assessment of student-generated requirements specifications using LLMs."
+    },
+    {
+      "page": 3,
+      "text": "from research in medical diagnosis, there is evidence to suggest that expert diagnosticians represent particular cases by general categories, and that these categories facilitate the formation of hypotheses during diagnosis",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The parallel to medical diagnosis makes this framework transferable to software debugging and testing education, where expert testers similarly form categorical hypotheses about fault types—a direct PhD research opportunity in software testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 303.1173400878906,
+        "y1": 314.057373046875,
+        "x2": 372.4032897949219,
+        "y2": 327.5641174316406
+      },
+      "snippet_for_email": "Chi et al. (1981) draw on medical diagnosis research showing that 'expert diagnosticians represent particular cases by general categories, and that these categories facilitate the formation of hypotheses.' This parallel strongly supports investigating categorical hypothesis formation in software debugging and testing education as a PhD research focus."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

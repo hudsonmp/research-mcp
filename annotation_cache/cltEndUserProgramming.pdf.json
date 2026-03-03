@@ -1,0 +1,209 @@
+{
+  "filename": "cltEndUserProgramming.pdf",
+  "title": "Cognitive Load Theory in Computing Education",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "the most common reason to cite CLT is to mention it briefly as a design influence; authors predominantly cite old versions of the theory; hypotheses phrased in terms of cognitive load components are rare; and only a small selection of cognitive load measures have been applied, sparsely.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding reveals a systemic gap in rigor when applying cognitive load theory in computing education, directly relevant to researchers designing scaffolded learning environments for programming or requirements engineering pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 168.05392456054688,
+        "y1": 237.94052124023438,
+        "x2": 440.4793701171875,
+        "y2": 246.90692138671875
+      },
+      "snippet_for_email": "Duran et al. (2022) found that 'the most common reason to cite CLT is to mention it briefly as a design influence; authors predominantly cite old versions of the theory; hypotheses phrased in terms of cognitive load components are rare.' This suggests substantial room for more rigorous CLT-based instructional design research in CS education contexts. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 2,
+      "text": "explore themes such as collaborative CLT and individual differences in working-memory capacity.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This recommendation opens explicit research opportunities for PhD students investigating adaptive or collaborative learning systems in CS education, including AI-driven adaptive scaffolding for programming or requirements elicitation tasks.",
+      "importance": 8,
+      "rect": {
+        "x1": 289.8893737792969,
+        "y1": 314.64984130859375,
+        "x2": 440.7095642089844,
+        "y2": 323.6162414550781
+      },
+      "snippet_for_email": "Duran et al. (2022) recommend future CER studies 'explore themes such as collaborative CLT and individual differences in working-memory capacity,' pointing to fertile PhD-level research directions in adaptive and collaborative CS education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 3,
+      "text": "Worked examples, which present a solution for the learner to study, remain the quintessential CLT-based learning activity.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Worked examples are a foundational methodology directly applicable to teaching programming, debugging, and code review—areas where LLMs can generate or annotate examples, making this highly relevant to AI-assisted CS education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 254.37704467773438,
+        "y1": 148.21383666992188,
+        "x2": 440.30316162109375,
+        "y2": 158.1764373779297
+      },
+      "snippet_for_email": "Duran et al. (2022) note that 'worked examples, which present a solution for the learner to study, remain the quintessential CLT-based learning activity,' a finding with direct implications for LLM-generated instructional content in programming education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 3,
+      "text": "the self-explanation effect, which recommends prompting students to generate explanations (to themselves) of how they reason about concepts and procedures.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Self-explanation is a core metacognitive scaffolding technique directly relevant to teaching requirements elicitation and specification, where students must articulate their reasoning about stakeholder needs and system constraints.",
+      "importance": 8,
+      "rect": {
+        "x1": 216.88681030273438,
+        "y1": 231.89666748046875,
+        "x2": 378.79498291015625,
+        "y2": 241.85926818847656
+      },
+      "snippet_for_email": "Duran et al. (2022) highlight 'the self-explanation effect, which recommends prompting students to generate explanations (to themselves) of how they reason about concepts and procedures,' a principle applicable to metacognitive scaffolding in requirements engineering pedagogy. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 21,
+      "text": "the expertise reversal effect explains why the effects vanish or even reverse for learners with prior knowledge of the topic; for instance, high-prior-knowledge learners may benefit more from problem-solving practice than from worked examples.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The expertise reversal effect is foundational for adaptive learning system design, suggesting that LLM-based tutors or scaffolded programming environments must dynamically adjust support based on learner expertise level.",
+      "importance": 8,
+      "rect": {
+        "x1": 113.92530822753906,
+        "y1": 219.94454956054688,
+        "x2": 196.1636199951172,
+        "y2": 229.9071502685547
+      },
+      "snippet_for_email": "Duran et al. (2022) explain that 'the expertise reversal effect explains why the effects vanish or even reverse for learners with prior knowledge,' a critical consideration for designing adaptive LLM-based tutoring systems in programming and software engineering education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 2,
+      "text": "studies in CER explain which version of the theory they use and why; clearly distinguish between load components (e.g., intrinsic and extraneous load); phrase hypotheses in terms of load components a priori",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "These methodological recommendations provide concrete guidance for PhD students designing CLT-informed studies in CS education, ensuring theoretical rigor when studying interventions like LLM tutors or scaffolded requirements elicitation exercises.",
+      "importance": 8,
+      "rect": {
+        "x1": 120.70683288574219,
+        "y1": 281.7718505859375,
+        "x2": 410.359375,
+        "y2": 290.7382507324219
+      },
+      "snippet_for_email": "Duran et al. (2022) recommend that CER studies 'clearly distinguish between load components (e.g., intrinsic and extraneous load); phrase hypotheses in terms of load components a priori,' offering a rigorous methodological framework for PhD researchers studying instructional interventions in CS education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 3,
+      "text": "the split-attention effect, which recommends that pieces of related information are presented in integrated format so that the learner's working memory is not burdened by having to connect the information",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Split-attention effects are critical for designing accessible end-user programming environments and educational tools for software testing, where learners must simultaneously process code, test results, and feedback.",
+      "importance": 7,
+      "rect": {
+        "x1": 207.25592041015625,
+        "y1": 172.11807250976562,
+        "x2": 440.31207275390625,
+        "y2": 182.08067321777344
+      },
+      "snippet_for_email": "Duran et al. (2022) describe 'the split-attention effect, which recommends that pieces of related information are presented in integrated format,' an instructional design principle with direct implications for end-user programming interfaces and software testing education tools. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 3,
+      "text": "CLT has influenced example-based learning, course design, the design of learning materials and visualizations, practice tasks such as Parsons problems, and complexity analysis of program code, among other things.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage maps the existing CLT influence across CS education research areas, helping researchers identify where CLT-informed approaches have already been applied and where gaps remain, such as in requirements engineering or software testing pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 103.78339385986328,
+        "y1": 363.4059753417969,
+        "x2": 277.1127624511719,
+        "y2": 373.3685607910156
+      },
+      "snippet_for_email": "Duran et al. (2022) document that 'CLT has influenced example-based learning, course design, the design of learning materials and visualizations, practice tasks such as Parsons problems, and complexity analysis of program code,' revealing areas still underexplored such as requirements engineering and software testing education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 1,
+      "text": "the isolated-elements effect, which recommends that the pieces of very complex information are first learned in isolation before integrating them",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Isolated-elements effect is directly applicable to scaffolding complex topics like requirements validation or software testing, where breaking down interacting elements (e.g., test cases, specifications, edge cases) before integration is pedagogically beneficial.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Duran et al. (2022) describe 'the isolated-elements effect, which recommends that the pieces of very complex information are first learned in isolation before integrating them,' a scaffolding approach applicable to requirements engineering and software testing pedagogy. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 1,
+      "text": "Nelson and Ko argued that computing education researchers have typically failed to acknowledge the theory's limitations.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap signals a need for more theoretically rigorous CER studies, creating an opportunity for PhD researchers to contribute critically reflective CLT-informed studies in areas like AI-assisted programming education or requirements pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Duran et al. (2022) cite prior work arguing that 'computing education researchers have typically failed to acknowledge the theory's limitations,' highlighting a research gap that PhD students could address through more rigorous CLT application in novel CS education contexts. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 2,
+      "text": "accompany cognitive load measures with complementary constructs, such as motivation; and explore themes such as collaborative CLT and individual differences in working-memory capacity.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Integrating motivation with cognitive load measures is particularly relevant for end-user programming and accessibility research, where learner affect and engagement are critical factors alongside cognitive demands.",
+      "importance": 7,
+      "rect": {
+        "x1": 343.8472900390625,
+        "y1": 303.6875305175781,
+        "x2": 440.4512023925781,
+        "y2": 312.6539306640625
+      },
+      "snippet_for_email": "Duran et al. (2022) recommend that future CER studies 'accompany cognitive load measures with complementary constructs, such as motivation,' a direction relevant to understanding learner engagement in end-user programming and accessible educational technology. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 2,
+      "text": "look further into validating different measures of cognitive load",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The lack of validated cognitive load measures in CER is a critical gap for researchers developing and evaluating novel educational technologies, including AI-driven coding tutors and adaptive requirements engineering learning environments.",
+      "importance": 7,
+      "rect": {
+        "x1": 100.9619369506836,
+        "y1": 303.6875305175781,
+        "x2": 338.8709411621094,
+        "y2": 312.6539306640625
+      },
+      "snippet_for_email": "Duran et al. (2022) identify the need to 'look further into validating different measures of cognitive load' as a key gap in CER, an important consideration for PhD researchers evaluating AI-assisted or adaptive learning systems in CS education. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    },
+    {
+      "page": 1,
+      "text": "Cognitive load theory (CLT) is a theoretical framework that informs instructional design by explaining how learning is affected by the limitations of the human cognitive architecture.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Establishing CLT as an instructional design framework grounds its applicability across all identified research interests, from LLM-based tutoring to metacognitive scaffolding and end-user programming accessibility.",
+      "importance": 6,
+      "rect": {
+        "x1": 44.29999923706055,
+        "y1": 135.58599853515625,
+        "x2": 162.7039794921875,
+        "y2": 151.01800537109375
+      },
+      "snippet_for_email": "Duran et al. (2022) establish that 'cognitive load theory is a theoretical framework that informs instructional design by explaining how learning is affected by the limitations of the human cognitive architecture,' providing a theoretical basis for designing AI-assisted and scaffolded CS education tools. (ACM TOCE, Vol. 22, No. 4, https://doi.org/10.1145/3483843)"
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 1,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 2
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "filename": "coding-is-hard-used-to-be.pdf",
+  "title": "Programming Is Hard - Or at Least It Used to Be: Educational",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "writing' code that will suffice to pass traditional first-year (CS1 and even CS2) programming assignments and even exams seems to have become much easier",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly challenges the foundational assumption of introductory CS education, signaling that LLMs have crossed a threshold of practical usefulness for students. It is a critical provocation for researchers designing AI-integrated CS1/CS2 curricula.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) note that 'writing code that will suffice to pass traditional first-year (CS1 and even CS2) programming assignments and even exams seems to have become much easier,' underscoring the urgency for CS educators to rethink assessment and pedagogy."
+    },
+    {
+      "page": 3,
+      "text": "What does an introductory computing course look like when we can assume that students will be able to easily auto-generate code solutions to their lab and assignment tasks by merely pasting problem descriptions into an AI-powered tool?",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This open question is a direct call for empirical research on curriculum redesign in the LLM era, highly relevant to researchers studying AI in CS education and requirements engineering pedagogy (where problem articulation is key). It also touches on end-user programming accessibility.",
+      "importance": 9,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 283.7362060546875,
+        "x2": 294.0309753417969,
+        "y2": 292.70220947265625
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) pose the central research question: 'What does an introductory computing course look like when we can assume that students will be able to easily auto-generate code solutions to their lab and assignment tasks by merely pasting problem descriptions into an AI-powered tool?' This gap represents a rich area for PhD-level investigation."
+    },
+    {
+      "page": 3,
+      "text": "these tools stand to change how programming is taught and learned – potentially significantly – in the near-term, and that they present multiple opportunities and challenges that warrant immediate discussion as we adapt to the use of these tools proliferating",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing establishes the paper as a foundational position piece relevant to researchers across AI in CS education, novel educational technology methodologies, and software engineering pedagogy. It signals community-wide urgency for new research programs.",
+      "importance": 8,
+      "rect": {
+        "x1": 78.33040618896484,
+        "y1": 338.53118896484375,
+        "x2": 294.0346374511719,
+        "y2": 347.4971923828125
+      },
+      "snippet_for_email": "In their SIGCSE 2023 position paper, Becker et al. argue that AI code generation tools 'stand to change how programming is taught and learned – potentially significantly – in the near-term,' calling for immediate, concerted research efforts across the computing education community."
+    },
+    {
+      "page": 2,
+      "text": "the community needs to act quickly in deciding what possible opportunities can and should be leveraged and how, while also working on overcoming otherwise mitigating the possible challenges",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This is an explicit call to action for the CS education research community, identifying a gap between the pace of tool deployment and the pace of pedagogical adaptation. It motivates PhD-level work on scaffolding, assessment redesign, and adaptive learning with LLMs.",
+      "importance": 8,
+      "rect": {
+        "x1": 190.04495239257812,
+        "y1": 471.27923583984375,
+        "x2": 294.036376953125,
+        "y2": 480.2452392578125
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) argue that 'the community needs to act quickly in deciding what possible opportunities can and should be leveraged and how,' directly inviting researchers to contribute empirical studies and novel methodologies at the intersection of AI tools and CS pedagogy."
+    },
+    {
+      "page": 3,
+      "text": "It is already evident that some computing students are using AI code generation during the completion of course work.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This observational finding establishes that LLM use in student coursework is not hypothetical but already occurring, creating an empirical baseline and ethical urgency for researchers studying academic integrity, metacognitive scaffolding, and authentic assessment in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 115.56997680664062,
+        "y1": 130.3112030029297,
+        "x2": 294.0362548828125,
+        "y2": 139.27720642089844
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) report that 'it is already evident that some computing students are using AI code generation during the completion of course work,' establishing an empirical baseline that motivates immediate research into pedagogical and policy responses."
+    },
+    {
+      "page": 2,
+      "text": "without quick, deliberate, and concerted efforts, educators will lose advantage in helping shape what opportunities come to be, and what challenges will endure",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This passage frames a window-of-opportunity argument for the research community, motivating urgent empirical and design-based research. It is especially relevant for PhD students seeking timely, high-impact research problems in CS education and educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.46699905395508,
+        "y1": 526.0731811523438,
+        "x2": 294.0375061035156,
+        "y2": 535.0391845703125
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) warn that 'without quick, deliberate, and concerted efforts, educators will lose advantage in helping shape what opportunities come to be, and what challenges will endure,' making this a compelling call for PhD-level research in AI-integrated CS education."
+    },
+    {
+      "page": 3,
+      "text": "how will this affect the delivery of computing curricula in general? Our view is that these tools stand to change how programming is taught and learned – potentially significantly – in the near-term",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The curriculum-level question opens space for research on requirements engineering pedagogy (how do we teach students to specify problems if code generation handles implementation?) and metacognitive scaffolding when students use AI as a cognitive partner.",
+      "importance": 8,
+      "rect": {
+        "x1": 261.4845275878906,
+        "y1": 316.61322021484375,
+        "x2": 294.03265380859375,
+        "y2": 325.5792236328125
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) pose the curriculum-level question of 'how will this affect the delivery of computing curricula in general,' a gap that encompasses requirements specification pedagogy, scaffolding design, and the role of metacognition when AI handles routine code generation."
+    },
+    {
+      "page": 2,
+      "text": "The introductory programming sequence has been the focus of much research in computing education. The recent advent of several viable and freely-available AI-driven code generation tools present several immediate opportunities and challenges in this domain.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage situates the paper squarely at the intersection of LLMs and CS education research, making it directly relevant to researchers studying AI-assisted programming instruction and PhD students seeking to position their work in an active research stream.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.52899932861328,
+        "y1": 427.4432067871094,
+        "x2": 294.0326232910156,
+        "y2": 436.4092102050781
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) open by noting that 'the recent advent of several viable and freely-available AI-driven code generation tools present several immediate opportunities and challenges' in introductory programming education, framing a vibrant research agenda for the community."
+    },
+    {
+      "page": 3,
+      "text": "advantages such systems claim to provide include making 'programming more productive and accessible'",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The accessibility claim directly connects AI code generation to end-user programming and lowering barriers for non-expert users, a key research interest. This is relevant both to accessibility research and to requirements engineering education where non-programmers must articulate system needs.",
+      "importance": 7,
+      "rect": {
+        "x1": 205.2364501953125,
+        "y1": 451.8702087402344,
+        "x2": 294.03466796875,
+        "y2": 460.8362121582031
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) highlight that AI code generation tools claim to make 'programming more productive and accessible,' a claim with significant implications for end-user programming research and for broadening participation in computing."
+    },
+    {
+      "page": 2,
+      "text": "With this paper we aim to seed this discussion within the computing education community.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The explicit 'seed' framing identifies this paper as a foundational position piece rather than a completed empirical study, signaling that many research questions it raises remain open — ideal for PhD students seeking to build on it with empirical follow-up work.",
+      "importance": 7,
+      "rect": {
+        "x1": 162.06741333007812,
+        "y1": 547.9912109375,
+        "x2": 294.038330078125,
+        "y2": 556.9572143554688
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) explicitly frame their work as intended to 'seed this discussion within the computing education community,' indicating that the empirical and methodological questions they raise remain open for follow-on PhD-level research."
+    },
+    {
+      "page": 3,
+      "text": "Three large-scale AI-powered code generation tools – OpenAI Codex, DeepMind AlphaCode, and Amazon CodeWhisperer – as well as many others, have recently come into the spotlight.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This enumeration of specific tools grounds the paper empirically and provides a concrete landscape for researchers designing studies on LLM-assisted programming education, code review, or debugging instruction.",
+      "importance": 6,
+      "rect": {
+        "x1": 232.6859893798828,
+        "y1": 418.9931945800781,
+        "x2": 294.0345764160156,
+        "y2": 427.9591979980469
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) survey the landscape of AI code generation tools including 'OpenAI Codex, DeepMind AlphaCode, and Amazon CodeWhisperer,' providing a useful baseline taxonomy for researchers designing LLM-integrated CS education studies."
+    },
+    {
+      "page": 3,
+      "text": "Although long-sought, viable AI-driven code generation has only become a reality for the general public since 2021.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This historical marker is important for framing the novelty and recency of the research area, helping PhD students and researchers position their work as addressing a genuinely emergent phenomenon in CS education and software engineering.",
+      "importance": 6,
+      "rect": {
+        "x1": 53.48400115966797,
+        "y1": 408.0342102050781,
+        "x2": 294.2630615234375,
+        "y2": 417.0002136230469
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) establish that 'viable AI-driven code generation has only become a reality for the general public since 2021,' underscoring the recency of this research domain and the limited existing evidence base — a strong justification for new empirical studies."
+    },
+    {
+      "page": 3,
+      "text": "Codex is a descendant of GPT-3 (third-generation Generative Pre-trained Transformer) – one of the most advanced natural language models available today; often called Large Language Models (LLMs)",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This technical grounding of LLMs for a CS education audience is useful for researchers bridging NLP/AI and educational technology, and situates the tools in their technical lineage for readers designing LLM-based scaffolding or tutoring systems.",
+      "importance": 5,
+      "rect": {
+        "x1": 271.2928771972656,
+        "y1": 554.2501831054688,
+        "x2": 294.2627258300781,
+        "y2": 563.2161865234375
+      },
+      "snippet_for_email": "Becker et al. (SIGCSE 2023) ground their analysis in the technical architecture of tools like Codex, noting it is 'a descendant of GPT-3 – one of the most advanced natural language models available today,' providing useful context for researchers designing LLM-integrated educational interventions."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 2
+  }
+}

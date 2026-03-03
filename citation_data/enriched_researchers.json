@@ -1,0 +1,1009 @@
+{
+  "papers_analyzed": 90,
+  "total_citations": 2586,
+  "enriched_count": 15,
+  "total_researchers": 15,
+  "enriched_researchers": [
+    {
+      "rank": 1,
+      "name": "Tongshuang Wu",
+      "score": 10,
+      "institution": "Carnegie Mellon University",
+      "research_areas": [
+        "AI/LLM education",
+        "interactive systems"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Leading researcher on LLMs in education, highly cited in your corpus",
+      "s2_enriched": true,
+      "s2_author_id": "35232494",
+      "s2_h_index": 24,
+      "s2_citation_count": 4813,
+      "s2_paper_count": 40,
+      "s2_url": "https://www.semanticscholar.org/author/35232494",
+      "phd_students": [
+        {
+          "name": "Vijay Viswanathan",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Qianou Ma",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Chenyang Yang",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Xinran Zhao",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Jessie Mindel",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Zheyuan Zhang",
+          "institution": "CMU",
+          "status": "current",
+          "confidence": "high_lab_page"
+        }
+      ],
+      "phd_student_count": 6,
+      "email": "sherryw@cs.cmu.edu",
+      "institution_detail": "CMU HCII + LTI (dual appointment)",
+      "phd_students_note": "Hua Shen removed (now faculty at NYU Shanghai). Amanda Bertsch removed (collaborator, not advisee). Source: cs.cmu.edu/~sherryw/group.html"
+    },
+    {
+      "rank": 2,
+      "name": "Paul Denny",
+      "score": 9,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "AI-assisted programming",
+        "code generation"
+      ],
+      "citation_count": 63,
+      "why_valuable": "Extensive work on AI code generation tools in education, directly relevant to RE pedagogy",
+      "s2_enriched": true,
+      "s2_author_id": "2381355363",
+      "s2_h_index": 2,
+      "s2_citation_count": 26,
+      "s2_paper_count": 6,
+      "s2_url": "https://www.semanticscholar.org/author/2381355363",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 3,
+      "name": "Brett A. Becker",
+      "score": 9,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "CS education",
+        "code quality",
+        "automated feedback"
+      ],
+      "citation_count": 33,
+      "why_valuable": "Research on code quality and feedback systems applicable to requirement validation",
+      "s2_enriched": true,
+      "s2_author_id": "2249760349",
+      "s2_h_index": 9,
+      "s2_citation_count": 801,
+      "s2_paper_count": 29,
+      "s2_url": "https://www.semanticscholar.org/author/2249760349",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 4,
+      "name": "James Prather",
+      "score": 9,
+      "institution": "Abilene Christian University",
+      "research_areas": [
+        "CS education",
+        "programming assessment",
+        "novice programmers"
+      ],
+      "citation_count": 41,
+      "why_valuable": "Work on assessing programming competence relevant to RE skill development",
+      "s2_enriched": true,
+      "s2_author_id": "144793710",
+      "s2_h_index": 26,
+      "s2_citation_count": 3642,
+      "s2_paper_count": 64,
+      "s2_url": "https://www.semanticscholar.org/author/144793710",
+      "phd_students": [
+        {
+          "name": "Brent N. Reeves",
+          "s2_author_id": "2249760807",
+          "h_index": 8,
+          "citation_count": 756,
+          "paper_count": 13,
+          "papers_with_advisor": 10,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Fostering Responsible AI Use Through Negative Expertise: A Contextualized Autocompletion Quiz",
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "How Instructors Incorporate Generative AI into Teaching Computing",
+            "``Backseat Gaming\" A Study of Co-Regulated Learning within a Collegiate Male Esports Community"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249760807",
+          "confidence": "high"
+        },
+        {
+          "name": "Stephen Macneil",
+          "s2_author_id": "2249761745",
+          "h_index": 11,
+          "citation_count": 876,
+          "paper_count": 28,
+          "papers_with_advisor": 9,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Probing the Unknown: Exploring Student Interactions with Probeable Problems at Scale in Introductory Programming",
+            "Seeing the Forest and the Trees: Solving Visual Graph and Tree Based Data Structure Problems using Large Multimodal Models",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "How Instructors Incorporate Generative AI into Teaching Computing"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249761745",
+          "confidence": "high"
+        },
+        {
+          "name": "Brett A. Becker",
+          "s2_author_id": "2249760349",
+          "h_index": 9,
+          "citation_count": 801,
+          "paper_count": 29,
+          "papers_with_advisor": 7,
+          "collaboration_years": [
+            2023,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Prompts First, Finally",
+            "Self-Regulation, Self-Efficacy, and Fear of Failure Interactions with How Novices Use LLMs to Solve Programming Problems",
+            "Explaining Code with a Purpose: An Integrated Approach for Developing Code Comprehension and Prompting Skills",
+            "Interactions with Prompt Problems: A New Way to Teach Programming with Large Language Models",
+            "Solving Proof Block Problems Using Large Language Models"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249760349",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2281836880",
+          "h_index": 5,
+          "citation_count": 64,
+          "paper_count": 13,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Probing the Unknown: Exploring Student Interactions with Probeable Problems at Scale in Introductory Programming",
+            "Seeing the Forest and the Trees: Solving Visual Graph and Tree Based Data Structure Problems using Large Multimodal Models",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners",
+            "Prompts First, Finally"
+          ],
+          "url": "https://www.semanticscholar.org/author/2281836880",
+          "confidence": "high"
+        },
+        {
+          "name": "Natalie Kiesler",
+          "s2_author_id": "8449546",
+          "h_index": 11,
+          "citation_count": 624,
+          "paper_count": 30,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2023,
+            2023,
+            2024,
+            2024
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "How Instructors Incorporate Generative AI into Teaching Computing",
+            "Discussing the Changing Landscape of Generative AI in Computing Education",
+            "The Robots Are Here: Navigating the Generative AI Revolution in Computing Education",
+            "Transformed by Transformers: Navigating the AI Coding Revolution for Computing Education: An ITiCSE Working Group Conducted by Humans"
+          ],
+          "url": "https://www.semanticscholar.org/author/8449546",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 5
+    },
+    {
+      "rank": 5,
+      "name": "Andrew Luxton-Reilly",
+      "score": 8,
+      "institution": "University of Auckland",
+      "research_areas": [
+        "CS education",
+        "programming education research"
+      ],
+      "citation_count": 34,
+      "why_valuable": "Broad CS education expertise, strong methodological approaches",
+      "s2_enriched": true,
+      "s2_author_id": "1402104736",
+      "s2_h_index": 46,
+      "s2_citation_count": 8042,
+      "s2_paper_count": 185,
+      "s2_url": "https://www.semanticscholar.org/author/1402104736",
+      "phd_students": [
+        {
+          "name": "Burkhard C. Wünsche",
+          "s2_author_id": "2256514800",
+          "h_index": 5,
+          "citation_count": 78,
+          "paper_count": 19,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Designing Purposeful Computer Graphics Projects using the UN Sustainable Development Goals and Real-World Data",
+            "Exploring Student Difficulties in Ray Tracing through Drawing-Based Tasks",
+            "Evaluating the Use of 360-Degree Video in Education",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2256514800",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2243041721",
+          "h_index": 16,
+          "citation_count": 1214,
+          "paper_count": 47,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions",
+            "Desirable Characteristics for AI Teaching Assistants in Programming Education"
+          ],
+          "url": "https://www.semanticscholar.org/author/2243041721",
+          "confidence": "high"
+        },
+        {
+          "name": "Steffan Hooper",
+          "s2_author_id": "36127169",
+          "h_index": 4,
+          "citation_count": 69,
+          "paper_count": 17,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Designing Purposeful Computer Graphics Projects using the UN Sustainable Development Goals and Real-World Data",
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Leveling up Learning: Serious Games for Computing Education - Long-Term Opportunities and Risks",
+            "Tracing Brilliance: Analysing Student Performance in Ray Tracing and Problem-Solving Capabilities and Approaches",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/36127169",
+          "confidence": "high"
+        },
+        {
+          "name": "Paul Denny",
+          "s2_author_id": "2281836880",
+          "h_index": 5,
+          "citation_count": 64,
+          "paper_count": 13,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Reactions to LLM-Generated Feedback on Explain in Plain English Problems",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/2281836880",
+          "confidence": "medium"
+        },
+        {
+          "name": "Stephen Macneil",
+          "s2_author_id": "2249761745",
+          "h_index": 11,
+          "citation_count": 876,
+          "paper_count": 28,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Reactions to LLM-Generated Feedback on Explain in Plain English Problems",
+            "Desirable Characteristics for AI Teaching Assistants in Programming Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/2249761745",
+          "confidence": "medium"
+        },
+        {
+          "name": "Tony Haoran Feng",
+          "s2_author_id": "2277455137",
+          "h_index": 4,
+          "citation_count": 49,
+          "paper_count": 7,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Exploring Student Difficulties in Ray Tracing through Drawing-Based Tasks",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education",
+            "More Than Meets the AI: Evaluating the performance of GPT-4 on Computer Graphics assessment questions"
+          ],
+          "url": "https://www.semanticscholar.org/author/2277455137",
+          "confidence": "medium"
+        },
+        {
+          "name": "Diana Kirk",
+          "s2_author_id": "2238143303",
+          "h_index": 2,
+          "citation_count": 24,
+          "paper_count": 7,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "CSM: A Code Style Model for Computing Educators",
+            "Distilling PEP 8 for Teaching Introductory Programming",
+            "On the comprehensibility of functional decomposition: An empirical study"
+          ],
+          "url": "https://www.semanticscholar.org/author/2238143303",
+          "confidence": "medium"
+        },
+        {
+          "name": "B. Wünsche",
+          "s2_author_id": "2175110180",
+          "h_index": 6,
+          "citation_count": 105,
+          "paper_count": 33,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2025,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Educator Experiences with Automated Marking of Programming Assessments in a Computer Graphics-based Design Course",
+            "Tracing Brilliance: Analysing Student Performance in Ray Tracing and Problem-Solving Capabilities and Approaches",
+            "From Automation to Cognition: Redefining the Roles of Educators and Generative AI in Computing Education"
+          ],
+          "url": "https://www.semanticscholar.org/author/2175110180",
+          "confidence": "medium"
+        },
+        {
+          "name": "J. Prather",
+          "s2_author_id": "144793710",
+          "h_index": 26,
+          "citation_count": 3642,
+          "paper_count": 64,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2025
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Prompts First, Precision Later: Reviving the Vision of Natural Language Programming for Computing Education",
+            "Integrating Natural Language Prompting Tasks in Introductory Programming Courses",
+            "Breaking the Programming Language Barrier: Multilingual Prompting to Empower Non-Native English Learners"
+          ],
+          "url": "https://www.semanticscholar.org/author/144793710",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 9
+    },
+    {
+      "rank": 6,
+      "name": "Juho Leinonen",
+      "score": 8,
+      "institution": "University of Helsinki / Aalto",
+      "research_areas": [
+        "AI-assisted programming",
+        "educational technology"
+      ],
+      "citation_count": 29,
+      "why_valuable": "Research on how students use AI coding assistants",
+      "s2_enriched": true,
+      "s2_author_id": "2065579968",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 5,
+      "s2_url": "https://www.semanticscholar.org/author/2065579968",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 7,
+      "name": "James Finnie-Ansley",
+      "score": 8,
+      "institution": "Victoria University of Wellington",
+      "research_areas": [
+        "Code generation with LLMs",
+        "programming education"
+      ],
+      "citation_count": 20,
+      "why_valuable": "Work on code generation directly applicable to requirement-to-code scenarios",
+      "s2_enriched": true,
+      "s2_author_id": "2333431520",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 1,
+      "s2_url": "https://www.semanticscholar.org/author/2333431520",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 8,
+      "name": "Sami Sarsa",
+      "score": 8,
+      "institution": "University of Helsinki",
+      "research_areas": [
+        "CS education",
+        "LLM assistance in programming"
+      ],
+      "citation_count": 19,
+      "why_valuable": "Studies on LLM usage patterns in programming courses",
+      "s2_enriched": true,
+      "s2_author_id": "1571527353",
+      "s2_h_index": 17,
+      "s2_citation_count": 2020,
+      "s2_paper_count": 36,
+      "s2_url": "https://www.semanticscholar.org/author/1571527353",
+      "phd_students": [
+        {
+          "name": "Charles Koutcheme",
+          "s2_author_id": "2115139304",
+          "h_index": 8,
+          "citation_count": 327,
+          "paper_count": 21,
+          "papers_with_advisor": 7,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023,
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Evaluating Language Models for Generating and Judging Programming Feedback",
+            "Benchmarking Educational Program Repair",
+            "Open Source Language Models Can Provide Feedback: Evaluating LLMs' Ability to Help Students Using GPT-4-As-A-Judge",
+            "Evaluating Distance Measures for Program Repair",
+            "Automated Program Repair Using Generative Models for Code Infilling"
+          ],
+          "url": "https://www.semanticscholar.org/author/2115139304",
+          "confidence": "high"
+        },
+        {
+          "name": "Seth Bernstein",
+          "s2_author_id": "1578073039",
+          "h_index": 8,
+          "citation_count": 737,
+          "paper_count": 11,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/1578073039",
+          "confidence": "medium"
+        },
+        {
+          "name": "Joanne Kim",
+          "s2_author_id": "2190156435",
+          "h_index": 6,
+          "citation_count": 536,
+          "paper_count": 6,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/2190156435",
+          "confidence": "medium"
+        },
+        {
+          "name": "Andrew Tran",
+          "s2_author_id": "2077430978",
+          "h_index": 9,
+          "citation_count": 591,
+          "paper_count": 12,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2022,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Comparing Code Explanations Created by Students and Large Language Models",
+            "Decoding Logic Errors: A Comparative Study on Bug Detection by Students and Large Language Models",
+            "The Implications of Large Language Models for CS Teachers and Students",
+            "Experiences from Using Code Explanations Generated by Large Language Models in a Web Software Development E-Book"
+          ],
+          "url": "https://www.semanticscholar.org/author/2077430978",
+          "confidence": "medium"
+        },
+        {
+          "name": "Nicola Dainese",
+          "s2_author_id": "2278655212",
+          "h_index": 4,
+          "citation_count": 84,
+          "paper_count": 5,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2024,
+            2024,
+            2024
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "Evaluating Language Models for Generating and Judging Programming Feedback",
+            "Benchmarking Educational Program Repair",
+            "Open Source Language Models Can Provide Feedback: Evaluating LLMs' Ability to Help Students Using GPT-4-As-A-Judge"
+          ],
+          "url": "https://www.semanticscholar.org/author/2278655212",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 5
+    },
+    {
+      "rank": 9,
+      "name": "Philip J. Guo",
+      "score": 8,
+      "institution": "UC San Diego",
+      "research_areas": [
+        "Educational technology",
+        "programming tools (Python Tutor)"
+      ],
+      "citation_count": 12,
+      "why_valuable": "Practical experience with large-scale educational tools, instructor adaptation to AI",
+      "s2_enriched": true,
+      "s2_author_id": "2286278678",
+      "s2_h_index": 2,
+      "s2_citation_count": 27,
+      "s2_paper_count": 3,
+      "s2_url": "https://www.semanticscholar.org/author/2286278678",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 10,
+      "name": "Dastyni Loksa",
+      "score": 7,
+      "institution": "University of Washington",
+      "research_areas": [
+        "Self-regulated learning",
+        "problem-solving in programming"
+      ],
+      "citation_count": 16,
+      "why_valuable": "Cognitive frameworks for programming that could inform RE pedagogy",
+      "s2_enriched": true,
+      "s2_author_id": "2764978",
+      "s2_h_index": 14,
+      "s2_citation_count": 1249,
+      "s2_paper_count": 25,
+      "s2_url": "https://www.semanticscholar.org/author/2764978",
+      "phd_students": [
+        {
+          "name": "Zachary Albrecht",
+          "s2_author_id": "73772965",
+          "h_index": 4,
+          "citation_count": 227,
+          "paper_count": 5,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2019,
+            2019,
+            2019
+          ],
+          "collaboration_span": 1,
+          "shared_paper_titles": [
+            "BEST PAPER AT SIGCSE 2019 IN THE CS EDUCATION TRACK: First things first: providing metacognitive scaffolding for interpreting problem prompts",
+            "A Closer Look at Metacognitive Scaffolding: Solving Test Cases Before Programming",
+            "First Things First: Providing Metacognitive Scaffolding for Interpreting Problem Prompts"
+          ],
+          "url": "https://www.semanticscholar.org/author/73772965",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 1
+    },
+    {
+      "rank": 11,
+      "name": "Stephen MacNeil",
+      "score": 7,
+      "institution": "Temple University",
+      "research_areas": [
+        "AI-generated code explanations",
+        "CS education"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Research on using LLMs to generate diverse explanations",
+      "s2_enriched": true,
+      "s2_author_id": "1564555946",
+      "s2_h_index": 17,
+      "s2_citation_count": 1205,
+      "s2_paper_count": 41,
+      "s2_url": "https://www.semanticscholar.org/author/1564555946",
+      "phd_students": [
+        {
+          "name": "Rahad Arman Nabid",
+          "institution": "Temple University",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Cynthia Zastudil",
+          "institution": "Temple University",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Ian Applebaum",
+          "institution": "Temple University",
+          "status": "current",
+          "confidence": "high_lab_page"
+        },
+        {
+          "name": "Mounika Ravi Hospet",
+          "institution": "Temple University",
+          "status": "current",
+          "confidence": "high_lab_page"
+        }
+      ],
+      "phd_student_count": 4,
+      "email": "stephen.macneil@temple.edu"
+    },
+    {
+      "rank": 12,
+      "name": "Eddie Antonio Santos",
+      "score": 7,
+      "institution": "University College Dublin",
+      "research_areas": [
+        "Novice-AI interaction",
+        "programming education"
+      ],
+      "citation_count": 14,
+      "why_valuable": "Studies on how novices interact with AI tools like Copilot",
+      "s2_enriched": true,
+      "s2_author_id": "3406265",
+      "s2_h_index": 12,
+      "s2_citation_count": 1291,
+      "s2_paper_count": 23,
+      "s2_url": "https://www.semanticscholar.org/author/3406265",
+      "phd_students": [
+        {
+          "name": "James Finnie-Ansley",
+          "s2_author_id": "2123500845",
+          "h_index": 6,
+          "citation_count": 1482,
+          "paper_count": 8,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2022,
+            2023,
+            2023,
+            2023
+          ],
+          "collaboration_span": 2,
+          "shared_paper_titles": [
+            "Computing Education in the Era of Generative AI",
+            "My AI Wants to Know if This Will Be on the Exam: Testing OpenAI’s Codex on CS2 Programming Exercises",
+            "“It’s Weird That it Knows What I Want”: Usability and Interactions with Copilot for Novice Programmers",
+            "Programming Is Hard - Or at Least It Used to Be: Educational Opportunities and Challenges of AI Code Generation"
+          ],
+          "url": "https://www.semanticscholar.org/author/2123500845",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 1
+    },
+    {
+      "rank": 13,
+      "name": "Axel van Lamsweerde",
+      "score": 7,
+      "institution": "Université catholique de Louvain",
+      "research_areas": [
+        "Goal-oriented requirements engineering"
+      ],
+      "citation_count": 0,
+      "why_valuable": "Pioneer in requirements engineering, foundational work adaptable to education",
+      "s2_enriched": true,
+      "s2_author_id": "1711036",
+      "s2_h_index": 41,
+      "s2_citation_count": 14136,
+      "s2_paper_count": 97,
+      "s2_url": "https://www.semanticscholar.org/author/1711036",
+      "phd_students": [
+        {
+          "name": "Antoine Cailliau",
+          "s2_author_id": "3285870",
+          "h_index": 6,
+          "citation_count": 206,
+          "paper_count": 9,
+          "papers_with_advisor": 6,
+          "collaboration_years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2020
+          ],
+          "collaboration_span": 9,
+          "shared_paper_titles": [
+            "Adapting Requirements Models to Varying Environments",
+            "Runtime Monitoring and Resolution of Probabilistic Obstacles to System Goals",
+            "Handling knowledge uncertainty in risk-based requirements engineering",
+            "Integrating exception handling in goal models",
+            "Assessing requirements-related risks through probabilistic goals and obstacles"
+          ],
+          "url": "https://www.semanticscholar.org/author/3285870",
+          "confidence": "high"
+        },
+        {
+          "name": "Christophe Damas",
+          "s2_author_id": "50235972",
+          "h_index": 7,
+          "citation_count": 451,
+          "paper_count": 14,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2013,
+            2014,
+            2014,
+            2015
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Generating Process Models in Multi-View Environments",
+            "Process Execution and Enactment in Medical Environments",
+            "Analyzing Critical Decision-Based Processes",
+            "Transformation operators for easier engineering of medical process models"
+          ],
+          "url": "https://www.semanticscholar.org/author/50235972",
+          "confidence": "medium"
+        },
+        {
+          "name": "Bernard Lambeau",
+          "s2_author_id": "3119164",
+          "h_index": 7,
+          "citation_count": 452,
+          "paper_count": 16,
+          "papers_with_advisor": 4,
+          "collaboration_years": [
+            2013,
+            2014,
+            2014,
+            2015
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Generating Process Models in Multi-View Environments",
+            "Process Execution and Enactment in Medical Environments",
+            "Analyzing Critical Decision-Based Processes",
+            "Transformation operators for easier engineering of medical process models"
+          ],
+          "url": "https://www.semanticscholar.org/author/3119164",
+          "confidence": "medium"
+        },
+        {
+          "name": "Dalal Alrajeh",
+          "s2_author_id": "2085721",
+          "h_index": 15,
+          "citation_count": 619,
+          "paper_count": 59,
+          "papers_with_advisor": 3,
+          "collaboration_years": [
+            2012,
+            2016,
+            2020
+          ],
+          "collaboration_span": 9,
+          "shared_paper_titles": [
+            "Adapting Requirements Models to Varying Environments",
+            "Risk-Driven Revision of Requirements Models",
+            "Generating obstacle conditions for requirements completeness"
+          ],
+          "url": "https://www.semanticscholar.org/author/2085721",
+          "confidence": "medium"
+        }
+      ],
+      "phd_student_count": 4,
+      "email": "axel.vanlamsweerde@uclouvain.be"
+    },
+    {
+      "rank": 14,
+      "name": "Juha Sorva",
+      "score": 7,
+      "institution": "Aalto University",
+      "research_areas": [
+        "Cognitive aspects of programming",
+        "program complexity"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Theoretical foundations for understanding programming cognition",
+      "s2_enriched": true,
+      "s2_author_id": "2071660495",
+      "s2_h_index": 0,
+      "s2_citation_count": 0,
+      "s2_paper_count": 1,
+      "s2_url": "https://www.semanticscholar.org/author/2071660495",
+      "phd_students": [],
+      "phd_student_count": 0
+    },
+    {
+      "rank": 15,
+      "name": "Stephen H. Edwards",
+      "score": 6,
+      "institution": "Virginia Tech",
+      "research_areas": [
+        "Software testing education",
+        "educational technology"
+      ],
+      "citation_count": 11,
+      "why_valuable": "Experience with educational tools for testing and debugging",
+      "s2_enriched": true,
+      "s2_author_id": "1781540",
+      "s2_h_index": 36,
+      "s2_citation_count": 4688,
+      "s2_paper_count": 178,
+      "s2_url": "https://www.semanticscholar.org/author/1781540",
+      "phd_students": [
+        {
+          "name": "Ayaan M. Kazerouni",
+          "s2_author_id": "35016385",
+          "h_index": 9,
+          "citation_count": 295,
+          "paper_count": 25,
+          "papers_with_advisor": 5,
+          "collaboration_years": [
+            2019,
+            2019,
+            2020,
+            2020,
+            2021
+          ],
+          "collaboration_span": 3,
+          "shared_paper_titles": [
+            "Fast and accurate incremental feedback for students' software tests using selective mutation analysis",
+            "Exploring the Bug Investigation Techniques of Intermediate Student Programmers",
+            "ProgSnap2: A Flexible Format for Programming Process Data",
+            "Assessing Incremental Testing Practices and Their Impact on Project Outcomes",
+            "The Relationship Between Voluntary Practice of Short Programming Exercises and Exam Performance"
+          ],
+          "url": "https://www.semanticscholar.org/author/35016385",
+          "confidence": "high",
+          "status": "graduated",
+          "current_position": "Assistant Professor at Cal Poly SLO",
+          "graduation_note": "Graduated ~2021, collaboration 2019-2021"
+        }
+      ],
+      "phd_student_count": 1,
+      "email": "edwards@cs.vt.edu"
+    }
+  ],
+  "enriched_at": "2026-02-18T12:11:46.764493"
+}

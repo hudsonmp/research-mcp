@@ -1,0 +1,209 @@
+{
+  "filename": "general-ed-hybrid-cmu.pdf",
+  "title": "Improving Student Learning with Hybrid Human-AI Tutoring: A",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "hybrid human-AI tutoring and described as human tutors and AI-based tutoring software working in tandem, this method provides just-in-time assistance to students and is scalable, by allowing a single tutor to work with more students.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly describes the hybrid human-AI tutoring model, which is highly relevant to researchers studying AI/LLMs in CS education, as the just-in-time scaffolding and scalability principles transfer directly to programming tutoring contexts.",
+      "importance": 9,
+      "rect": {
+        "x1": 323.0434265136719,
+        "y1": 82.76910400390625,
+        "x2": 503.5986633300781,
+        "y2": 99.98450469970703
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) describe how 'hybrid human-AI tutoring...provides just-in-time assistance to students and is scalable, by allowing a single tutor to work with more students.' This model has direct implications for AI-assisted CS education at scale."
+    },
+    {
+      "page": 1,
+      "text": "We find human-AI tutoring has positive effects, particularly in student's proficiency and usage, with evidence suggesting lower achieving students may benefit more compared to higher achieving students.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding about differential benefits for lower-achieving students is critical for adaptive learning research in CS education, suggesting AI scaffolding may be most impactful for novice programmers or students struggling with requirements elicitation.",
+      "importance": 9,
+      "rect": {
+        "x1": 223.66159057617188,
+        "y1": 508.78240966796875,
+        "x2": 294.0470886230469,
+        "y2": 517.8380126953125
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) found that 'human-AI tutoring has positive effects, particularly in student's proficiency and usage, with evidence suggesting lower achieving students may benefit more.' This has strong implications for adaptive learning system design in CS and SE education."
+    },
+    {
+      "page": 1,
+      "text": "Hybrid human-AI tutoring shows promise as a means of doubling student learning at a fraction of the cost of high-dosage human tutoring. However, its impact on student learning processes and intermediate outcomes leading to improving achievement remains presently unknown.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicit research gap—understanding the learning processes and intermediate outcomes of hybrid tutoring—is directly relevant to researchers studying metacognitive scaffolding and worked examples in STEM education, including CS and SE contexts.",
+      "importance": 9,
+      "rect": {
+        "x1": 323.0434265136719,
+        "y1": 82.76910400390625,
+        "x2": 503.5986633300781,
+        "y2": 99.98450469970703
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) identify that the 'impact on student learning processes and intermediate outcomes...remains presently unknown' for hybrid human-AI tutoring, representing a significant research gap with clear implications for metacognitive scaffolding research."
+    },
+    {
+      "page": 2,
+      "text": "AI-assisted (also known as, AI-augmented, AI-in-the-loop, AI-supported) human tutoring works by having the AI provide the adaptive math instruction, heavily researched and well-known to be effective, with humans providing as-needed socio-motivational intervention and relationship-building support.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The division of labor between AI (content/adaptive instruction) and human tutors (socio-motivational support) represents a novel pedagogical architecture directly applicable to CS education research involving LLMs for code review and debugging scaffolding.",
+      "importance": 8,
+      "rect": {
+        "x1": 133.33641052246094,
+        "y1": 371.7834167480469,
+        "x2": 295.0328674316406,
+        "y2": 380.83905029296875
+      },
+      "snippet_for_email": "In Thomas et al. (LAK '24), the AI-in-the-loop model has 'the AI provide the adaptive instruction...with humans providing as-needed socio-motivational intervention.' This architecture is directly transferable to LLM-assisted programming education research."
+    },
+    {
+      "page": 2,
+      "text": "among 70 participating students from predominantly low-income backgrounds in a human-AI synergistic tutoring program, an observed doubling of learning was demonstrated compared to a matched control group.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The doubling of learning outcomes with human-AI synergy provides strong empirical motivation for PhD research into similar hybrid approaches in CS education, particularly for underserved populations learning programming or software engineering concepts.",
+      "importance": 8,
+      "rect": {
+        "x1": 156.7455596923828,
+        "y1": 503.3708801269531,
+        "x2": 294.0436096191406,
+        "y2": 512.3193359375
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) report 'an observed doubling of learning...compared to a matched control group' in a human-AI synergistic tutoring program. This effect size strongly motivates analogous research in CS and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "High-dosage human tutoring has been shown to double student learning. However, providing intensive, individualized human tutoring to the millions of students deemed in need of support is costly and requires more human capital than society is likely to mobilize—hence, the emergence of AI as a complement to human tutoring.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing of AI as a necessary complement to human instruction due to scalability constraints is foundational motivation for PhD research into LLM-based tutoring for CS education, where expert human instructors for debugging and requirements elicitation are similarly scarce.",
+      "importance": 8,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 295.1890869140625,
+        "x2": 294.04412841796875,
+        "y2": 304.0879821777344
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) argue that individualized tutoring 'requires more human capital than society is likely to mobilize—hence, the emergence of AI as a complement to human tutoring.' This rationale translates directly to the case for LLMs in CS and SE education."
+    },
+    {
+      "page": 2,
+      "text": "An example in practice is the application of a real-time AI-driven dashboard to support effective use of tutor's time during tutoring and differentiating student support by allocating tutor time to students who need it most.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The AI-driven dashboard for real-time differentiation is a novel educational technology methodology relevant to researchers designing adaptive learning systems for software engineering pedagogy, including requirements engineering and testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 101.26187133789062,
+        "y1": 426.57843017578125,
+        "x2": 253.0443115234375,
+        "y2": 435.6340637207031
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) demonstrate 'a real-time AI-driven dashboard to support effective use of tutor's time...by allocating tutor time to students who need it most.' This adaptive allocation mechanism offers a promising model for CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Future work focuses on improving the tutor dashboard and optimizing tutor-student ratios, while maintaining annual costs per student of approximately $700 annually.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The stated future directions around dashboard improvement and ratio optimization represent open PhD research opportunities, particularly relevant to designing scalable AI-assisted tools for CS education and requirements engineering pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 131.65756225585938,
+        "y1": 585.5244750976562,
+        "x2": 294.2117614746094,
+        "y2": 594.5401000976562
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) identify future work in 'improving the tutor dashboard and optimizing tutor-student ratios' as key open problems. These represent concrete PhD research opportunities at the intersection of AI, learning analytics, and educational technology."
+    },
+    {
+      "page": 2,
+      "text": "complications related to inclusivity, which inadequately addresses the diverse needs of students, including English language learners and those with disabilities",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap in inclusivity for diverse learners directly connects to end-user programming accessibility research and the challenge of designing AI-assisted educational tools that accommodate students with varying needs and backgrounds.",
+      "importance": 7,
+      "rect": {
+        "x1": 138.13858032226562,
+        "y1": 218.40625,
+        "x2": 294.04376220703125,
+        "y2": 227.39950561523438
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) highlight that current systems inadequately address 'the diverse needs of students, including English language learners and those with disabilities,' pointing to a critical accessibility research gap relevant to end-user programming education."
+    },
+    {
+      "page": 1,
+      "text": "We illustrate the use of quasi-experimental methods adapted to the particulars of different schools and data-availability contexts so as to achieve the rapid data-driven iteration needed to guide an inspired creation into effective innovation.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The emphasis on rapid data-driven iteration adapted to local contexts is a methodological contribution directly applicable to PhD researchers designing and evaluating novel educational technologies in CS education, including LLM-based tutoring systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 247.78150939941406,
+        "y1": 541.75,
+        "x2": 294.0447692871094,
+        "y2": 550.6849365234375
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) demonstrate 'quasi-experimental methods adapted to different...data-availability contexts' enabling 'rapid data-driven iteration.' This adaptive methodology is particularly valuable for CS education researchers iterating on AI-assisted learning tools."
+    },
+    {
+      "page": 1,
+      "text": "we conduct a three-study quasi-experiment across three urban and low-income middle schools: 1) 125 students in a Pennsylvania school; 2) 385 students (50% Latinx) in a California school, and 3) 75 students (100% Black) in a Pennsylvania charter school",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The multi-site quasi-experimental design across diverse demographic contexts is a methodological model relevant to CS education researchers needing to evaluate AI-assisted tools across varied student populations, including end-user programming accessibility research.",
+      "importance": 6,
+      "rect": {
+        "x1": 112.73524475097656,
+        "y1": 443.14947509765625,
+        "x2": 294.0466003417969,
+        "y2": 452.0438537597656
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) employ 'a three-study quasi-experiment across three urban and low-income middle schools' with diverse demographic groups. This rigorous multi-site methodology offers a replicable framework for evaluating AI tools in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Advances in AI and learning analytics have created opportunities to increase tutoring efficiency and lower tutor-to-student ratios",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The connection between AI/learning analytics advances and tutoring efficiency is directly relevant to researchers exploring how LLMs can scale CS education, particularly in requirements engineering and software testing courses with high student-to-instructor ratios.",
+      "importance": 6,
+      "rect": {
+        "x1": 106.32439422607422,
+        "y1": 349.936767578125,
+        "x2": 294.04534912109375,
+        "y2": 358.898681640625
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) note that 'advances in AI and learning analytics have created opportunities to increase tutoring efficiency and lower tutor-to-student ratios,' a finding with clear implications for scalable LLM-assisted CS and SE education."
+    },
+    {
+      "page": 2,
+      "text": "student participation in human-AI tutoring increases exposure to learning opportunities",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Increased exposure to learning opportunities through human-AI tutoring is a core scaffolding outcome, relevant to researchers studying how AI-mediated worked examples and adaptive feedback increase student engagement with complex CS topics like requirement specification.",
+      "importance": 6,
+      "rect": {
+        "x1": 133.5019073486328,
+        "y1": 700.5570678710938,
+        "x2": 294.0415344238281,
+        "y2": 709.6038208007812
+      },
+      "snippet_for_email": "Thomas et al. (LAK '24) find that 'student participation in human-AI tutoring increases exposure to learning opportunities,' a key scaffolding outcome with implications for designing AI-assisted CS education environments around worked examples and iterative practice."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

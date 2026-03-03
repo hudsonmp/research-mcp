@@ -1,0 +1,209 @@
+{
+  "filename": "Koedinger, Corbett, Perfetti 2012-KLI.pdf",
+  "title": "The Knowledge-Learning-Instruction Framework:",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "we describe the Knowledge-Learning-Instruction (KLI) framework. KLI promotes the emergence of instructional principles of high potential for generality, while explicitly identifying constraints of and opportunities for detailed analysis of the knowledge students may acquire in courses.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The KLI framework provides a systematic taxonomy for designing instruction, directly applicable to CS education contexts including programming pedagogy, requirements engineering, and software testing education. It bridges cognitive science and instructional design in a generalizable way.",
+      "importance": 9,
+      "rect": {
+        "x1": 152.1061248779297,
+        "y1": 368.31329345703125,
+        "x2": 442.1211853027344,
+        "y2": 378.2759094238281
+      },
+      "snippet_for_email": "Koedinger, Corbett, & Perfetti (2012) describe how 'the Knowledge-Learning-Instruction (KLI) framework promotes the emergence of instructional principles of high potential for generality, while explicitly identifying constraints of and opportunities for detailed analysis of the knowledge students may acquire.' This framework could ground novel CS education research in rigorous cognitive theory."
+    },
+    {
+      "page": 1,
+      "text": "we identify three broad classes of learning events (LEs): (a) memory and fluency processes, (b) induction and refinement processes, and (c) understanding and sense-making processes, and we show how these can lead to different knowledge changes and constraints on optimal instructional choices.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "These three learning event classes map directly onto challenges in CS education: fluency in syntax, induction of debugging patterns, and sense-making in requirements elicitation. The taxonomy offers a principled basis for designing adaptive scaffolding and worked examples in programming courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 54.821346282958984,
+        "y1": 440.029052734375,
+        "x2": 304.66729736328125,
+        "y2": 449.9916687011719
+      },
+      "snippet_for_email": "In Koedinger et al. (2012), the authors identify 'three broad classes of learning events: (a) memory and fluency processes, (b) induction and refinement processes, and (c) understanding and sense-making processes,' each constraining optimal instructional choices. This taxonomy offers a rigorous foundation for scaffolding design in LLM-assisted CS education tools."
+    },
+    {
+      "page": 2,
+      "text": "we need instructional applications that are more grounded in cognitive theories that explicate the role in learning of basic cognitive science concepts, such as memory, chunking, analogical transfer, reasoning, and problem solving.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap is highly relevant to LLM-based CS education tools, which often lack grounding in cognitive theory. It suggests a PhD research opportunity in designing LLM tutoring systems for programming or requirements engineering that are explicitly theory-driven.",
+      "importance": 8,
+      "rect": {
+        "x1": 326.7814025878906,
+        "y1": 130.52525329589844,
+        "x2": 418.14105224609375,
+        "y2": 141.4842529296875
+      },
+      "snippet_for_email": "Koedinger et al. (2012) highlight that 'we need instructional applications that are more grounded in cognitive theories that explicate the role in learning of basic cognitive science concepts, such as memory, chunking, analogical transfer, reasoning, and problem solving.' This gap remains highly relevant to current LLM-based educational tools in CS."
+    },
+    {
+      "page": 2,
+      "text": "Our approach addresses this divide by embedding rigorous experimental research methods in the context of real learning, with real students, in real contexts (see the Pittsburgh Science of Learning Center at learnlab.org).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This methodology of embedding experiments in authentic educational contexts is directly applicable to PhD research on LLM-assisted programming instruction or requirements engineering pedagogy, validating interventions in live courses rather than controlled labs alone.",
+      "importance": 8,
+      "rect": {
+        "x1": 432.8523864746094,
+        "y1": 454.3616638183594,
+        "x2": 449.84979248046875,
+        "y2": 465.3206481933594
+      },
+      "snippet_for_email": "Koedinger et al. (2012) describe 'embedding rigorous experimental research methods in the context of real learning, with real students, in real contexts.' This in-vivo methodology is a model for CS education researchers studying LLM tutors or requirements engineering courses in authentic settings."
+    },
+    {
+      "page": 3,
+      "text": "Finding the right level of analysis or grain size for theory is a major question... The requirement of having an instructionally relevant theory requires a grain size that is intermediate between existing theoretical concepts in education and cognitive psychology.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The concept of instructional grain size is critical for designing effective scaffolding in programming education and requirements engineering—too coarse (e.g., 'learn debugging') or too fine (keystroke level) both fail. This informs how LLMs should decompose and scaffold programming tasks.",
+      "importance": 8,
+      "rect": {
+        "x1": 47.96177673339844,
+        "y1": 156.43223571777344,
+        "x2": 387.9559020996094,
+        "y2": 167.3912353515625
+      },
+      "snippet_for_email": "Koedinger et al. (2012) argue that 'the requirement of having an instructionally relevant theory requires a grain size that is intermediate between existing theoretical concepts in education and cognitive psychology.' This insight is essential for designing LLM-based scaffolding systems for programming and requirements engineering at the right level of granularity."
+    },
+    {
+      "page": 1,
+      "text": "we present a set of three coordinated taxonomies of knowledge, learning, and instruction... Drawing on research across domains of science, math, and language learning, we illustrate the analyses of knowledge, learning, and instructional events that the KLI framework affords.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The three coordinated taxonomies provide a transferable analytical structure for CS education researchers to classify knowledge types in programming, requirements engineering, and software testing, enabling principled curriculum and assessment design.",
+      "importance": 8,
+      "rect": {
+        "x1": 36.0,
+        "y1": 428.06695556640625,
+        "x2": 364.2983703613281,
+        "y2": 438.0295715332031
+      },
+      "snippet_for_email": "Koedinger et al. (2012) present 'three coordinated taxonomies of knowledge, learning, and instruction,' illustrated across multiple STEM domains. CS education researchers can leverage these taxonomies to systematically analyze and design instruction for programming, requirements elicitation, and software testing."
+    },
+    {
+      "page": 2,
+      "text": "advocates in these debates tend to differ on the kinds of scientific support they value. Some emphasize rigor (e.g., internal validity, randomized controlled experiments) and others, relevance (e.g., ecological and external validity and appropriate settings and assessments).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This tension between rigor and relevance is a core methodological challenge for CS education research, including studies on LLMs in teaching programming or requirements engineering. It motivates mixed-methods approaches that balance experimental control with ecological validity.",
+      "importance": 7,
+      "rect": {
+        "x1": 43.65350341796875,
+        "y1": 428.452392578125,
+        "x2": 303.5274963378906,
+        "y2": 439.411376953125
+      },
+      "snippet_for_email": "As Koedinger et al. (2012) note, educational research advocates 'differ on the kinds of scientific support they value—some emphasize rigor (e.g., internal validity, randomized controlled experiments) and others, relevance (e.g., ecological and external validity).' This methodological tension is central to designing credible CS education studies."
+    },
+    {
+      "page": 1,
+      "text": "situated learning... tends to use a rather large grain size including groups and environmental features as causal factors in performance... These features work against two important goals that we have: (a) identifying mechanisms of student learning that lead to instructional principles, and (b) communicating instructional principles that are general over contexts.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This critique of situated learning frameworks highlights a gap relevant to end-user programming and accessibility research, where overly context-specific findings limit generalizability. It motivates more mechanistic research designs for adaptive learning systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Koedinger et al. (2012) caution that overly situated approaches 'work against identifying mechanisms of student learning that lead to instructional principles' that are 'general over contexts.' This critique is instructive for researchers designing generalizable LLM-based CS education interventions."
+    },
+    {
+      "page": 3,
+      "text": "we take the interaction between a learner and a specific instructional environment as the unit of analysis.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Defining the learner-environment interaction as the unit of analysis is directly applicable to studying student interactions with LLM coding tutors, requirements specification tools, or intelligent tutoring systems—it provides a principled scope for observation and measurement.",
+      "importance": 7,
+      "rect": {
+        "x1": 293.72607421875,
+        "y1": 389.55877685546875,
+        "x2": 442.17230224609375,
+        "y2": 400.51776123046875
+      },
+      "snippet_for_email": "In Koedinger et al. (2012), 'the interaction between a learner and a specific instructional environment' is established as the unit of analysis. This framing is directly applicable to studying how students interact with LLM-based programming tutors or requirements engineering tools."
+    },
+    {
+      "page": 2,
+      "text": "we also are committed to the idea that principles must be based on sound evidence that supports their generality and identifies their limiting conditions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Identifying limiting conditions of instructional principles is a critical methodological stance for CS education research—especially when testing whether findings about LLM tutoring, scaffolding, or metacognitive support generalize across programming languages, student populations, or problem types.",
+      "importance": 7,
+      "rect": {
+        "x1": 338.17437744140625,
+        "y1": 635.6695556640625,
+        "x2": 432.81524658203125,
+        "y2": 646.6285400390625
+      },
+      "snippet_for_email": "Koedinger et al. (2012) insist that instructional 'principles must be based on sound evidence that supports their generality and identifies their limiting conditions.' This methodological commitment is essential for PhD researchers establishing boundary conditions for novel CS education interventions."
+    },
+    {
+      "page": 2,
+      "text": "We conclude by suggesting how the framework can aid a sustained research effort and generate new hypotheses.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The KLI framework's hypothesis-generating capacity makes it a valuable tool for PhD researchers scoping new studies in CS education, particularly for under-examined areas like requirements engineering pedagogy, software testing education, and metacognitive scaffolding in programming.",
+      "importance": 7,
+      "rect": {
+        "x1": 337.9507141113281,
+        "y1": 298.9071350097656,
+        "x2": 438.90936279296875,
+        "y2": 309.8661193847656
+      },
+      "snippet_for_email": "Koedinger et al. (2012) describe how their framework can 'aid a sustained research effort and generate new hypotheses,' making it a productive theoretical lens for PhD researchers designing novel studies in CS education, requirements pedagogy, and adaptive learning systems."
+    },
+    {
+      "page": 2,
+      "text": "the framework supports 'rigorous, sustained scientific research in education,' as urged by the National Research Council report (Shavelson & Towne, 2002).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The KLI framework's emphasis on sustained, rigorous research programs aligns with PhD-level research agendas in CS education, particularly for multi-study programs examining LLMs, scaffolding, or software testing pedagogy over time.",
+      "importance": 6,
+      "rect": {
+        "x1": 87.59142303466797,
+        "y1": 234.1624298095703,
+        "x2": 185.523193359375,
+        "y2": 245.12142944335938
+      },
+      "snippet_for_email": "Koedinger et al. (2012) position their framework as supporting 'rigorous, sustained scientific research in education,' as called for by the National Research Council. This orientation directly supports long-term PhD research programs in CS education and software engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "Broad learning principles have been directed specifically at teachers and educational decision makers... We join the tradition of extracting principles from research because we believe that finding the right level to communicate evidence-based generalizations is important for guidance in instruction.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This commitment to communicating evidence-based principles at the right level is directly relevant to developing guidelines for instructors using LLMs in CS courses or designing requirements engineering pedagogy, bridging research and practitioner needs.",
+      "importance": 6,
+      "rect": {
+        "x1": 283.97772216796875,
+        "y1": 583.8510131835938,
+        "x2": 449.8684387207031,
+        "y2": 594.8099975585938
+      },
+      "snippet_for_email": "Koedinger et al. (2012) emphasize that 'finding the right level to communicate evidence-based generalizations is important for guidance in instruction.' This principle is particularly relevant for researchers seeking to translate cognitive science findings into actionable LLM-assisted CS teaching practices."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

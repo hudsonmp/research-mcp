@@ -1,0 +1,209 @@
+{
+  "filename": "ai24_1054_v2.pdf",
+  "title": "Tutor CoPilot: A Human-AI Approach for",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "students with tutors using Tutor CoPilot were 4 percentage points more likely to master math topics (p<0.01). Gains were highest for students of lower-rated tutors (+9 p.p.), and the tool is low-cost (about $20/tutor/year).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Demonstrates measurable learning outcomes from an LLM-assisted human-AI tutoring system at scale, directly relevant to AI/LLMs in CS education research and the feasibility of low-cost AI scaffolding tools. The differential gain for lower-rated tutors suggests strong implications for novice instructor support.",
+      "importance": 9,
+      "rect": {
+        "x1": 376.9876708984375,
+        "y1": 376.3031921386719,
+        "x2": 553.567626953125,
+        "y2": 387.5032043457031
+      },
+      "snippet_for_email": "Wang et al. (2025) report that 'students with tutors using Tutor CoPilot were 4 percentage points more likely to master math topics (p<0.01). Gains were highest for students of lower-rated tutors (+9 p.p.), and the tool is low-cost (about $20/tutor/year).' This suggests that LLM-assisted real-time guidance could be adapted for novice CS instructors or teaching assistants supporting programming and requirements engineering courses."
+    },
+    {
+      "page": 1,
+      "text": "Analysis of over 350,000 messages shows Tutor CoPilot promotes effective pedagogy, increasing the use of probing questions and reducing generic praise.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly relevant to metacognitive scaffolding and pedagogical methodology: the shift from generic praise to probing questions mirrors Socratic and scaffolding techniques used in CS education to teach debugging and requirements elicitation. This finding provides empirical grounding for LLM-driven pedagogical nudges.",
+      "importance": 9,
+      "rect": {
+        "x1": 393.8174743652344,
+        "y1": 400.3031921386719,
+        "x2": 570.0174560546875,
+        "y2": 411.5032043457031
+      },
+      "snippet_for_email": "In their large-scale RCT, Wang et al. (2025) found that 'analysis of over 350,000 messages shows Tutor CoPilot promotes effective pedagogy, increasing the use of probing questions and reducing generic praise.' This methodology of using LLMs to promote probing questioning is highly transferable to CS education contexts such as requirements elicitation and code review training."
+    },
+    {
+      "page": 3,
+      "text": "Our work builds on prior research by Wang et al. (2024a), which used think-aloud protocols to capture experienced educators' reasoning and adapted LLMs to generate expert-like suggestions.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Think-aloud protocols for capturing expert reasoning and encoding it into LLMs is a novel and replicable methodology with direct applications in requirements engineering pedagogy and software testing education, where expert elicitation and verification reasoning is hard to make explicit for students.",
+      "importance": 9,
+      "rect": {
+        "x1": 322.5608215332031,
+        "y1": 179.5939483642578,
+        "x2": 510.9312438964844,
+        "y2": 189.55654907226562
+      },
+      "snippet_for_email": "Wang et al. (2025) note that their system 'builds on prior research by Wang et al. (2024a), which used think-aloud protocols to capture experienced educators' reasoning and adapted LLMs to generate expert-like suggestions.' This methodology could be adapted to capture expert requirements engineers' or software testers' reasoning for use in intelligent tutoring systems."
+    },
+    {
+      "page": 3,
+      "text": "Current techniques to adapt LLMs for real-world settings (e.g., fine-tuning or prompt-engineering) struggle to elicit appropriate behaviors because these approaches focus on surface-level language patterns and overlook the latent reasoning processes that expert educators have honed through years of practice.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This is a foundational research gap for AI in CS education: current LLM adaptation techniques miss the deep reasoning behind expert code review, test case design, or requirements validation. This motivates PhD-level research into methods that capture latent expert cognition in software engineering education.",
+      "importance": 9,
+      "rect": {
+        "x1": 72.0,
+        "y1": 73.99293518066406,
+        "x2": 410.07562255859375,
+        "y2": 83.95553588867188
+      },
+      "snippet_for_email": "Wang et al. (2025) argue that current LLM adaptation techniques 'focus on surface-level language patterns and overlook the latent reasoning processes that expert educators have honed through years of practice.' This gap is central to AI-driven CS education research, particularly in domains like requirements elicitation and software testing where expert reasoning is tacit and difficult to encode."
+    },
+    {
+      "page": 1,
+      "text": "We introduce Tutor CoPilot, a Human-AI system that models expert thinking to assist tutors in real time.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The 'modeling expert thinking' paradigm is a novel methodology highly relevant to CS education, where expert reasoning in debugging, testing, and requirements specification is notoriously difficult to transfer to novices. This approach offers a blueprint for scaffolding expert software engineering cognition.",
+      "importance": 8,
+      "rect": {
+        "x1": 350.892578125,
+        "y1": 352.3031921386719,
+        "x2": 549.1224975585938,
+        "y2": 363.5032043457031
+      },
+      "snippet_for_email": "Wang et al. (2025) introduce 'Tutor CoPilot, a Human-AI system that models expert thinking to assist tutors in real time.' This human-AI collaborative architecture offers a promising template for CS education researchers seeking to scaffold expert reasoning in domains like software testing, debugging, and requirements engineering."
+    },
+    {
+      "page": 2,
+      "text": "LLMs are trained on Web data (e.g., Wikipedia and Reddit) which differ substantially from real-world K-12 interactions, thus out-of-the-box LLMs often fail in real-world learning settings.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap is equally acute in CS education: off-the-shelf LLMs lack knowledge of specific curricula, programming assignments, or requirements engineering contexts. This frames a clear research opportunity for domain-adapted LLMs in software engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 167.54953002929688,
+        "y1": 631.5208740234375,
+        "x2": 524.7972412109375,
+        "y2": 641.4834594726562
+      },
+      "snippet_for_email": "Wang et al. (2025) identify that 'LLMs are trained on Web data (e.g., Wikipedia and Reddit) which differ substantially from real-world K-12 interactions, thus out-of-the-box LLMs often fail in real-world learning settings.' This gap is analogous in CS education, motivating research into domain-adapted LLMs for programming instruction and requirements engineering pedagogy."
+    },
+    {
+      "page": 3,
+      "text": "The tool is tutor-facing only and offers multiple pedagogical strategies whenever activated, preserving tutor agency. Tutors retain control over whether and how to use these suggestions, allowing them to leverage their contextual knowledge.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The design principle of preserving human agency while offering AI suggestions is directly relevant to adaptive learning system design, end-user programming accessibility, and metacognitive scaffolding research. It models a non-paternalistic AI augmentation approach applicable to CS education tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 436.0281066894531,
+        "y1": 215.4599151611328,
+        "x2": 539.9839477539062,
+        "y2": 225.42251586914062
+      },
+      "snippet_for_email": "Wang et al. (2025) describe how Tutor CoPilot is 'tutor-facing only and offers multiple pedagogical strategies whenever activated, preserving tutor agency. Tutors retain control over whether and how to use these suggestions.' This human-centered design principle is highly relevant for researchers developing adaptive AI tools in CS education and end-user programming contexts."
+    },
+    {
+      "page": 3,
+      "text": "This preregistered study presents the first randomized controlled trial of a Human-AI system in live tutoring.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The RCT design establishes a methodological gold standard for evaluating AI educational interventions, providing a rigorous template for PhD researchers designing experiments to evaluate LLM-based tools in CS education, requirements engineering instruction, or software testing pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 71.64099884033203,
+        "y1": 309.10589599609375,
+        "x2": 414.5610046386719,
+        "y2": 319.0685119628906
+      },
+      "snippet_for_email": "Wang et al. (2025) note that their 'preregistered study presents the first randomized controlled trial of a Human-AI system in live tutoring.' This methodological milestone provides a rigorous experimental template directly applicable to PhD research evaluating AI-assisted learning tools in CS education and software engineering pedagogy."
+    },
+    {
+      "page": 3,
+      "text": "This approach can improve the quality and effectiveness of tutors' responses while also supporting their professional growth.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The dual benefit of improving immediate instructional quality AND long-term professional growth is directly relevant to CS education research on how AI tools can scaffold novice teaching assistants or instructors learning to teach programming, debugging, or requirements engineering.",
+      "importance": 7,
+      "rect": {
+        "x1": 71.64099884033203,
+        "y1": 251.3249053955078,
+        "x2": 344.7611999511719,
+        "y2": 261.2875061035156
+      },
+      "snippet_for_email": "Wang et al. (2025) highlight that their Human-AI approach 'can improve the quality and effectiveness of tutors' responses while also supporting their professional growth.' This dual outcome is particularly compelling for CS education researchers studying how AI tools can simultaneously enhance teaching practice and instructor development in programming and software engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "many novice educators do not have access to expert guidance and must develop their skills on the job, resulting in students likely missing out on valuable learning opportunities, which can be particularly harmful for students who have the most to gain from improved educational experiences.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This equity-focused gap maps directly onto CS education challenges where novice TAs or underprepared instructors teach programming, requirements engineering, or testing without expert mentorship, creating learning inequities. It motivates AI scaffolding research targeted at underserved CS learners.",
+      "importance": 7,
+      "rect": {
+        "x1": 383.60321044921875,
+        "y1": 561.784912109375,
+        "x2": 539.9840698242188,
+        "y2": 571.7474975585938
+      },
+      "snippet_for_email": "Wang et al. (2025) identify that 'many novice educators do not have access to expert guidance and must develop their skills on the job, resulting in students likely missing out on valuable learning opportunities.' This problem is equally salient in CS education, particularly for underrepresented students in programming and software engineering courses with under-resourced instructional support."
+    },
+    {
+      "page": 2,
+      "text": "expert-guided training is costly and difficult to scale. Knight and Skrtic (2021) estimate an annual cost of at least US$4,800 per teacher for a coaching program, about 2-4% of district expenditures in the US, with national investments reaching tens of billions of dollars.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The cost-of-expertise argument directly motivates AI-based scaffolding in CS education, where expert software engineers and requirements specialists are expensive and unavailable to scale across large student cohorts in university programs or coding bootcamps.",
+      "importance": 7,
+      "rect": {
+        "x1": 431.8644714355469,
+        "y1": 480.0939025878906,
+        "x2": 540.0030517578125,
+        "y2": 490.0565185546875
+      },
+      "snippet_for_email": "Wang et al. (2025) note that 'expert-guided training is costly and difficult to scale,' with coaching programs costing 'at least US$4,800 per teacher per year.' This economic framing strongly motivates the development of scalable AI-based scaffolding systems for CS education, where expert software engineering mentorship faces similar cost and scalability barriers."
+    },
+    {
+      "page": 1,
+      "text": "In a randomized controlled trial involving more than 700 tutors and 1,000 students from underserved communities",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The scale and equity focus of this study—700+ tutors, 1000+ students from underserved communities—provides an important benchmark and methodological model for CS education researchers studying accessibility and end-user programming for underrepresented populations.",
+      "importance": 7,
+      "rect": {
+        "x1": 349.6426086425781,
+        "y1": 364.3031921386719,
+        "x2": 560.1475830078125,
+        "y2": 375.5032043457031
+      },
+      "snippet_for_email": "Wang et al. (2025) conducted 'a randomized controlled trial involving more than 700 tutors and 1,000 students from underserved communities,' providing both a methodological model and equity framing directly relevant to CS education researchers studying AI-assisted learning for underrepresented groups in programming and software engineering."
+    },
+    {
+      "page": 2,
+      "text": "Generative AI, including Large Language Models (LLMs), has the potential to transform real-world domains like education, healthcare and law, which rely on a skilled workforce to handle complex tasks.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames the broader applicability of LLMs beyond math tutoring to complex professional domains, which directly parallels software engineering education where complex reasoning tasks like requirements validation and test design require skilled human judgment augmented by AI.",
+      "importance": 6,
+      "rect": {
+        "x1": 72.0,
+        "y1": 432.2729187011719,
+        "x2": 431.3558349609375,
+        "y2": 442.23553466796875
+      },
+      "snippet_for_email": "Wang et al. (2025) open by noting that 'Generative AI, including Large Language Models (LLMs), has the potential to transform real-world domains like education, healthcare and law, which rely on a skilled workforce to handle complex tasks.' This framing applies directly to software engineering education, where LLMs could similarly support novices in requirements elicitation and software testing."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

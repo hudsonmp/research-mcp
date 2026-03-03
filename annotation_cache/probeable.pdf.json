@@ -1,0 +1,209 @@
+{
+  "filename": "probeable.pdf",
+  "title": "arXiv:2405.15123v1  [cs.CY]  24 May 2024",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "A Probeable Problem has two components: (1) a code-writing task to create a function given an incomplete specification, and (2) an oracle that reveals the function's desired behavior on any input(s) chosen by the contestant.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This novel problem format directly intersects requirements elicitation pedagogy and software testing education, as students must identify ambiguities and probe an oracle—mirroring real-world specification validation workflows.",
+      "importance": 10,
+      "rect": {
+        "x1": 71.64099884033203,
+        "y1": 533.50439453125,
+        "x2": 391.96673583984375,
+        "y2": 543.3668823242188
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) introduce 'Probeable Problems,' defined as having '(1) a code-writing task to create a function given an incomplete specification, and (2) an oracle that reveals the function's desired behavior on any input(s) chosen by the contestant.' This methodology has direct implications for teaching requirements elicitation and specification validation."
+    },
+    {
+      "page": 1,
+      "text": "Is it possible to design beginner-level competitive programming problems that cannot be solved successfully by AI code-generation tools alone?",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This central research question directly addresses the challenge of AI/LLM disruption in CS education and programming contests, highly relevant to researchers studying LLMs in CS education and the design of AI-resistant assessments.",
+      "importance": 9,
+      "rect": {
+        "x1": 107.86599731445312,
+        "y1": 640.3050537109375,
+        "x2": 443.61181640625,
+        "y2": 650.5450439453125
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) pose a critical question for CS educators: 'Is it possible to design beginner-level competitive programming problems that cannot be solved successfully by AI code-generation tools alone?' This framing is directly relevant to curriculum and assessment design in the LLM era."
+    },
+    {
+      "page": 2,
+      "text": "at the time of writing, the best-performing model (GPT4-Turbo) successfully solves over 80% of 'easy' problems from the most recent contests.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This empirical benchmark quantifies the severity of the LLM disruption to beginner-level CS education and programming pedagogy, providing concrete motivation for novel assessment methodologies.",
+      "importance": 9,
+      "rect": {
+        "x1": 343.13177490234375,
+        "y1": 319.6099548339844,
+        "x2": 539.999755859375,
+        "y2": 329.5376281738281
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) report that 'the best-performing model (GPT4-Turbo) successfully solves over 80% of easy problems from the most recent contests,' underscoring the urgent need for AI-resilient problem design in CS education."
+    },
+    {
+      "page": 2,
+      "text": "when key details from this specification are omitted, the tool nevertheless attempts to generate code. In doing so, it makes silent decisions (which may or may not be reasonable in Schneider's sense) to resolve the ambiguities created by omitting details.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding reveals a fundamental LLM behavior—silently resolving specification ambiguities—which has critical implications for both AI in CS education research and requirements engineering pedagogy, as it demonstrates how AI tools can mask the need for elicitation skills.",
+      "importance": 9,
+      "rect": {
+        "x1": 502.3999938964844,
+        "y1": 455.99896240234375,
+        "x2": 540.3489990234375,
+        "y2": 465.9266357421875
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) find that when specifications are incomplete, AI tools 'make silent decisions... to resolve the ambiguities,' effectively bypassing the requirements elicitation process—a key insight for researchers studying LLM limitations in software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "he argued that CS1 students 'should be able to recognize and resolve uncertainties in simple problem statements'. Further, as one way to develop this ability, he suggested that 'some programming assignments should intentionally be left incomplete, requiring the student to consider the alternatives and to make a reasonable decision on the omitted details'",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage connects the Probeable Problems framework to a decades-old pedagogical argument for requirements engineering skills in introductory programming, directly linking to requirement engineering pedagogy research interests.",
+      "importance": 8,
+      "rect": {
+        "x1": 357.4385986328125,
+        "y1": 379.5332946777344,
+        "x2": 444.3428649902344,
+        "y2": 389.59503173828125
+      },
+      "snippet_for_email": "Grounding their work in Schneider (1978), Pawagi & Kumar (2024) note that CS1 students 'should be able to recognize and resolve uncertainties in simple problem statements,' arguing that intentionally incomplete specifications develop critical requirements elicitation skills—a compelling pedagogical rationale for SE educators."
+    },
+    {
+      "page": 2,
+      "text": "The contestant must recognize on their own that the specification allows more than one possible result on a certain input before asking the oracle for the desired result on that input.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This design element operationalizes metacognitive scaffolding—students must self-monitor and identify gaps in their own understanding before seeking feedback—directly relevant to metacognitive scaffolding research in STEM education.",
+      "importance": 8,
+      "rect": {
+        "x1": 481.5135192871094,
+        "y1": 544.3298950195312,
+        "x2": 540.001220703125,
+        "y2": 554.302490234375
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) describe a task where 'the contestant must recognize on their own that the specification allows more than one possible result... before asking the oracle,' embedding metacognitive awareness as a required step—a design principle of interest to STEM scaffolding researchers."
+    },
+    {
+      "page": 1,
+      "text": "We analyze the extent to which the code submitted by these groups identifies missing details and identify ways in which Probeable Problems can support learning in formal and informal CS educational contexts.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "This statement signals the paper's intent to generalize findings beyond contests to broader CS educational settings, opening PhD research opportunities at the intersection of requirements pedagogy, LLM tools, and educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 378.8372802734375,
+        "y1": 415.66229248046875,
+        "x2": 504.13482666015625,
+        "y2": 425.6646728515625
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) explicitly aim to 'identify ways in which Probeable Problems can support learning in formal and informal CS educational contexts,' signaling rich opportunities for follow-on PhD research in CS education and software engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "it does not specify what the function should return when the input list contains no positive integers (e.g., when it is empty). Second, it does not specify which index the function should return if the smallest positive integer occurs more than once in the list.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "These concrete examples of deliberately omitted specification details illustrate how edge-case and boundary-condition reasoning—core to software testing education—are embedded into the Probeable Problems design.",
+      "importance": 7,
+      "rect": {
+        "x1": 534.3728637695312,
+        "y1": 604.30224609375,
+        "x2": 540.0006713867188,
+        "y2": 614.34423828125
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) demonstrate their methodology through specifications that omit critical edge cases, such as empty inputs and duplicate values, directly exercising the boundary-condition reasoning central to software testing education."
+    },
+    {
+      "page": 1,
+      "text": "we conducted a 2-hour programming contest for undergraduate Computer Science students from multiple institutions, where each student was an active member of their institution's computing club.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The multi-institution empirical study design provides an ecologically valid evaluation context relevant to CS education researchers designing studies around programming pedagogy and educational technology interventions.",
+      "importance": 7,
+      "rect": {
+        "x1": 107.50700378417969,
+        "y1": 361.0712890625,
+        "x2": 460.0015563964844,
+        "y2": 371.1330261230469
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) report a multi-institution empirical evaluation: 'a 2-hour programming contest for undergraduate Computer Science students from multiple institutions,' yielding data from 26 groups (67 students)—a methodological model for CS education researchers."
+    },
+    {
+      "page": 1,
+      "text": "since the large language models (LLMs) underlying modern code-generation tools are expensive to retrain and are known to be sensitive to subtle changes in the format of their prompts, it may be feasible to create novel (or seemingly-novel) variants of beginner-level problems to foil such tools.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This observation highlights an underexplored design space for AI-resistant assessments, directly relevant to researchers studying LLM sensitivity and prompt engineering in CS education contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 124.78067016601562,
+        "y1": 671.8173828125,
+        "x2": 453.4541015625,
+        "y2": 681.6798706054688
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) note that LLMs are 'sensitive to subtle changes in the format of their prompts,' suggesting it 'may be feasible to create novel variants of beginner-level problems to foil such tools'—a promising research direction for CS education and LLM assessment design."
+    },
+    {
+      "page": 2,
+      "text": "it imposes no additional burden on contest organizers, and it keeps the problem difficulty level the same for all contestants.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The scalability and fairness properties of the Probeable Problems oracle design are relevant to adaptive learning and educational technology researchers considering deployment constraints in real educational settings.",
+      "importance": 6,
+      "rect": {
+        "x1": 500.0320129394531,
+        "y1": 577.1375732421875,
+        "x2": 539.9950561523438,
+        "y2": 587.0050659179688
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) emphasize that the oracle mechanism 'imposes no additional burden on contest organizers, and keeps the problem difficulty level the same for all contestants,' suggesting practical scalability for deployment in formal educational technology contexts."
+    },
+    {
+      "page": 1,
+      "text": "To broaden participation, competitive programming contests may include beginner-level problems that do not require knowledge of advanced Computer Science concepts (e.g., algorithms and data structures).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The explicit goal of broadening participation connects this work to end-user programming and accessibility research, as the framework aims to make meaningful programming tasks accessible to beginners without advanced CS prerequisites.",
+      "importance": 6,
+      "rect": {
+        "x1": 107.55699920654297,
+        "y1": 284.7270202636719,
+        "x2": 444.74310302734375,
+        "y2": 294.7640380859375
+      },
+      "snippet_for_email": "Pawagi & Kumar (2024) frame their work around broadening participation by designing 'beginner-level problems that do not require knowledge of advanced Computer Science concepts,' aligning with accessibility and end-user programming research goals."
+    },
+    {
+      "page": 1,
+      "text": "Students were permitted to work individually or in groups, and were free to use AI tools.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Explicitly permitting AI tool use in the study design creates a naturalistic setting that mirrors real-world programming education, making the findings directly applicable to AI-integrated CS pedagogy research.",
+      "importance": 6,
+      "rect": {
+        "x1": 446.15423583984375,
+        "y1": 393.7992858886719,
+        "x2": 504.1378173828125,
+        "y2": 403.86102294921875
+      },
+      "snippet_for_email": "Notably, Pawagi & Kumar (2024) allowed students to 'work individually or in groups, and were free to use AI tools,' creating an ecologically valid setting that reflects the realities of modern CS education and enabling study of human-AI collaboration in programming tasks."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 5,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

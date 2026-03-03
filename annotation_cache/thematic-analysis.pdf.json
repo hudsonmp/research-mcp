@@ -1,0 +1,164 @@
+{
+  "filename": "thematic-analysis.pdf",
+  "title": "Using thematic analysis in psychology",
+  "annotations": [
+    {
+      "page": 3,
+      "text": "researchers make their (epistemological and other) assumptions explicit. Qualitative psychologists need to be clear about what they are doing and why, and to include the often-omitted 'how' they did their analysis in their reports",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Explicit epistemological positioning is a methodological best practice directly applicable to PhD students in CS education who must justify their qualitative approach when studying phenomena like student metacognition, LLM interactions, or software testing comprehension.",
+      "importance": 8,
+      "rect": {
+        "x1": 352.54010009765625,
+        "y1": 553.74462890625,
+        "x2": 435.04132080078125,
+        "y2": 563.7072143554688
+      },
+      "snippet_for_email": "Braun & Clarke (2006) insist that 'researchers make their epistemological and other assumptions explicit' and include 'the often-omitted how they did their analysis.' This is essential guidance for PhD students in CS/SE education research preparing journal submissions or dissertation chapters on qualitative studies."
+    },
+    {
+      "page": 3,
+      "text": "thematic analysis should be seen as a foundational method for qualitative analysis. It is the first qualitative method of analysis that researchers should learn, as it provides core skills that will be useful for conducting many other forms of qualitative analysis",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "For PhD students entering CS education or software engineering research, this positions TA as an essential first methodology to master when designing studies around student learning, debugging behavior, or metacognitive development.",
+      "importance": 7,
+      "rect": {
+        "x1": 139.2043914794922,
+        "y1": 102.63980865478516,
+        "x2": 221.8929443359375,
+        "y2": 112.60240936279297
+      },
+      "snippet_for_email": "According to Braun & Clarke (2006), 'thematic analysis should be seen as a foundational method for qualitative analysis... it provides core skills that will be useful for conducting many other forms of qualitative analysis.' This is directly actionable advice for PhD students designing their first qualitative studies in CS or SE education."
+    },
+    {
+      "page": 3,
+      "text": "an absence of clear and concise guidelines around thematic analysis means that the 'anything goes' critique of qualitative research may well apply in some instances",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap directly motivates the paper's contribution and signals a broader problem in qualitative CS education research, where methodological rigor in studies involving LLMs, worked examples, or adaptive learning tools is often inconsistently reported.",
+      "importance": 7,
+      "rect": {
+        "x1": 329.2391052246094,
+        "y1": 285.5379333496094,
+        "x2": 435.063720703125,
+        "y2": 295.50054931640625
+      },
+      "snippet_for_email": "Braun & Clarke (2006) warn that 'an absence of clear and concise guidelines around thematic analysis means that the anything goes critique of qualitative research may well apply in some instances.' CS education researchers publishing qualitative findings on AI tutoring or requirements pedagogy should heed this caution to strengthen methodological credibility."
+    },
+    {
+      "page": 2,
+      "text": "we then provide clear guidelines to those wanting to start thematic analysis, or conduct it in a more deliberate and rigorous way, and consider potential pitfalls in conducting thematic analysis",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Step-by-step guidelines and pitfall identification are particularly valuable for PhD students new to qualitative research in CS education, supporting rigorous study design for investigations into scaffolding, adaptive learning, or requirements validation pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 107.34437561035156,
+        "y1": 253.10096740722656,
+        "x2": 399.2264404296875,
+        "y2": 263.0635681152344
+      },
+      "snippet_for_email": "Braun & Clarke (2006) provide 'clear guidelines to those wanting to start thematic analysis, or conduct it in a more deliberate and rigorous way,' along with common pitfalls—an invaluable resource for PhD students conducting their first qualitative studies in CS education or software engineering pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "thematic analysis is a poorly demarcated, rarely acknowledged, yet widely used qualitative analytic method within psychology",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Thematic analysis (TA) is a foundational qualitative method relevant to CS education researchers who analyze interview, think-aloud, or focus group data from studies on LLMs in teaching, requirements pedagogy, or metacognitive scaffolding.",
+      "importance": 6,
+      "rect": {
+        "x1": 56.491302490234375,
+        "y1": 181.3851776123047,
+        "x2": 399.22357177734375,
+        "y2": 191.3477783203125
+      },
+      "snippet_for_email": "Braun & Clarke (2006) note that 'thematic analysis is a poorly demarcated, rarely acknowledged, yet widely used qualitative analytic method within psychology.' For CS education researchers collecting qualitative data on student experiences with AI tools or requirements elicitation, this paper provides a rigorous methodological foundation."
+    },
+    {
+      "page": 2,
+      "text": "it offers an accessible and theoretically flexible approach to analysing qualitative data",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The flexibility of thematic analysis makes it suitable for CS education studies spanning diverse topics such as end-user programming accessibility, software testing education, and adaptive learning, where researchers may hold varying epistemological stances.",
+      "importance": 6,
+      "rect": {
+        "x1": 109.32795715332031,
+        "y1": 205.3093719482422,
+        "x2": 293.1965637207031,
+        "y2": 215.27197265625
+      },
+      "snippet_for_email": "Braun & Clarke (2006) argue that thematic analysis 'offers an accessible and theoretically flexible approach to analysing qualitative data,' making it an appealing choice for interdisciplinary CS education research teams studying LLM-assisted programming or requirements engineering pedagogy."
+    },
+    {
+      "page": 21,
+      "text": "thematic analysis provides a flexible and useful research tool, which can potentially provide a rich and detailed, yet complex, account of data",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Rich qualitative accounts are especially valuable in CS education research where understanding why students struggle with requirements elicitation, software testing, or AI-assisted code review requires depth beyond quantitative metrics alone.",
+      "importance": 6,
+      "rect": {
+        "x1": 223.84408569335938,
+        "y1": 325.22479248046875,
+        "x2": 296.0856018066406,
+        "y2": 334.19110107421875
+      },
+      "snippet_for_email": "Braun & Clarke (2006) demonstrate that thematic analysis 'provides a flexible and useful research tool, which can potentially provide a rich and detailed, yet complex, account of data.' Researchers studying nuanced phenomena like metacognitive scaffolding in STEM or end-user programming accessibility will find this methodological framing particularly valuable."
+    },
+    {
+      "page": 2,
+      "text": "thematic analysis is actually firmly in the second camp, and is compatible with both essentialist and constructionist paradigms within psychology",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Compatibility across paradigms is critical for CS education researchers who may study objective learning outcomes (essentialist) alongside student perceptions of AI tutors or requirement workshops (constructionist), allowing a single method to span multiple study designs.",
+      "importance": 5,
+      "rect": {
+        "x1": 56.491302490234375,
+        "y1": 181.3851776123047,
+        "x2": 149.80996704101562,
+        "y2": 191.3477783203125
+      },
+      "snippet_for_email": "Braun & Clarke (2006) establish that thematic analysis 'is compatible with both essentialist and constructionist paradigms,' making it a versatile tool for CS education researchers whose work spans measurable learning gains and lived student experiences with novel educational technologies."
+    },
+    {
+      "page": 2,
+      "text": "we outline what thematic analysis is, locating it in relation to other qualitative analytic methods that search for themes or patterns, and in relation to different epistemological and ontological positions",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Situating TA among competing methods (grounded theory, IPA, discourse analysis) helps CS education researchers select the most appropriate approach for their specific research questions, such as understanding student mental models of requirements or attitudes toward AI coding assistants.",
+      "importance": 5,
+      "rect": {
+        "x1": 179.4566650390625,
+        "y1": 217.27146911621094,
+        "x2": 399.19757080078125,
+        "y2": 227.23406982421875
+      },
+      "snippet_for_email": "Braun & Clarke (2006) carefully locate thematic analysis 'in relation to other qualitative analytic methods that search for themes or patterns, and in relation to different epistemological and ontological positions,' providing CS education researchers with a comparative framework for justifying their methodological choices."
+    },
+    {
+      "page": 2,
+      "text": "we aim to write a paper that will be useful as both a teaching and research tool in qualitative psychology",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The dual teaching-and-research framing mirrors the goals of CS education researchers who must both conduct rigorous studies and translate findings into pedagogical practice, e.g., designing better requirements elicitation exercises or AI-assisted programming curricula.",
+      "importance": 4,
+      "rect": {
+        "x1": 274.3047180175781,
+        "y1": 468.3078308105469,
+        "x2": 435.02325439453125,
+        "y2": 478.27044677734375
+      },
+      "snippet_for_email": "Braun & Clarke (2006) explicitly designed their paper 'to be useful as both a teaching and research tool,' reflecting a dual purpose that resonates with CS education researchers whose work simultaneously advances scholarly knowledge and informs classroom practice around topics like LLM-based tutoring or software testing pedagogy."
+    }
+  ],
+  "total_annotations": 10,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 6,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

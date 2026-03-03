@@ -1,0 +1,209 @@
+{
+  "filename": "2009.05653v1.pdf",
+  "title": "arXiv:2009.05653v1  [cs.CY]  11 Sep 2020",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "very few of these have been analyzed with respect to AI literacy frameworks to determine how well they teach students particular competencies. This is largely due to the nascency of the K-12 AI education field",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified gap — lack of rigorous evaluation of AI education tools against literacy frameworks — applies equally to LLM-based CS education tools, representing a clear PhD research opportunity in empirical CS education.",
+      "importance": 9,
+      "rect": {
+        "x1": 274.9505920410156,
+        "y1": 633.3974609375,
+        "x2": 292.5046691894531,
+        "y2": 643.3600463867188
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) identify that 'very few of these have been analyzed with respect to AI literacy frameworks to determine how well they teach students particular competencies,' citing the 'nascency of the K-12 AI education field.' This gap extends to LLM-integrated programming tools and warrants systematic investigation."
+    },
+    {
+      "page": 1,
+      "text": "We found students struggled most with the concepts of AI ethics and learning, and recommend emphasizing these topics when teaching.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This key finding about student difficulty with AI ethics and machine learning concepts is directly relevant to designing LLM-based CS education tools that address misconceptions and scaffold understanding of how models learn.",
+      "importance": 8,
+      "rect": {
+        "x1": 213.2356719970703,
+        "y1": 396.0379943847656,
+        "x2": 282.5369567871094,
+        "y2": 405.00439453125
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) found that 'students struggled most with the concepts of AI ethics and learning, and recommend emphasizing these topics when teaching.' This has direct implications for curriculum design when integrating LLMs into programming education."
+    },
+    {
+      "page": 1,
+      "text": "recommend that future work leverages design considerations from the literature to optimize engagement, collaborates with teachers, and addresses a range of student abilities through pacing and opportunities for extension",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "These recommendations — differentiated pacing and extension opportunities — align directly with adaptive learning and scaffolding research interests, suggesting concrete design principles for future educational technology systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) recommend that 'future work leverages design considerations from the literature to optimize engagement... and addresses a range of student abilities through pacing and opportunities for extension.' This directly informs adaptive scaffolding system design in CS education research."
+    },
+    {
+      "page": 2,
+      "text": "she dragged out a define slot block and set the slot type to Food so that the Voice User Interface (VUI) would recognize when someone mentioned food. She then dragged in three define intent blocks to specify various ways users may interact",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The block-based specification of intents and slots is a visual approach to requirements elicitation, connecting to requirements engineering pedagogy by having students articulate user interaction scenarios in structured, executable form.",
+      "importance": 8,
+      "rect": {
+        "x1": 179.2398681640625,
+        "y1": 529.5885009765625,
+        "x2": 261.2096862792969,
+        "y2": 539.7249755859375
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) describe students using visual blocks to specify intents and slots — 'dragged in three define intent blocks to specify various ways users may interact.' This block-based interaction design mirrors requirements elicitation and specification activities relevant to software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "We evaluate our Conversational Agent Interface for MIT App Inventor and workshop curriculum with respect to 8 AI competencies from the literature. Furthermore, we analyze teacher (n=9) and student (n=47) feedback from workshops",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This study uses a competency-based evaluation framework for an AI literacy curriculum, offering a methodological model for researchers designing assessments in CS education contexts including LLM-based tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 183.15335083007812,
+        "y1": 316.1794128417969,
+        "x2": 264.20147705078125,
+        "y2": 325.30230712890625
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) note that they 'evaluate our Conversational Agent Interface for MIT App Inventor and workshop curriculum with respect to 8 AI competencies from the literature,' analyzing feedback from 9 teachers and 47 students. This competency-framework approach may inform assessment design in LLM-integrated CS education research."
+    },
+    {
+      "page": 1,
+      "text": "students develop conversational agents using an interface in MIT App Inventor. We add presentations, interactive activities and student assessments developed according to Long and Magerko's AI literacy design recommendations and competencies.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of a structured, competency-aligned curriculum with interactive activities mirrors scaffolded, worked-example approaches relevant to CS education methodology research, including teaching programming concepts via conversational AI construction.",
+      "importance": 7,
+      "rect": {
+        "x1": 432.5555114746094,
+        "y1": 459.63623046875,
+        "x2": 558.004638671875,
+        "y2": 469.5988464355469
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) describe how 'students develop conversational agents using an interface in MIT App Inventor,' with 'presentations, interactive activities and student assessments developed according to Long and Magerko's AI literacy design recommendations.' This scaffolded approach offers a replicable model for LLM-based CS pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "She had heard that by giving Alexa training example sentences for each intent, Alexa would learn to categorize new sentences too. Finally, Sheila defined the skill's endpoint function",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This scenario illustrates end-user programming of conversational AI through intent specification and training examples — directly relevant to end-user programming accessibility research and requirement elicitation pedagogy for non-expert users.",
+      "importance": 7,
+      "rect": {
+        "x1": 180.4552764892578,
+        "y1": 595.5164184570312,
+        "x2": 267.7375793457031,
+        "y2": 605.47900390625
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) illustrate a student who defines intents and training examples so that 'Alexa would learn to categorize new sentences,' then defines 'the skill's endpoint function.' This end-user programming scenario is relevant to accessibility and requirements elicitation pedagogy research."
+    },
+    {
+      "page": 1,
+      "text": "RQ1: How does building and learning about conversational agents affect students' understanding of AI and conversational AI competencies? RQ2: What are effective teaching methods and curriculum content for AI literacy workshops?",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "These research questions provide a reusable empirical framework structure for PhD researchers studying the impact of AI tool construction on CS conceptual understanding and effective pedagogy design.",
+      "importance": 7,
+      "rect": {
+        "x1": 329.4630126953125,
+        "y1": 558.3092041015625,
+        "x2": 513.1135864257812,
+        "y2": 568.3627319335938
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) structure their study around two research questions: 'How does building and learning about conversational agents affect students' understanding of AI competencies?' and 'What are effective teaching methods for AI literacy workshops?' This dual-focus design offers a model for empirical CS education studies."
+    },
+    {
+      "page": 1,
+      "text": "One work that does assess student learning of AI competencies involves teaching linear regression and gradient descent under three different conditions (Register and Ko 2020). However, this activity is for undergraduate students rather than K-12.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap in assessed AI learning outcomes at the K-12 level also points to a broader deficit in evaluated CS education interventions across age groups, representing a research opportunity for PhD students in CS education.",
+      "importance": 7,
+      "rect": {
+        "x1": 516.2313842773438,
+        "y1": 339.0213623046875,
+        "x2": 558.0046997070312,
+        "y2": 348.9839782714844
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) note that rigorous assessment of AI competency learning exists for undergraduates (Register and Ko 2020) but 'this activity is for undergraduate students rather than K-12,' highlighting an under-researched age range. This gap extends to LLM-integrated CS education across educational levels."
+    },
+    {
+      "page": 1,
+      "text": "Researchers have only recently developed relevant AI literacy frameworks, like the Big AI Ideas (Touretzky et al. 2019), AI Competencies and Design Considerations (Long and Magerko 2020), the Machine Learning Education Framework (Lao 2020)",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Enumerating existing AI literacy frameworks provides a foundation for researchers designing LLM-based CS education studies, offering established competency structures that could be adapted to requirements engineering or software testing pedagogy.",
+      "importance": 6,
+      "rect": {
+        "x1": 451.8132629394531,
+        "y1": 218.40748596191406,
+        "x2": 538.3484497070312,
+        "y2": 228.37008666992188
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) survey key AI literacy frameworks including 'the Big AI Ideas, AI Competencies and Design Considerations (Long and Magerko 2020), and the Machine Learning Education Framework.' These frameworks can anchor pedagogical design for LLM-assisted CS education research."
+    },
+    {
+      "page": 2,
+      "text": "We designed the curriculum for a remote workshop series running five days, 2.5 hours per day over Zoom for students in 8-12th grade with little-to-no experience programming. The only requirement was an internet-connected computer",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The low-barrier, remote delivery format is relevant to accessibility and end-user programming research, demonstrating how AI programming education can reach novice learners with minimal prerequisites — a design consideration for inclusive educational technology.",
+      "importance": 6,
+      "rect": {
+        "x1": 319.5,
+        "y1": 118.91242980957031,
+        "x2": 558.0045776367188,
+        "y2": 128.87503051757812
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) designed curriculum 'for students in 8-12th grade with little-to-no experience programming,' requiring only 'an internet-connected computer.' This low-barrier remote design is pertinent to end-user programming accessibility and inclusive educational technology research."
+    },
+    {
+      "page": 1,
+      "text": "Technology's inner workings are often masked by simple user interfaces, and few users truly know how computers provide them with the information they receive",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This opacity problem is a foundational motivation for AI literacy education and connects to metacognitive scaffolding research — students need explicit instruction to develop mental models of AI systems they interact with daily.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) observe that 'technology's inner workings are often masked by simple user interfaces, and few users truly know how computers provide them with the information they receive.' This opacity gap motivates both AI literacy curricula and metacognitive scaffolding research in STEM education."
+    },
+    {
+      "page": 1,
+      "text": "she added a CloudDB component to her app, facilitating communication between the app and the Alexa skill (or voice-based app for Alexa) she would create. Finally, she added an event block, which would update the app's screen when Alexa spoke",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The integration of cloud components and event-driven logic in a novice-accessible environment represents a testing and debugging challenge relevant to software testing education — students must verify multi-component system behavior.",
+      "importance": 5,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Van Brummelen et al. (2020) describe students integrating CloudDB components and event blocks to coordinate app and voice assistant behavior. This multi-component system design introduces testing and debugging challenges relevant to software testing education research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 1,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

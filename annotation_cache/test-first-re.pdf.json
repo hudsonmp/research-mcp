@@ -1,0 +1,194 @@
+{
+  "filename": "test-first-re.pdf",
+  "title": "A Model of How Students Engineer Test Cases With",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "In the presence of testing feedback, students did not appear to consider problem coverage as a testing goal so much as program coverage. While test adequacy criteria can be useful for assessment of software tests, we must consider whether they represent good goals for testing, and if our current methods of practice and assessment are encouraging poor testing habits.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly challenges conventional software testing pedagogy, suggesting that commonly used assessment mechanisms may inadvertently instill poor testing habits — highly relevant to software testing education and curriculum design research.",
+      "importance": 10,
+      "rect": {
+        "x1": 110.92410278320312,
+        "y1": 338.07275390625,
+        "x2": 118.44780731201172,
+        "y2": 347.0391540527344
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) found that 'students did not appear to consider problem coverage as a testing goal so much as program coverage,' raising the concern that current assessment methods may be 'encouraging poor testing habits.' This has direct implications for how we design software testing education."
+    },
+    {
+      "page": 2,
+      "text": "Mutation-based feedback tended to be cognitively overwhelming for students, and they resorted to weaker heuristics in order to address this feedback.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding highlights a metacognitive scaffolding gap: when feedback exceeds students' cognitive capacity, they abandon principled strategies. This is directly relevant to research on metacognitive scaffolding in STEM education and adaptive learning design.",
+      "importance": 9,
+      "rect": {
+        "x1": 282.7406921386719,
+        "y1": 316.1578674316406,
+        "x2": 340.24853515625,
+        "y2": 325.124267578125
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) found that 'mutation-based feedback tended to be cognitively overwhelming for students, and they resorted to weaker heuristics,' suggesting a need for scaffolded feedback mechanisms in software testing education."
+    },
+    {
+      "page": 2,
+      "text": "Our findings are organized into a process model describing how students completed software testing tasks while being guided by a test adequacy criterion. Program comprehension strategies were commonly employed to reason about feedback and devise test cases.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The resulting process model contributes a theoretical framework for understanding student behavior in software testing, which could scaffold the design of adaptive learning systems or LLM-based tutoring tools for CS education.",
+      "importance": 9,
+      "rect": {
+        "x1": 94.68840026855469,
+        "y1": 294.24285888671875,
+        "x2": 109.07588958740234,
+        "y2": 303.2092590332031
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) present 'a process model describing how students completed software testing tasks while being guided by a test adequacy criterion,' finding that 'program comprehension strategies were commonly employed.' This model could inform the design of AI-assisted testing education tools."
+    },
+    {
+      "page": 2,
+      "text": "We use grounded theory to explore this interaction. We conducted 12 think-aloud interviews with students as they were asked to complete a series of software testing tasks, each of which involved a different feedback mechanism. Interviews were recorded and transcripts were analyzed, and we present the overarching themes that emerged from our analysis.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of grounded theory and think-aloud protocols offers a replicable qualitative methodology for studying student cognition during programming tasks — relevant to PhD researchers designing novel educational technology studies in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 91.1155014038086,
+        "y1": 250.40386962890625,
+        "x2": 102.92604064941406,
+        "y2": 259.3702697753906
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) employed grounded theory with think-aloud interviews to study student behavior during software testing tasks, stating they 'conducted 12 think-aloud interviews with students as they were asked to complete a series of software testing tasks.' This methodology could be adapted for studying LLM-assisted debugging or requirements elicitation."
+    },
+    {
+      "page": 1,
+      "text": "Scatalon et al. [59] note that most scholarship in the area describes tools and experience reports, and describe a need for theory generation and experimental research about various aspects of testing instruction, e.g., how we should teach testing, how students learn testing, their perspectives on testing, and the impact of",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage explicitly identifies a research gap in software testing education — the lack of theory-driven and experimental research — making it directly actionable for PhD students seeking dissertation topics in CS education and software engineering pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) highlight that prior work notes 'a need for theory generation and experimental research about various aspects of testing instruction, e.g., how we should teach testing, how students learn testing.' This gap remains an open opportunity for PhD research."
+    },
+    {
+      "page": 2,
+      "text": "Little is known about how students choose test cases for their software while being guided by these feedback mechanisms. We aim to explore the interaction between students and commonly used testing feedback mechanisms (in this case, branch coverage and mutation-based feedback).",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly frames the research gap the paper addresses, highlighting that the cognitive processes students use when interacting with automated testing feedback are under-studied — an important gap for those designing LLM-based or automated feedback systems in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 100.58329772949219,
+        "y1": 217.52685546875,
+        "x2": 119.79381561279297,
+        "y2": 226.49325561523438
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) identify that 'little is known about how students choose test cases for their software while being guided by these feedback mechanisms,' motivating their study and pointing to a broader open area for AI-assisted feedback research in CS education."
+    },
+    {
+      "page": 3,
+      "text": "Grounded theory is appropriate when little is known about the phenomenon being studied, and we are aware of little prior work exploring the interaction between students (or indeed, professional developers) and test adequacy criteria as they create software tests.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This reinforces the novelty of studying student-feedback interaction in software testing, and signals that findings may generalize to professional developers — expanding relevance for researchers in both CS education and software engineering practice.",
+      "importance": 8,
+      "rect": {
+        "x1": 264.197998046875,
+        "y1": 359.66790771484375,
+        "x2": 304.96990966796875,
+        "y2": 369.6304931640625
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) note that 'little prior work exploring the interaction between students (or indeed, professional developers) and test adequacy criteria as they create software tests' exists, establishing a broad and open research gap spanning education and industry contexts."
+    },
+    {
+      "page": 3,
+      "text": "Students are often expected to meet some threshold using one of the above criteria for their tests to be considered 'thorough'. That is, they are incentivized to write 'strong' (according to the criterion) test suites in their programming projects.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This describes the current state of software testing assessment in CS education, directly relevant to researchers studying how automated feedback and assessment criteria shape student learning behaviors, including in LLM-augmented environments.",
+      "importance": 7,
+      "rect": {
+        "x1": 100.52110290527344,
+        "y1": 192.29489135742188,
+        "x2": 135.72593688964844,
+        "y2": 202.2574920654297
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) observe that students 'are incentivized to write strong (according to the criterion) test suites,' raising questions about whether coverage-based incentives align with genuine software quality goals — a concern amplified in the era of LLM-generated code and tests."
+    },
+    {
+      "page": 3,
+      "text": "Prior work has compared test adequacy criteria in terms of defect-detection capability; mutation analysis is a far stronger and more reliable criterion than branch coverage. Other studies have explored the thought processes of students and software engineers as they compose test suites and of students as they write programs.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This situates the paper within existing literature on student cognition during programming and testing, providing context for researchers interested in both software testing education and the cognitive dimensions of CS learning.",
+      "importance": 7,
+      "rect": {
+        "x1": 55.46699905395508,
+        "y1": 228.159912109375,
+        "x2": 75.99393463134766,
+        "y2": 238.1225128173828
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) note that 'mutation analysis is a far stronger and more reliable criterion than branch coverage' and build on prior work exploring 'the thought processes of students and software engineers as they compose test suites,' contributing a new cognitive process model to the field."
+    },
+    {
+      "page": 3,
+      "text": "Testing tasks were carried out using an application we built for researching and assigning software testing exercises. We used grounded theory to explore how students approach a software testing task and interact with various feedback mechanisms.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The development of a custom research application for assigning and studying software testing tasks represents a novel educational technology contribution, relevant to researchers building or evaluating adaptive learning and assessment tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 45.50400161743164,
+        "y1": 335.7549133300781,
+        "x2": 75.39678192138672,
+        "y2": 345.7174987792969
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) describe 'an application we built for researching and assigning software testing exercises,' combining custom educational technology with grounded theory — a methodological model for future CS education tool research."
+    },
+    {
+      "page": 3,
+      "text": "CS educators commonly assess the quality of student-written software tests in addition to solution correctness. As such, as students implement solutions and write tests, it is usually desirable for them to engage in a related self-checking behavior—using a test adequacy criterion to frequently assess the quality of their own tests.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The notion of self-checking via test adequacy criteria connects directly to metacognitive scaffolding in STEM education — students must monitor and regulate their own testing process, a skill that educational technology and AI tutors could support.",
+      "importance": 7,
+      "rect": {
+        "x1": 190.09820556640625,
+        "y1": 108.6129379272461,
+        "x2": 201.3649139404297,
+        "y2": 118.5755386352539
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) highlight that students should 'engage in a related self-checking behavior — using a test adequacy criterion to frequently assess the quality of their own tests,' framing software testing as a metacognitive practice with implications for scaffolded learning design."
+    },
+    {
+      "page": 3,
+      "text": "Testing is taught at various levels in the undergraduate CS curriculum, e.g., in dedicated software testing courses, in introductory programming courses, or integrated holistically into the curriculum.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This survey of where testing appears in CS curricula is directly useful for researchers and PhD students mapping the landscape of software engineering education and identifying intervention points for novel pedagogical approaches.",
+      "importance": 6,
+      "rect": {
+        "x1": 45.50400161743164,
+        "y1": 447.02191162109375,
+        "x2": 75.39678192138672,
+        "y2": 456.9844970703125
+      },
+      "snippet_for_email": "Shin & Kazerouni (2024, TOCE) map how 'testing is taught at various levels in the undergraduate CS curriculum,' from dedicated courses to introductory programming — providing a useful curricular framing for researchers designing testing education interventions."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

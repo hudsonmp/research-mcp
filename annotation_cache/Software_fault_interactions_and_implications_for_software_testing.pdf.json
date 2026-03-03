@@ -1,0 +1,209 @@
+{
+  "filename": "Software_fault_interactions_and_implications_for_software_testing.pdf",
+  "title": "Interactions",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "software failures in a variety of domains were caused by combinations of relatively few conditions. These results have important implications for testing. If all faults in a system can be triggered by a combination of n or fewer parameters, then testing all n-tuples of parameters is effectively equivalent to exhaustive testing",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This core finding directly underpins software testing education, providing an empirically grounded rationale for teaching combinatorial testing strategies rather than exhaustive testing, which is highly relevant for software testing education curricula.",
+      "importance": 9,
+      "rect": {
+        "x1": 213.40380859375,
+        "y1": 188.14906311035156,
+        "x2": 277.2964172363281,
+        "y2": 195.12286376953125
+      },
+      "snippet_for_email": "Kuhn, Wallace & Gallo (2004) found that 'software failures in a variety of domains were caused by combinations of relatively few conditions,' concluding that 'testing all n-tuples of parameters is effectively equivalent to exhaustive testing.' This has direct implications for how we teach systematic test design to students."
+    },
+    {
+      "page": 1,
+      "text": "97 percent of the reported flaws could be detected by testing all pairs of parameter settings, and only three of the recalls had an FTFI number greater than 2. (The number of failures triggered by a single condition was not given in [4], but we reviewed the data and report this figure in Table 1.) The most complex of these failures required four conditions.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This quantitative finding from FDA medical device recall data provides compelling empirical evidence that pairwise testing is remarkably effective, a result that can motivate and ground student learning about systematic testing strategies in safety-critical domains.",
+      "importance": 9,
+      "rect": {
+        "x1": 471.4523620605469,
+        "y1": 400.9067077636719,
+        "x2": 540.2606811523438,
+        "y2": 409.4426574707031
+      },
+      "snippet_for_email": "Kuhn et al. (2004) report that across FDA medical device recall data, '97 percent of the reported flaws could be detected by testing all pairs of parameter settings,' with the most complex failure requiring only four conditions. This striking result offers strong motivation for teaching pairwise and combinatorial testing methods."
+    },
+    {
+      "page": 1,
+      "text": "Exhaustive testing of computer software is intractable, but empirical studies of software failures suggest that testing can in some cases be effectively exhaustive.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This concise, paradoxical central thesis—that exhaustive testing is intractable yet practically achievable through combinatorial methods—is ideal as a high-impact teaching moment and research motivation statement for software testing education researchers.",
+      "importance": 9,
+      "rect": {
+        "x1": 61.400028228759766,
+        "y1": 169.21376037597656,
+        "x2": 272.26409912109375,
+        "y2": 176.18756103515625
+      },
+      "snippet_for_email": "The central thesis of Kuhn, Wallace & Gallo (2004) is that while 'exhaustive testing of computer software is intractable, empirical studies of software failures suggest that testing can in some cases be effectively exhaustive.' This finding has profound implications for both software testing pedagogy and the design of AI-assisted test generation tools."
+    },
+    {
+      "page": 1,
+      "text": "if a long history of failure data shows that a particular type of application has never required the interaction of more than four parameters to reveal a failure, then an appropriate testing goal for that class of applications might be to test all 5-way or fewer interactions",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This empirically-driven heuristic for setting testing goals offers a concrete, teachable framework for software testing education, enabling instructors to scaffold student understanding of risk-based test strategy selection.",
+      "importance": 8,
+      "rect": {
+        "x1": 199.7228240966797,
+        "y1": 577.9549560546875,
+        "x2": 277.2508850097656,
+        "y2": 586.4909057617188
+      },
+      "snippet_for_email": "Kuhn et al. (2004) propose that 'if a long history of failure data shows that a particular type of application has never required the interaction of more than four parameters to reveal a failure, then an appropriate testing goal for that class of applications might be to test all 5-way or fewer interactions.' This domain-specific guidance could scaffold student decision-making in testing courses."
+    },
+    {
+      "page": 1,
+      "text": "more than 70 percent of documented failures were triggered by only one or two conditions, and that no failure had an FTFI number greater than 6",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Evidence from open-source browser and server software reinforces the low fault-interaction ceiling across domains, which is a key finding researchers in software testing education can use to justify bounded, systematic test coverage strategies to students.",
+      "importance": 8,
+      "rect": {
+        "x1": 306.9346923828125,
+        "y1": 508.6221618652344,
+        "x2": 540.2335205078125,
+        "y2": 517.1581420898438
+      },
+      "snippet_for_email": "Analyzing Mozilla and Apache bug databases, Kuhn et al. (2004) found that 'more than 70 percent of documented failures were triggered by only one or two conditions, and that no failure had an FTFI number greater than 6,' suggesting that combinatorial testing up to 6-way interactions may offer near-exhaustive practical coverage."
+    },
+    {
+      "page": 1,
+      "text": "In reality, of course, we can never know in advance what degree of interaction is required to trigger all faults in a system. A somewhat more practical alternative, however, may be to collect empirical data on faults that occur among similar systems in various application domains.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This acknowledged limitation—that fault interaction degree cannot be known a priori—represents an open research gap relevant to PhD students exploring adaptive testing strategies, requirements-driven test planning, and AI-assisted test generation.",
+      "importance": 8,
+      "rect": {
+        "x1": 38.154632568359375,
+        "y1": 535.6063232421875,
+        "x2": 277.23736572265625,
+        "y2": 544.1422729492188
+      },
+      "snippet_for_email": "Kuhn et al. (2004) candidly note that 'we can never know in advance what degree of interaction is required to trigger all faults in a system,' pointing to an open research problem around empirically-grounded, adaptive test strategy selection that remains relevant for AI-assisted and requirement-driven testing research today."
+    },
+    {
+      "page": 1,
+      "text": "We will refer to the number of conditions required to trigger a failure as the failure-triggering fault interaction (FTFI) number. For example, if a microwave oven control module fails when power is set on 'High' and time is set to 20 minutes, the FTFI number is 2.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The introduction of the FTFI number as a formal construct provides an accessible, concrete vocabulary for teaching fault interaction concepts in software testing education, offering a worked-example style explanation ideal for novice learners.",
+      "importance": 7,
+      "rect": {
+        "x1": 264.7467956542969,
+        "y1": 620.3035278320312,
+        "x2": 277.2712707519531,
+        "y2": 628.8394775390625
+      },
+      "snippet_for_email": "Kuhn et al. (2004) introduce the 'failure-triggering fault interaction (FTFI) number' with a relatable example of a microwave oven control module, offering a pedagogically accessible framework for teaching fault interaction concepts in undergraduate and graduate software testing courses."
+    },
+    {
+      "page": 1,
+      "text": "Seeking to locate the maximum number of latent errors under generally immovable deadlines is daunting, to say the least. Consider, for example, a device that has 20 inputs, each having 10 possible values. This scenario yields a total of 10^20 combinations of settings. Only a few hundred test cases can be built and executed under most budgets",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage articulates the fundamental intractability problem in software testing in an accessible, motivating way, making it highly useful as an entry point for teaching software testing trade-offs and for framing research into scalable testing methodologies.",
+      "importance": 7,
+      "rect": {
+        "x1": 199.66644287109375,
+        "y1": 314.5072937011719,
+        "x2": 277.2613830566406,
+        "y2": 323.0432434082031
+      },
+      "snippet_for_email": "Kuhn et al. (2004) vividly illustrate the testing challenge: a device with 20 inputs at 10 values each 'yields a total of 10^20 combinations of settings,' yet 'only a few hundred test cases can be built and executed under most budgets.' This framing is powerful for motivating student engagement with systematic testing strategies."
+    },
+    {
+      "page": 1,
+      "text": "testing all pairs of input values detected over 80 percent of the bugs classified as either 'correctness' or 'convergence' flaws in onboard planning software (i.e., successfully finding a feasible path), but only about half of engine and interface bugs",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This nuanced finding that pairwise testing effectiveness varies by fault category (correctness vs. interface bugs) is a critical insight for software testing education, highlighting the need to teach students domain- and fault-type-aware test strategy selection.",
+      "importance": 7,
+      "rect": {
+        "x1": 423.6602478027344,
+        "y1": 669.8549194335938,
+        "x2": 540.2537231445312,
+        "y2": 678.390869140625
+      },
+      "snippet_for_email": "Kuhn et al. (2004) found in NASA's Deep Space 1 RAX software that pairwise testing detected over 80% of correctness flaws 'but only about half of engine and interface bugs,' demonstrating that test strategy effectiveness is fault-category-dependent—an important nuance for software testing curriculum design."
+    },
+    {
+      "page": 1,
+      "text": "Difficulty in interpreting some of the failure reports (e.g., in some cases, it was not clear whether some conditions were 'don't care' or were required to reproduce the failure) led to conservative assumptions regarding failure causes. Thus, some of the failures with high FTFI numbers may actually have been less than 6.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This methodological limitation around ambiguous failure report interpretation highlights a requirements engineering challenge—precise specification of failure conditions—that connects directly to requirements elicitation pedagogy and the need for better failure documentation standards.",
+      "importance": 6,
+      "rect": {
+        "x1": 376.5500183105469,
+        "y1": 530.165283203125,
+        "x2": 540.22314453125,
+        "y2": 538.7012329101562
+      },
+      "snippet_for_email": "Kuhn et al. (2004) note that 'difficulty in interpreting some of the failure reports' due to ambiguity about required versus irrelevant conditions introduced uncertainty in their analysis, underscoring the importance of precise requirements and defect specification—a connection directly relevant to requirements engineering education research."
+    },
+    {
+      "page": 2,
+      "text": "We analyzed 329 error reports from development and integration testing of a large distributed system being developed at NASA Goddard Space Flight Center.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of real-world industrial error report data from a safety-critical NASA system provides an authentic, high-stakes context that researchers in software testing education can leverage as a case study dataset for teaching fault analysis and combinatorial test design.",
+      "importance": 6,
+      "rect": {
+        "x1": 26.192535400390625,
+        "y1": 287.1817626953125,
+        "x2": 277.20782470703125,
+        "y2": 295.71771240234375
+      },
+      "snippet_for_email": "Kuhn et al. (2004) base their analysis on '329 error reports from development and integration testing of a large distributed system being developed at NASA Goddard Space Flight Center,' providing an authentic industrial dataset that could serve as a rich pedagogical resource for software testing courses."
+    },
+    {
+      "page": 1,
+      "text": "For variables with a continuous range of values, partition testing of all n-way combinations of equivalence classes might be considered pseudoexhaustive.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The concept of pseudoexhaustive partition testing bridges combinatorial methods with equivalence class analysis, offering a sophisticated yet teachable methodology that connects software testing education with requirements-driven test specification techniques.",
+      "importance": 6,
+      "rect": {
+        "x1": 26.19245147705078,
+        "y1": 503.97247314453125,
+        "x2": 277.2508850097656,
+        "y2": 512.5084228515625
+      },
+      "snippet_for_email": "Kuhn et al. (2004) extend their framework to continuous variables, proposing that 'partition testing of all n-way combinations of equivalence classes might be considered pseudoexhaustive'—a key methodological bridge between combinatorial testing theory and practical requirements-based test design pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "Nair et al. described a case study of combinatorial testing for a small subsystem of a screen-based administrative database... only one screen of a subsystem with two known faults was involved, but pairwise testing was sufficient to detect both faults.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This small-scale case study result is pedagogically significant, showing that even minimal pairwise testing suffices for simple systems, making it a useful worked example for introducing combinatorial testing concepts to novice students in CS education contexts.",
+      "importance": 5,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Kuhn et al. (2004) cite Nair et al.'s finding that for a screen-based administrative database, 'pairwise testing was sufficient to detect both faults,' offering a compact, accessible worked example for introducing combinatorial testing in undergraduate software engineering courses."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "processed": [
+    "kenneth koedinger",
+    "james prather",
+    "daniel zingaro",
+    "leo porter",
+    "hua shen",
+    "james finnie-ansley",
+    "david h. smith iv au2",
+    "tongshuang wu",
+    "samvrit srinath",
+    "annapurna vadaparty",
+    "andrew luxton-reilly",
+    "juho leinonen",
+    "sami sarsa",
+    "brett a. becker",
+    "chenyang yang"
+  ],
+  "entries": [
+    {
+      "professor": "Tongshuang Wu",
+      "started": "2026-02-18T16:45:20.120037",
+      "s2_resolved": true,
+      "s2_id": "35232494",
+      "institution": "Carnegie Mellon University",
+      "scraped_homepage": true,
+      "claude_extracted": false,
+      "students_found": 4,
+      "completed": "2026-02-18T16:45:20.766023"
+    },
+    {
+      "professor": "Daniel Zingaro",
+      "method": "s2_only",
+      "s2_id": "3213304",
+      "institution": "Unknown",
+      "students_found": 4,
+      "completed": "2026-02-18T16:45:42.170862"
+    },
+    {
+      "professor": "Leo Porter",
+      "method": "s2_only",
+      "s2_id": "2386816094",
+      "institution": "Unknown",
+      "students_found": 2,
+      "completed": "2026-02-18T16:45:50.649098"
+    },
+    {
+      "professor": "Brett A. Becker",
+      "method": "s2_only",
+      "s2_id": "2249760349",
+      "institution": "University College Dublin",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:05.513391"
+    },
+    {
+      "professor": "Kenneth Koedinger",
+      "method": "s2_only",
+      "s2_id": "2060003596",
+      "institution": "Unknown",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:09.765975"
+    },
+    {
+      "professor": "James Prather",
+      "method": "s2_only",
+      "s2_id": "144793710",
+      "institution": "Abilene Christian University",
+      "students_found": 5,
+      "completed": "2026-02-18T16:46:12.772430"
+    },
+    {
+      "professor": "Samvrit Srinath",
+      "method": "s2_only",
+      "s2_id": "2386815766",
+      "institution": "Unknown",
+      "students_found": 2,
+      "completed": "2026-02-18T16:46:19.192070"
+    },
+    {
+      "professor": "Andrew Luxton-Reilly",
+      "method": "s2_only",
+      "s2_id": "1402104736",
+      "institution": "University of Auckland",
+      "students_found": 9,
+      "completed": "2026-02-18T16:46:21.357793"
+    },
+    {
+      "professor": "Annapurna Vadaparty",
+      "method": "s2_only",
+      "s2_id": "66569580",
+      "institution": "Unknown",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:25.651475"
+    },
+    {
+      "professor": "Juho Leinonen",
+      "method": "s2_only",
+      "s2_id": "2065579968",
+      "institution": "University of Helsinki / Aalto",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:29.851722"
+    },
+    {
+      "professor": "David H. Smith IV au2",
+      "method": "s2_only",
+      "s2_id": null,
+      "institution": "Unknown",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:35.018468"
+    },
+    {
+      "professor": "James Finnie-Ansley",
+      "method": "s2_only",
+      "s2_id": "2333431520",
+      "institution": "Victoria University of Wellington",
+      "students_found": 0,
+      "completed": "2026-02-18T16:46:39.232402"
+    },
+    {
+      "professor": "Chenyang Yang",
+      "method": "s2_only",
+      "s2_id": "9251967",
+      "institution": "Unknown",
+      "students_found": 5,
+      "completed": "2026-02-18T16:47:05.155682"
+    },
+    {
+      "professor": "Sami Sarsa",
+      "method": "s2_only",
+      "s2_id": "1571527353",
+      "institution": "University of Helsinki",
+      "students_found": 5,
+      "completed": "2026-02-18T16:47:07.258937"
+    },
+    {
+      "professor": "Hua Shen",
+      "method": "s2_only",
+      "s2_id": "2110826073",
+      "institution": "Unknown",
+      "students_found": 0,
+      "completed": "2026-02-18T16:47:11.749351"
+    }
+  ],
+  "run_completed": "2026-02-18T16:48:42.139129",
+  "total_processed": 15,
+  "total_students": 35
+}

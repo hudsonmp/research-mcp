@@ -1,0 +1,26 @@
+{
+  "total_notes": 2,
+  "notes": [
+    {
+      "doc_id": "mock_doc_1",
+      "title": "Research Ideas - AI in Education",
+      "content": "\n            Research Ideas - AI in Education\n\n            I'm exploring how large language models can support software engineering\n            education, particularly in requirement engineering. Key areas:\n\n            1. Educational scaffolding for novice requirement engineers\n            2. Automated feedback on requirement specifications\n            3. Learning analytics for SE courses\n            4. AI-powered tutoring systems\n\n            Looking for collaborators working on:\n            - CS education research\n            - Human-computer interaction\n            - Software engineering tools\n            - Learning sciences\n            ",
+      "url": "https://docs.google.com/document/d/mock_doc_1",
+      "metadata": {
+        "modified_time": "2026-02-15T10:30:00Z",
+        "mime_type": "application/vnd.google-apps.document"
+      }
+    },
+    {
+      "doc_id": "mock_doc_2",
+      "title": "PhD Student Collaboration Notes",
+      "content": "\n            PhD Student Collaboration Notes\n\n            Potential research areas for collaboration:\n            - Developer tools and productivity\n            - AI for software engineering\n            - Requirement engineering methodologies\n            - Educational technology\n\n            Want to find PhD students working on similar topics.\n            Focus on HCI and software engineering education.\n            ",
+      "url": "https://docs.google.com/document/d/mock_doc_2",
+      "metadata": {
+        "modified_time": "2026-02-10T14:20:00Z",
+        "mime_type": "application/vnd.google-apps.document"
+      }
+    }
+  ],
+  "fetched_at": "2026-02-18T12:00:00"
+}

@@ -1,0 +1,134 @@
+{
+  "filename": "1-s2.0-S1747938X24000320-main.pdf",
+  "title": "Educational Research Review",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "guided inquiry learning outperforms direct instruction for gaining advanced (more expert-like) conceptual knowledge.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding has strong implications for CS education research, particularly for teaching higher-order skills like requirements elicitation, debugging, and code review, where expert-like conceptual understanding is the target outcome.",
+      "importance": 8,
+      "rect": {
+        "x1": 481.2049560546875,
+        "y1": 112.07290649414062,
+        "x2": 507.570068359375,
+        "y2": 125.10401916503906
+      },
+      "snippet_for_email": "de Jong et al. (2024, Educational Research Review) report that 'guided inquiry learning outperforms direct instruction for gaining advanced (more expert-like) conceptual knowledge.' This is directly relevant to designing inquiry-based CS and software engineering courses targeting expert-level thinking."
+    },
+    {
+      "page": 2,
+      "text": "we identified a set of potential factors that might influence the effectiveness of specific instructional methods and made a plea for investigating the conditions under which combinations of inquiry learning and direct instruction would be favorable for learning.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicitly identifies an open research question about optimal instructional combinations, representing a PhD-level research opportunity in CS education to examine conditions favoring blended approaches in programming, testing, or requirements engineering courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 373.2061462402344,
+        "y1": 132.9920196533203,
+        "x2": 507.5835876464844,
+        "y2": 146.02313232421875
+      },
+      "snippet_for_email": "de Jong et al. (2024) in Educational Research Review call for 'investigating the conditions under which combinations of inquiry learning and direct instruction would be favorable for learning.' This open question is highly actionable for PhD research in CS and software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "adequate instruction always involves different strategies, which should be thoughtfully selected based on contextual factors. This stance is related to the observation that student activity is needed to acquire knowledge—as is structure, support, and sometimes explicitness.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This principle directly supports metacognitive scaffolding research in STEM education, affirming that no single instructional method dominates and that adaptive, context-sensitive design is essential — highly relevant to adaptive learning and scaffolding research interests.",
+      "importance": 7,
+      "rect": {
+        "x1": 319.7462463378906,
+        "y1": 485.6685791015625,
+        "x2": 507.33453369140625,
+        "y2": 497.3964538574219
+      },
+      "snippet_for_email": "de Jong et al. (2024) in Educational Research Review conclude that 'adequate instruction always involves different strategies, which should be thoughtfully selected based on contextual factors.' This evidence-based position supports adaptive and scaffolded instructional design in CS and SE education contexts."
+    },
+    {
+      "page": 2,
+      "text": "most real learning environments involve a complex mixture of direct instruction and student activity, including exploration and inquiry. We believe that the only reasonable position in this debate is to acknowledge that there will be a complex mixture of telling students things and affording them opportunities to invent things themselves.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is directly applicable to CS education pedagogy, where blending direct instruction (e.g., worked examples) with inquiry (e.g., open-ended programming tasks) is a core design challenge, especially relevant to end-user programming and requirements engineering pedagogy.",
+      "importance": 7,
+      "rect": {
+        "x1": 322.9195251464844,
+        "y1": 394.51416015625,
+        "x2": 507.60107421875,
+        "y2": 407.5452575683594
+      },
+      "snippet_for_email": "In their 2024 rebuttal in Educational Research Review, de Jong et al. argue that 'most real learning environments involve a complex mixture of direct instruction and student activity, including exploration and inquiry.' This supports hybrid pedagogical models increasingly used in CS and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "both direct instruction and inquiry learning can play a role in effective instructional methods, depending on the topic, the instructional goal, the student, the teacher, the instructional design, and similar situational characteristics",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The enumeration of situational factors (topic, goal, student, teacher, design) provides a useful analytical framework for researchers designing adaptive or personalized CS education interventions, including LLM-based tutoring systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 249.0495147705078,
+        "y1": 352.67510986328125,
+        "x2": 507.554931640625,
+        "y2": 365.7062072753906
+      },
+      "snippet_for_email": "de Jong et al. (2024, Educational Research Review) argue that effective instruction depends on 'the topic, the instructional goal, the student, the teacher, the instructional design, and similar situational characteristics.' This framework is directly applicable to designing adaptive LLM-based CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "Sweller et al.'s belief that direct instruction is overall more effective than inquiry learning is not supported by the data from empirical studies.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This empirical conclusion challenges cognitive load theory-based arguments often cited to justify heavily scaffolded or direct instruction in programming education, opening space for more inquiry-oriented and LLM-assisted exploratory CS learning designs.",
+      "importance": 7,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "de Jong et al. (2024, Educational Research Review) conclude that the belief 'that direct instruction is overall more effective than inquiry learning is not supported by the data from empirical studies.' This has direct implications for CS education researchers reconsidering over-scaffolded programming instruction."
+    },
+    {
+      "page": 2,
+      "text": "the main task for education is to help students reach a level of conceptual understanding in which knowledge is abstracted and organized in a more expert-like way.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing of educational goals aligns with requirements engineering pedagogy, where moving students from novice to expert-like specification and elicitation thinking is a central challenge, and also connects to metacognitive scaffolding in STEM.",
+      "importance": 6,
+      "rect": {
+        "x1": 196.6094512939453,
+        "y1": 49.31474685668945,
+        "x2": 472.0704650878906,
+        "y2": 62.34585952758789
+      },
+      "snippet_for_email": "According to de Jong et al. (2024, Educational Research Review), 'the main task for education is to help students reach a level of conceptual understanding in which knowledge is abstracted and organized in a more expert-like way.' This goal resonates strongly with software engineering education research."
+    },
+    {
+      "page": 2,
+      "text": "it will often be valuable for students—even novices—to engage in exploration and invention.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding challenges purely direct-instruction approaches to teaching programming or testing to beginners, supporting the use of exploratory and constructivist methods even for novice CS students, relevant to end-user programming and accessibility research.",
+      "importance": 6,
+      "rect": {
+        "x1": 273.3135986328125,
+        "y1": 425.9219055175781,
+        "x2": 400.949951171875,
+        "y2": 438.9530029296875
+      },
+      "snippet_for_email": "de Jong et al. (2024, Educational Research Review) assert that 'it will often be valuable for students—even novices—to engage in exploration and invention.' This supports inquiry-based and constructivist approaches in introductory programming and software engineering courses."
+    }
+  ],
+  "total_annotations": 8,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 0
+  }
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "test": "passage_extraction",
+    "paper": "llms4re.pdf",
+    "success": true,
+    "snippets_found": 5
+  },
+  {
+    "test": "passage_extraction",
+    "paper": "clarifyGPT.pdf",
+    "success": true,
+    "snippets_found": 5
+  },
+  {
+    "test": "passage_extraction",
+    "paper": "endUserSoftwareEngineering.pdf",
+    "success": true,
+    "snippets_found": 5
+  },
+  {
+    "test": "classification",
+    "success": true,
+    "expected": "key_finding",
+    "actual": "key_finding"
+  },
+  {
+    "test": "classification",
+    "success": true,
+    "expected": "methodology_description",
+    "actual": "methodology_description"
+  },
+  {
+    "test": "classification",
+    "success": true,
+    "expected": "research_gap_identification",
+    "actual": "research_gap_identification"
+  },
+  {
+    "test": "classification",
+    "success": true,
+    "expected": "future_work_suggestion",
+    "actual": "future_work_suggestion"
+  },
+  {
+    "test": "email_formatting",
+    "context": "initial outreach",
+    "success": true
+  },
+  {
+    "test": "email_formatting",
+    "context": "collaboration proposal",
+    "success": true
+  },
+  {
+    "test": "email_formatting",
+    "context": "paper discussion",
+    "success": true
+  },
+  {
+    "test": "library_storage",
+    "success": true,
+    "saved": 3,
+    "retrieved": 3
+  },
+  {
+    "test": "email_generation",
+    "success": true,
+    "snippets_generated": 3
+  },
+  {
+    "test": "annotated_pdf",
+    "success": true,
+    "output_path": "/Users/hudsonmitchell-pullman/research-mcp/annotated_pdfs/llms4re_annotated.pdf"
+  }
+]

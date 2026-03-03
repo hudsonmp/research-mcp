@@ -1,0 +1,224 @@
+{
+  "filename": "GPTeach.pdf",
+  "title": "GPTeach: Interactive TA Training with GPT-based Students",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Tack and Piech have shown that existing GPT models make for substandard teachers. Current GPT models are inconsistent and inaccurate in their responses, and may build student overreliance on the technology. The same reasons that make GPT models problematic teachers, make GPT models very believable students.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This is a pivotal insight for AI/LLMs in CS education — flipping the perceived weakness of LLMs (inconsistency, inaccuracy) into a strength for student simulation. It directly informs research on appropriate roles for LLMs in educational technology design.",
+      "importance": 10,
+      "rect": {
+        "x1": 483.1736145019531,
+        "y1": 589.12939453125,
+        "x2": 558.1986083984375,
+        "y2": 598.1002807617188
+      },
+      "snippet_for_email": "In a striking reversal, Markel et al. (L@S '23) note that 'the same reasons that make GPT models problematic teachers, make GPT models very believable students,' citing Tack and Piech's prior findings. This reframing has significant implications for how we deploy LLMs in CS education research."
+    },
+    {
+      "page": 1,
+      "text": "The main insight behind this project is that the recent advances in Large Language Models (LLMs, or Foundation Models), particularly the Generative Pretrained Transformer (GPT) models, could present a unique opportunity to create believable simulated students, and in turn allow us to scale engaging teacher training.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly addresses AI/LLMs in CS education, establishing the core thesis that LLMs can simulate students rather than act as tutors — a novel inversion of typical LLM-in-education use cases. Highly relevant to researchers exploring LLM roles in educational scaffolding.",
+      "importance": 9,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 501.52557373046875,
+        "x2": 558.2049560546875,
+        "y2": 510.4289855957031
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) argue that 'the recent advances in Large Language Models...could present a unique opportunity to create believable simulated students, and in turn allow us to scale engaging teacher training.' This framing opens new PhD-level research directions for LLM-based pedagogical simulation."
+    },
+    {
+      "page": 1,
+      "text": "Participants took the role of a teaching assistant conducting office hours with two GPT-simulated students. We found that our tool provides the opportunity for teachers to get valuable teaching practice without the pressures of affecting real students, allowing them to iterate their responses both during and across sessions.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Demonstrates empirical validation of LLM-simulated students as a safe training environment, directly relevant to TA training in CS courses including those focused on programming and debugging. The iterative response mechanism echoes metacognitive scaffolding principles.",
+      "importance": 9,
+      "rect": {
+        "x1": 71.8091049194336,
+        "y1": 337.0175476074219,
+        "x2": 294.043212890625,
+        "y2": 346.0465087890625
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) found that GPTeach 'provides the opportunity for teachers to get valuable teaching practice without the pressures of affecting real students, allowing them to iterate their responses both during and across sessions.' This finding supports further investigation into LLM-based safe-practice environments for CS TA training."
+    },
+    {
+      "page": 2,
+      "text": "We pose a novel challenge: how to create synthetic students, using LLMs, in a way that is useful for teacher training.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly frames the open research problem of synthetic student creation — a gap directly relevant to PhD research opportunities at the intersection of AI, CS education, and software engineering pedagogy. Requirements for what makes a 'good' simulated student remain underspecified.",
+      "importance": 8,
+      "rect": {
+        "x1": 77.7760009765625,
+        "y1": 295.0965576171875,
+        "x2": 295.0276794433594,
+        "y2": 303.97283935546875
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) explicitly pose 'a novel challenge: how to create synthetic students, using LLMs, in a way that is useful for teacher training,' signaling a rich open problem space for PhD-level research in AI-driven educational technology."
+    },
+    {
+      "page": 1,
+      "text": "GPTeach has recently been deployed into the teacher training component of Code in Place 2023 with over 800 novice teachers.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Provides evidence of real-world scalability and deployment at significant scale, validating the practical feasibility of LLM-based teacher training tools for large online CS courses. Relevant to researchers assessing ecological validity of novel educational technologies.",
+      "importance": 8,
+      "rect": {
+        "x1": 526.0165405273438,
+        "y1": 457.67706298828125,
+        "x2": 558.1976318359375,
+        "y2": 466.5940246582031
+      },
+      "snippet_for_email": "Notably, Markel et al. (L@S '23) report that 'GPTeach has recently been deployed into the teacher training component of Code in Place 2023 with over 800 novice teachers,' demonstrating that LLM-based TA training tools can operate at meaningful scale in real CS education contexts."
+    },
+    {
+      "page": 2,
+      "text": "We created an open source tool, GPTeach, where teachers can practice teaching simulated students. This includes a user experience and GPT prompting algorithm.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The open-source nature and the explicit mention of a 'GPT prompting algorithm' are methodologically significant for researchers seeking to replicate, extend, or adapt this approach for other domains such as requirements engineering or software testing education.",
+      "importance": 8,
+      "rect": {
+        "x1": 77.7760009765625,
+        "y1": 316.83599853515625,
+        "x2": 294.0450134277344,
+        "y2": 325.8916320800781
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) describe 'an open source tool, GPTeach, where teachers can practice teaching simulated students,' including a novel 'GPT prompting algorithm.' The open-source release makes this a practical foundation for extending LLM-based training to other CS education subfields."
+    },
+    {
+      "page": 1,
+      "text": "the best available solutions being online webinars, which are human resource and time intensive, and rule-based dialogue systems, which are often incomplete or inadequate due to the time needed to generate content.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies the core limitations of existing teacher training technologies, establishing the gap that LLM-based systems address. Highly relevant to researchers considering scalable alternatives to current RE pedagogy or software testing education training methods.",
+      "importance": 8,
+      "rect": {
+        "x1": 474.7540588378906,
+        "y1": 380.8437194824219,
+        "x2": 544.8088989257812,
+        "y2": 389.8815612792969
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) identify that prior solutions — 'online webinars, which are human resource and time intensive, and rule-based dialogue systems, which are often incomplete or inadequate' — fall short for scalable teacher training, motivating LLM-based approaches across CS education subfields."
+    },
+    {
+      "page": 2,
+      "text": "GPTeach helps novice teachers become better prepared for their real office hours, making them more confident educators. The tool also provides instructors with a way to evaluate and provide feedback to their TAs.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly relevant to CS education research: demonstrates dual utility for both TA preparation and instructor-side evaluation, which could extend to TA training in specialized CS domains like code review, debugging sessions, or requirements elicitation workshops.",
+      "importance": 8,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 216.31857299804688,
+        "x2": 294.0453796386719,
+        "y2": 225.19485473632812
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) conclude that GPTeach 'helps novice teachers become better prepared for their real office hours' while also giving 'instructors with a way to evaluate and provide feedback to their TAs' — a dual-use design with clear implications for specialized CS TA training programs."
+    },
+    {
+      "page": 1,
+      "text": "participants enjoyed flexibility in tailoring their responses according to the varied personas, needs, and learning goals.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Points to adaptive learning and persona-based scaffolding as valued features, directly relevant to research on adaptive educational technology and metacognitive scaffolding in STEM. Suggests that variability in simulated student profiles enhances training quality.",
+      "importance": 7,
+      "rect": {
+        "x1": 104.02330017089844,
+        "y1": 391.7850036621094,
+        "x2": 242.41641235351562,
+        "y2": 400.84063720703125
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) found that 'participants enjoyed flexibility in tailoring their responses according to the varied personas, needs, and learning goals,' suggesting that adaptive, persona-driven scaffolding is a key design principle for effective LLM-based educational tools."
+    },
+    {
+      "page": 2,
+      "text": "We ran a qualitative study and an A/B test with both experienced and novice teachers and compiled a set of observations from the experiments that provide a foundation for future research in this area.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The mixed-methods design combining think-aloud, A/B testing, and qualitative observation is a methodological model applicable to future studies in requirements engineering pedagogy, software testing education, or any domain requiring teacher/TA skill development.",
+      "importance": 7,
+      "rect": {
+        "x1": 77.7760009765625,
+        "y1": 349.8780517578125,
+        "x2": 224.30831909179688,
+        "y2": 358.7679138183594
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) employed a mixed-methods approach — 'a qualitative study and an A/B test with both experienced and novice teachers' — providing a replicable research design that could be adapted for studying TA training in software engineering or requirements courses."
+    },
+    {
+      "page": 2,
+      "text": "we discuss implications of this tool as well as suggest design ideas for future LLM-based simulated-student teacher training tools.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Signals that the design space for LLM-based simulated-student tools is open, offering explicit future research directions relevant to PhD students interested in educational technology, adaptive learning systems, or domain-specific (e.g., RE, testing) training tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 133.3201141357422,
+        "y1": 249.0159912109375,
+        "x2": 294.04705810546875,
+        "y2": 258.0716247558594
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) explicitly flag 'design ideas for future LLM-based simulated-student teacher training tools' as an open research agenda, presenting concrete opportunities for PhD-level investigation into next-generation CS education platforms."
+    },
+    {
+      "page": 2,
+      "text": "Participants are tasked with completing six teaching sessions where they take on the role of a teaching assistant (TA) in an online CS1 office hours session with two simulated students.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The CS1 office hours context is directly relevant to programming education research; the multi-session design with multiple simulated student personas provides a replicable experimental structure for studying iterative skill development in novice TAs.",
+      "importance": 7,
+      "rect": {
+        "x1": 193.27101135253906,
+        "y1": 128.62855529785156,
+        "x2": 294.046630859375,
+        "y2": 137.52293395996094
+      },
+      "snippet_for_email": "In GPTeach (Markel et al., L@S '23), participants completed 'six teaching sessions where they take on the role of a teaching assistant (TA) in an online CS1 office hours session with two simulated students,' offering a concrete and reproducible experimental design for CS education research."
+    },
+    {
+      "page": 1,
+      "text": "the rise in demand for peer teachers (e.g., teaching assistants), scaling the demand for students to practice teaching with is logistically challenging and unsustainable.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies the scalability crisis in TA training as an unresolved structural problem, directly relevant to large CS programs and online courses where TAs support programming, debugging, and code review. This gap motivates LLM-based solutions across the CS curriculum.",
+      "importance": 7,
+      "rect": {
+        "x1": 546.392578125,
+        "y1": 337.02642822265625,
+        "x2": 558.1978759765625,
+        "y2": 346.0464782714844
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) highlight that 'with the rise in demand for peer teachers...scaling the demand for students to practice teaching with is logistically challenging and unsustainable,' identifying a critical gap that LLM-based tools like GPTeach are positioned to address at scale."
+    },
+    {
+      "page": 1,
+      "text": "What if we could make the teacher training experience more engaging and, as a downstream effect, reduce the potential for harm that teachers-in-training could inflict on students?",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames the ethical and pedagogical motivation for LLM-based simulation, relevant to any domain — including RE or software testing — where novice instructors risk giving incorrect guidance. This 'safe practice' rationale is broadly applicable to CS education research.",
+      "importance": 6,
+      "rect": {
+        "x1": 199.93577575683594,
+        "y1": 260.4565734863281,
+        "x2": 294.0453796386719,
+        "y2": 269.3328552246094
+      },
+      "snippet_for_email": "Markel et al. (L@S '23) motivate GPTeach by asking whether we can 'reduce the potential for harm that teachers-in-training could inflict on students,' a principle equally applicable to TA training in requirements engineering, software testing, or other technically demanding CS subfields."
+    }
+  ],
+  "total_annotations": 14,
+  "categories": {
+    "KEY_FINDING": 6,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 1,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 1
+  }
+}

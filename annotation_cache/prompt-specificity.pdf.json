@@ -1,0 +1,194 @@
+{
+  "filename": "prompt-specificity.pdf",
+  "title": "arXiv:2508.03678v1  [cs.CL]  5 Aug 2025",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "we identified key categories of information, such as detailed input/output specifications, explicit handling of edge cases, and structured implementation steps, that appear important for enabling LLMs to generate correct code. These findings suggest practical priorities for prompt engineering, helping developers focus on the details that yield the greatest return on effort.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding maps closely onto requirements engineering pedagogy—explicit I/O specifications and edge-case handling are core competencies in requirements elicitation and specification. These results suggest structured prompting mirrors good requirements practice and could inform how we teach both skills together.",
+      "importance": 10,
+      "rect": {
+        "x1": 371.1920166015625,
+        "y1": 737.38037109375,
+        "x2": 462.4690856933594,
+        "y2": 748.3980102539062
+      },
+      "snippet_for_email": "Zi et al. (2025) found that 'detailed input/output specifications, explicit handling of edge cases, and structured implementation steps' are the key drivers of LLM code generation quality, suggesting 'practical priorities for prompt engineering.' This finding has strong implications for integrating requirements engineering concepts into AI-assisted programming curricula."
+    },
+    {
+      "page": 10,
+      "text": "beginning programmers frequently struggle to craft effective prompts due to an incomplete mental model of the information that needs to be conveyed and a limited grasp of model capabilities (Nguyen et al., 2024). This raises a key question: could LLMs solve harder tasks—like parallel programming—if only they were guided with more detailed instructions?",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Directly identifies a gap in CS education research around novice prompt engineering, connecting LLM code generation pedagogy with end-user programming accessibility and the scaffolding needed to help beginning programmers interact effectively with AI tools.",
+      "importance": 9,
+      "rect": {
+        "x1": 407.3289489746094,
+        "y1": 293.5722961425781,
+        "x2": 503.0536804199219,
+        "y2": 303.634033203125
+      },
+      "snippet_for_email": "Zi et al. (2025) identify that 'beginning programmers frequently struggle to craft effective prompts due to an incomplete mental model of the information that needs to be conveyed and a limited grasp of model capabilities,' raising the question of whether LLMs could solve harder tasks if guided with more detailed instructions. This has direct implications for how we scaffold LLM-assisted programming in CS education."
+    },
+    {
+      "page": 1,
+      "text": "we showed that LLM can indeed achieve higher pass@1 for two subsets of ParEval, even exceeding HumanEval figures—it suffices to add significantly more detail to the prompt.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This result demonstrates that LLM underperformance on specialized tasks is not purely a knowledge gap but a prompt-specificity gap, which has major implications for how CS educators frame LLM limitations and teach students to write effective specifications and prompts.",
+      "importance": 9,
+      "rect": {
+        "x1": 426.5280456542969,
+        "y1": 656.0853881835938,
+        "x2": 524.4147338867188,
+        "y2": 667.10302734375
+      },
+      "snippet_for_email": "Zi et al. (2025) demonstrate that LLMs 'can indeed achieve higher pass@1 for two subsets of ParEval, even exceeding HumanEval figures—it suffices to add significantly more detail to the prompt,' suggesting that perceived LLM knowledge gaps may in fact be prompt-specificity gaps—a finding with direct implications for CS education and software specification pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "We introduce PARTIALORDEREVAL, a novel evaluation framework for LLM code generation that explicitly characterizes the spectrum of prompt specificity. Rather than measuring performance under a single prompt, PARTIALORDEREVAL assesses each problem by generating multiple prompts of varying detail—ranging from minimal, high-level task descriptions to richly annotated, stepwise specifications",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The PARTIALORDEREVAL framework is methodologically novel and directly transferable to educational technology research—the graduated prompt specificity structure mirrors scaffolding and worked-example research, and could be adapted to study or design adaptive learning systems in CS education.",
+      "importance": 9,
+      "rect": {
+        "x1": 317.0509948730469,
+        "y1": 344.4533386230469,
+        "x2": 388.30877685546875,
+        "y2": 355.47100830078125
+      },
+      "snippet_for_email": "Zi et al. (2025) introduce PARTIALORDEREVAL, 'a novel evaluation framework for LLM code generation that explicitly characterizes the spectrum of prompt specificity,' ranging 'from minimal, high-level task descriptions to richly annotated, stepwise specifications.' This scaffolded prompt structure offers a methodology directly applicable to adaptive learning and worked-example research in CS education."
+    },
+    {
+      "page": 1,
+      "text": "Is this due to LLMs missing domain knowledge or insufficient prompt detail is given? To answer this, we introduce PARTIALORDEREVAL, which augments any code generation benchmark with a partial order of prompts from minimal to maximally detailed.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The core research question—domain knowledge vs. specification quality—is a fundamental tension in both AI/LLMs in CS education and requirements engineering pedagogy, making this paper highly relevant to researchers working at that intersection.",
+      "importance": 8,
+      "rect": {
+        "x1": 119.83302307128906,
+        "y1": 301.3672790527344,
+        "x2": 272.12872314453125,
+        "y2": 311.42901611328125
+      },
+      "snippet_for_email": "Zi et al. (2025) pose the central question: is LLM underperformance 'due to LLMs missing domain knowledge or insufficient prompt detail,' introducing PARTIALORDEREVAL to disentangle these factors. This framing is directly relevant to researchers studying how students and AI tools interact with underspecified programming requirements."
+    },
+    {
+      "page": 2,
+      "text": "New programmers are worse at prompting than experts on coding tasks (Nguyen et al., 2024; Mordechai et al., 2024; Feldman and Anderson, 2024; Prather et al., 2024; Kazemitabaar et al., 2023). Close inspection of the StudentEval dataset (Babe et al., 2024) shows",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage anchors the paper in the CS education literature on novice-expert differences in LLM prompting, directly relevant to researchers studying metacognitive scaffolding and how to help students develop more effective mental models for AI-assisted programming.",
+      "importance": 8,
+      "rect": {
+        "x1": 81.7750015258789,
+        "y1": 669.6918334960938,
+        "x2": 289.13922119140625,
+        "y2": 680.6336669921875
+      },
+      "snippet_for_email": "Zi et al. (2025) situate their work within a growing body of evidence that 'new programmers are worse at prompting than experts on coding tasks,' citing multiple CS education studies. This positions prompt specificity research as a key concern for scaffolding novice programmers in LLM-assisted learning environments."
+    },
+    {
+      "page": 1,
+      "text": "Our experiments with Llama-3.x and Qwen2.5-Coder demonstrate varying degrees of prompt sensitivity across different tasks, and a qualitative analysis highlights explicit I/O specifications, edge-case handling, and stepwise breakdowns as the key drivers of prompt detail improvement.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The identification of edge-case handling and I/O specifications as key drivers directly connects to software testing education, where specifying boundary conditions is a core learning objective—this paper's findings could inform how testing concepts are integrated into LLM-assisted programming instruction.",
+      "importance": 8,
+      "rect": {
+        "x1": 137.04721069335938,
+        "y1": 408.96429443359375,
+        "x2": 272.3725891113281,
+        "y2": 419.0260314941406
+      },
+      "snippet_for_email": "Zi et al. (2025) find through qualitative analysis that 'explicit I/O specifications, edge-case handling, and stepwise breakdowns' are 'the key drivers of prompt detail improvement' across LLMs. For software testing educators, this empirically validates the importance of teaching boundary-condition specification as a transferable skill for both human and AI code generation."
+    },
+    {
+      "page": 2,
+      "text": "from ptop, we automatically derive three families of less-detailed variants: (1) LLM Summarization at word-count limits L ∈{10, 20, 50, 75, 100, 150, 200}, (2) Paragraph Sampling at retention ratios rp and (3) Sentence Block Masking with mask ratios rs. These variants form the partial-order prompt set used to evaluate model performance as a function of prompt specificity.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The three-family prompt degradation methodology provides a replicable, systematic approach to studying information completeness in specifications—directly relevant to researchers studying requirements validation and how partial specifications affect downstream correctness in software engineering education.",
+      "importance": 7,
+      "rect": {
+        "x1": 195.05990600585938,
+        "y1": 230.14390563964844,
+        "x2": 223.76718139648438,
+        "y2": 240.3153076171875
+      },
+      "snippet_for_email": "Zi et al. (2025) describe a systematic prompt-degradation methodology deriving variants via 'LLM Summarization,' 'Paragraph Sampling,' and 'Sentence Block Masking' to evaluate model performance as a function of prompt specificity. This approach could be adapted for studying how specification completeness affects student and AI-generated software artifacts."
+    },
+    {
+      "page": 2,
+      "text": "We believe that PARTIALORDEREVAL will facilitate the development of more reliable prompting techniques, help developers identify the point of diminishing returns in prompt refinement, and ultimately drive progress toward LLMs that can truly assist programmers with minimal manual intervention.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The stated goal of enabling LLMs to assist programmers with minimal manual intervention is a core concern for end-user programming and accessibility research, and identifying diminishing returns in prompt refinement could guide adaptive scaffolding systems in educational technology.",
+      "importance": 7,
+      "rect": {
+        "x1": 81.7750015258789,
+        "y1": 369.5108337402344,
+        "x2": 155.54014587402344,
+        "y2": 380.3102722167969
+      },
+      "snippet_for_email": "Zi et al. (2025) articulate a future vision where PARTIALORDEREVAL helps 'identify the point of diminishing returns in prompt refinement' and drives 'progress toward LLMs that can truly assist programmers with minimal manual intervention'—a goal with direct relevance to end-user programming accessibility and adaptive educational scaffolding research."
+    },
+    {
+      "page": 1,
+      "text": "when evaluated on more niche programming domains–such as Bioinformatics (Tang et al., 2023), Data Science (Lai et al., 2022) and parallel computing (Nichols et al., 2024)–models often fall short of expert-level performance, suggesting they are not yet a silver bullet for all programming challenges.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This framing of domain-specific LLM limitations is highly relevant for PhD researchers studying AI in CS education, as it defines where human expertise and pedagogical scaffolding remain essential—particularly for specialized domains like parallel or systems programming.",
+      "importance": 7,
+      "rect": {
+        "x1": 265.037109375,
+        "y1": 615.4373779296875,
+        "x2": 289.1387939453125,
+        "y2": 626.4550170898438
+      },
+      "snippet_for_email": "Zi et al. (2025) note that LLMs evaluated on 'niche programming domains—such as Bioinformatics, Data Science and parallel computing—often fall short of expert-level performance, suggesting they are not yet a silver bullet for all programming challenges.' This scoping of LLM limitations is important for researchers designing AI-assisted CS education interventions in specialized domains."
+    },
+    {
+      "page": 1,
+      "text": "State-of-the-art Large Language Models (LLMs) achieve high pass@1 on general benchmarks like HumanEval (Chen et al., 2021) but underperform on specialized suites such as ParEval (Nichols et al., 2024). Is this due to LLMs missing domain knowledge or insufficient prompt detail is given?",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This benchmark gap—high general performance but low specialized performance—is an open research question with implications for how CS educators should set expectations and design assessments when incorporating LLMs into programming courses, especially in specialized subfields.",
+      "importance": 7,
+      "rect": {
+        "x1": 87.8740005493164,
+        "y1": 241.59127807617188,
+        "x2": 149.95274353027344,
+        "y2": 251.65301513671875
+      },
+      "snippet_for_email": "Zi et al. (2025) open with a critical research gap: state-of-the-art LLMs 'achieve high pass@1 on general benchmarks like HumanEval but underperform on specialized suites such as ParEval,' asking whether this reflects missing domain knowledge or insufficient prompt detail. This gap is highly relevant for CS educators setting LLM-assisted learning expectations in specialized programming courses."
+    },
+    {
+      "page": 1,
+      "text": "This approach more faithfully captures how models perform under various realistic prompting strategies and reveals how sensitivity to prompt detail differs across models and task types.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The emphasis on realistic prompting strategies and cross-model sensitivity is methodologically important for CS education researchers designing studies on how students with varying specification skills interact with different LLM tools in programming courses.",
+      "importance": 6,
+      "rect": {
+        "x1": 317.0509948730469,
+        "y1": 520.7587890625,
+        "x2": 488.6937561035156,
+        "y2": 531.5582275390625
+      },
+      "snippet_for_email": "Zi et al. (2025) argue that their framework 'more faithfully captures how models perform under various realistic prompting strategies and reveals how sensitivity to prompt detail differs across models and task types.' This ecological validity makes the methodology transferable to CS education research on student-LLM interaction in authentic programming contexts."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "filename": "human-ai-pair-programming.pdf",
+  "title": "Is AI the better programming partner?",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "we encourage future research to explore the best deployment environment for human-AI pair programming. While most human-AI pair programming works have focused on assisting professional developers, we hope to inspire more future works in the learning context (or, student-AI pair programming), and we highlight potential challenges involved.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Directly identifies student-AI pair programming as an underexplored research frontier, opening PhD research opportunities at the intersection of LLMs and CS education. This is a clear invitation for educational technology researchers to contribute.",
+      "importance": 9,
+      "rect": {
+        "x1": 476.6973571777344,
+        "y1": 679.8168334960938,
+        "x2": 558.20166015625,
+        "y2": 689.6793212890625
+      },
+      "snippet_for_email": "Ma et al. (2023) explicitly call for more research in the learning context, noting that 'most human-AI pair programming works have focused on assisting professional developers' and urging 'more future works in the learning context (or, student-AI pair programming).' This aligns directly with our research agenda on LLMs in CS education."
+    },
+    {
+      "page": 1,
+      "text": "mismatched expertise makes pair programming less productive, therefore well-designed AI programming assistants may adapt to differences in expertise levels.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding connects directly to adaptive learning and scaffolding research — a well-designed AI tutor that adapts to expertise is a core problem in educational technology and metacognitive scaffolding. It suggests concrete design principles for LLM-based CS education tools.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Ma et al. (2023) find that 'mismatched expertise makes pair programming less productive, therefore well-designed AI programming assistants may adapt to differences in expertise levels.' This is a compelling motivation for adaptive scaffolding research using LLMs in programming education."
+    },
+    {
+      "page": 2,
+      "text": "existing works on human-AI pair programming are mostly in lab experiments, and there is still a lack of large-scale study and classroom deployment as in the human-human pair programming literature.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Explicitly flags the absence of classroom-deployed studies of AI pair programming, which is a direct research gap for CS education researchers interested in ecological validity and real-world LLM integration in curricula.",
+      "importance": 9,
+      "rect": {
+        "x1": 95.9087142944336,
+        "y1": 520.4683227539062,
+        "x2": 294.04443359375,
+        "y2": 530.5300903320312
+      },
+      "snippet_for_email": "Ma et al. (2023) note that 'existing works on human-AI pair programming are mostly in lab experiments, and there is still a lack of large-scale study and classroom deployment,' identifying a clear opportunity for classroom-based CS education research on LLM tools."
+    },
+    {
+      "page": 1,
+      "text": "moderating factors that bring challenges to human-human pair programming (e.g., compatibility and communication) unveil opportunities to improve human-AI pair programming. It can be promising to exploit the differences between a human and an AI partner (e.g., more customizable expertise level and more adaptable communication styles)",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly motivates research on adaptive and metacognitive scaffolding in LLM-based programming tools — customizable expertise and adaptable communication styles are core design features for intelligent tutoring systems and educational AI.",
+      "importance": 9,
+      "rect": {
+        "x1": 434.7756042480469,
+        "y1": 595.9813232421875,
+        "x2": 558.2015991210938,
+        "y2": 606.0430908203125
+      },
+      "snippet_for_email": "Ma et al. (2023) argue that 'more customizable expertise level and more adaptable communication styles' in AI partners are key opportunities, directly motivating research on metacognitive scaffolding and adaptive learning design in AI-assisted programming education."
+    },
+    {
+      "page": 1,
+      "text": "pAIr programming has yet to develop comprehensive measurements, and (3) key factors to pAIr's success have been largely unexplored.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a critical methodological gap: there are no validated measurement frameworks for human-AI pair programming effectiveness, which is a PhD-level research opportunity in CS education and educational technology.",
+      "importance": 8,
+      "rect": {
+        "x1": 452.3284606933594,
+        "y1": 512.44482421875,
+        "x2": 558.2021484375,
+        "y2": 522.3073120117188
+      },
+      "snippet_for_email": "Ma et al. (2023) identify that 'pAIr programming has yet to develop comprehensive measurements' and that 'key factors to pAIr's success have been largely unexplored,' pointing to a significant open research problem in evaluating AI-assisted programming education."
+    },
+    {
+      "page": 2,
+      "text": "No current study sets up a three-way comparison for human-AI, human-human, and human-solo.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a concrete, actionable experimental design gap that a PhD researcher could address. A three-way study in an educational context would yield high-impact findings for both CS education and software engineering pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 143.87973022460938,
+        "y1": 616.2061767578125,
+        "x2": 294.30364990234375,
+        "y2": 626.1388549804688
+      },
+      "snippet_for_email": "Ma et al. (2023) observe that 'no current study sets up a three-way comparison for human-AI, human-human, and human-solo,' representing a significant and tractable research opportunity for a controlled study in CS education settings."
+    },
+    {
+      "page": 2,
+      "text": "Kazemitabaar et al. [39] used a controlled experimental study with 69 novice students from 10 to 17 years old working on 45 Python code-authoring and code-modifying tasks.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Highlights an empirical methodology using novice learners for LLM-assisted programming research, relevant to end-user programming and accessibility for younger or less experienced coders. This controlled study design is a useful model for future CS education research.",
+      "importance": 7,
+      "rect": {
+        "x1": 70.5773696899414,
+        "y1": 484.6916809082031,
+        "x2": 294.0396728515625,
+        "y2": 494.63433837890625
+      },
+      "snippet_for_email": "Ma et al. (2023) cite work by Kazemitabaar et al. employing 'a controlled experimental study with 69 novice students from 10 to 17 years old working on 45 Python code-authoring and code-modifying tasks,' offering a methodological template for studying LLMs with novice programmers."
+    },
+    {
+      "page": 1,
+      "text": "prior work on both pair programming paradigms has observed mixed results in quality, productivity, satisfaction, learning, and cost",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The mixed results across multiple outcome dimensions — including learning — highlight the need for more rigorous, educationally-grounded evaluation frameworks, a core concern for CS education and educational technology researchers.",
+      "importance": 7,
+      "rect": {
+        "x1": 397.3843994140625,
+        "y1": 488.3843078613281,
+        "x2": 558.2059326171875,
+        "y2": 498.446044921875
+      },
+      "snippet_for_email": "Ma et al. (2023) find that 'prior work on both pair programming paradigms has observed mixed results in quality, productivity, satisfaction, learning, and cost,' underscoring the need for richer, educationally-informed outcome measures in AI-assisted programming research."
+    },
+    {
+      "page": 2,
+      "text": "Barke et al. [8] invited 20 participants, mostly doctoral students and software engineers, to complete tasks such as developing Chat Client and Server. However, there is a lack of non-invasive field observation studies like what human-human pair programming studies have done",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Points to the absence of naturalistic, ecological observation of AI-assisted programming, a methodological gap relevant to researchers interested in novel qualitative and ethnographic methodologies in educational technology.",
+      "importance": 7,
+      "rect": {
+        "x1": 91.86186981201172,
+        "y1": 401.0394592285156,
+        "x2": 243.7172088623047,
+        "y2": 410.9371032714844
+      },
+      "snippet_for_email": "Ma et al. (2023) highlight that 'there is a lack of non-invasive field observation studies' in human-AI pair programming research, identifying an important methodological gap for researchers interested in ecological approaches to studying LLMs in real educational and professional settings."
+    },
+    {
+      "page": 1,
+      "text": "one programmer in the pair, the 'driver,' performs the coding (typing) and implements the task, while the other programmer, the 'navigator,' aids in planning, reviewing, debugging, and suggesting improvements and alternatives.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The navigator role maps naturally onto requirement engineering tasks (planning, reviewing) and software testing (debugging, suggesting improvements), making this framework relevant to pedagogy in both requirements elicitation and testing education.",
+      "importance": 6,
+      "rect": {
+        "x1": 213.60980224609375,
+        "y1": 593.1351318359375,
+        "x2": 294.0405578613281,
+        "y2": 603.0678100585938
+      },
+      "snippet_for_email": "Ma et al. (2023) describe how the pair programming navigator 'aids in planning, reviewing, debugging, and suggesting improvements and alternatives' — roles that map directly onto requirements engineering and software testing pedagogy, suggesting AI could scaffold these specific competencies."
+    },
+    {
+      "page": 2,
+      "text": "pair programming improves code quality, increases productivity, and enhances learning outcomes. However, according to Hannay et al. [31], pair programming improves quality and shortens duration, but it increases effort, higher quality comes at the exp",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The tension between quality gains and effort costs in pair programming is directly relevant to software testing education and requirements pedagogy, where instructor design choices must balance learning load against skill development outcomes.",
+      "importance": 6,
+      "rect": {
+        "x1": 334.351318359375,
+        "y1": 185.83897399902344,
+        "x2": 503.5767517089844,
+        "y2": 195.7466278076172
+      },
+      "snippet_for_email": "Ma et al. (2023) synthesize conflicting evidence showing that pair programming 'improves code quality' and 'enhances learning outcomes' but 'increases effort,' a key tradeoff that educators designing AI-assisted programming curricula must carefully navigate."
+    },
+    {
+      "page": 1,
+      "text": "Recent advances in code-generating large-language models (LLMs) have led to the widespread popularity of commercial AI-powered programming assistance tools such as GitHub Copilot, which advertises itself as 'your AI pair programmer.'",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Situates the paper at the intersection of LLMs and CS education by framing commercial tools like Copilot within the pair programming educational tradition, directly relevant to researchers studying LLM integration in programming courses.",
+      "importance": 6,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 225.46815490722656,
+        "x2": 496.1671142578125,
+        "y2": 235.40081787109375
+      },
+      "snippet_for_email": "Ma et al. (2023) frame GitHub Copilot and similar LLMs explicitly as 'AI pair programmers,' situating commercial code-generation tools within the established pair programming literature and opening questions about their role in CS education."
+    },
+    {
+      "page": 1,
+      "text": "pair programming has evolved and adapted to different contexts and purposes. Now, it is used in a wide range of settings, including education, industry, and open-source software development",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Establishes that pair programming's educational context is well-established and legitimate, providing a foundation for researchers extending this to AI-assisted learning in requirements engineering, testing, and other SE pedagogy areas.",
+      "importance": 5,
+      "rect": {
+        "x1": 219.4080810546875,
+        "y1": 640.92529296875,
+        "x2": 294.04742431640625,
+        "y2": 650.8978271484375
+      },
+      "snippet_for_email": "Ma et al. (2023) note that pair programming 'is used in a wide range of settings, including education, industry, and open-source software development,' establishing the broad pedagogical legitimacy of pair programming frameworks for AI-assisted CS education research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 1,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 1
+  }
+}

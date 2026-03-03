@@ -1,0 +1,209 @@
+{
+  "filename": "causes+effects-problem-decomp.pdf",
+  "title": "Detecting the Reasons for Program Decomposition in CS1 and",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "We develop an automated system to analyze 45,000 code snapshots from 168 students for a challenging CS1 programming assignment, detect the pivotal moments when they decide to decompose their programs, and identify what drives their decisions from the code.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This scalable, automated approach to analyzing student code behavior is directly relevant to AI/LLM-assisted CS education research and novel educational technology methodologies. The use of large-scale code snapshot analysis represents a data-driven paradigm applicable to automated feedback and adaptive learning systems.",
+      "importance": 9,
+      "rect": {
+        "x1": 91.246826171875,
+        "y1": 310.82330322265625,
+        "x2": 294.0346984863281,
+        "y2": 319.69921875
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) describe how they 'develop an automated system to analyze 45,000 code snapshots from 168 students...detect the pivotal moments when they decide to decompose their programs.' This scalable methodology offers a compelling model for AI-assisted CS education research."
+    },
+    {
+      "page": 2,
+      "text": "Although surveys, think-aloud experiments, and guided-based research techniques are undeniably insightful, applying them at scale takes a lot of effort. One can argue that the safest way to reach objectiveness is not to rely primarily on what the students think but on their actual source code and analyze the program structure.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage identifies a critical gap in requirements engineering and CS education pedagogy research: the lack of scalable, objective, behavior-based assessment methods. It motivates automated and AI-driven approaches to studying student problem-solving, opening PhD-level research opportunities.",
+      "importance": 9,
+      "rect": {
+        "x1": 177.8688201904297,
+        "y1": 433.6837463378906,
+        "x2": 294.0419006347656,
+        "y2": 442.73895263671875
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) argue that traditional qualitative methods cannot scale, stating that 'the safest way to reach objectiveness is not to rely primarily on what the students think but on their actual source code.' This gap motivates automated, AI-driven approaches to CS education research."
+    },
+    {
+      "page": 1,
+      "text": "We present a system to process program snapshots, identify the driving forces behind new functions, and then cluster these reasons to profile the student's behavior. Next, we explore how they are related to a) the program complexity, b) the time to complete the programming challenge, and c) student performance.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The behavioral profiling through clustering of decomposition reasons is a novel educational technology methodology with direct applications to adaptive learning systems. This approach could be extended to automated code review tools and LLM-based tutoring systems that adapt to individual student profiles.",
+      "importance": 9,
+      "rect": {
+        "x1": 327.9179992675781,
+        "y1": 479.3329772949219,
+        "x2": 558.1946411132812,
+        "y2": 488.2359924316406
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) present 'a system to process program snapshots, identify the driving forces behind new functions, and then cluster these reasons to profile the student's behavior,' a novel methodology with clear applications for adaptive learning and AI-driven code review in CS education."
+    },
+    {
+      "page": 1,
+      "text": "Our study's primary goal is to identify what makes a student decide to decompose the code, which means two things. First, we must detect the pivotal moments when the novice programmer chooses to add a new function. Second, we need to compare the student program before and after to understand the driving force.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Understanding the cognitive triggers for decomposition directly informs metacognitive scaffolding design in STEM education. This before/after comparison methodology could be extended with LLMs to provide real-time scaffolded interventions at exactly the moments students struggle with decomposition decisions.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "In Charitsis et al. (SIGCSE 2023), the authors focus on identifying 'the pivotal moments when the novice programmer chooses to add a new function' by comparing programs before and after decomposition decisions. This approach has direct implications for designing LLM-powered scaffolding interventions in CS1 courses."
+    },
+    {
+      "page": 2,
+      "text": "Students with high metacognitive awareness perform better than those with low self-efficacy and underdeveloped metacognitive abilities.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding grounds the study's focus on metacognition and directly supports research into metacognitive scaffolding tools in STEM education, suggesting that interventions targeting self-awareness during programming could significantly improve student outcomes.",
+      "importance": 8,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 346.0127258300781,
+        "x2": 294.2047119140625,
+        "y2": 355.06793212890625
+      },
+      "snippet_for_email": "Citing prior work, Charitsis et al. (SIGCSE 2023) note that 'students with high metacognitive awareness perform better than those with low self-efficacy and underdeveloped metacognitive abilities,' providing empirical motivation for developing metacognitive scaffolding tools in CS education."
+    },
+    {
+      "page": 1,
+      "text": "We then classify the students and study the relationship between the different categories, the code complexity, and the time to derive the final solution. We evaluate the impact of decomposition on the student's performance in the assignment and the course exams.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The multi-dimensional evaluation framework—linking behavioral classification to complexity, time-on-task, and exam performance—provides a methodological template for educational technology research and could inform adaptive learning system design that personalizes feedback based on student profiles.",
+      "importance": 8,
+      "rect": {
+        "x1": 110.91051483154297,
+        "y1": 354.52374267578125,
+        "x2": 263.88427734375,
+        "y2": 363.5789489746094
+      },
+      "snippet_for_email": "In Charitsis et al. (SIGCSE 2023), the authors 'classify the students and study the relationship between the different categories, the code complexity, and the time to derive the final solution,' offering a rigorous multi-dimensional methodology applicable to adaptive CS education research."
+    },
+    {
+      "page": 1,
+      "text": "Charitsis et al. use NLP for a system that learns the main problem-related entities and tracks how they evolve to quantify the learner's ability to break down the problem into simpler tasks.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The use of NLP to analyze student code evolution is directly relevant to LLM/AI in CS education research. This earlier work by the same group points to a research trajectory combining NLP/LLM capabilities with code analysis for automated assessment of higher-order programming skills.",
+      "importance": 8,
+      "rect": {
+        "x1": 411.699951171875,
+        "y1": 689.7239379882812,
+        "x2": 558.1913452148438,
+        "y2": 698.6043090820312
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) reference prior work using 'NLP for a system that learns the main problem-related entities and tracks how they evolve to quantify the learner's ability to break down the problem,' establishing a research thread ripe for extension with modern LLMs."
+    },
+    {
+      "page": 2,
+      "text": "Researchers proposed several methods to assess students' decomposition abilities. Although surveys, think-aloud experiments, and guided-based research techniques are undeniably insightful, applying them at scale takes a lot of effort.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap—scalable assessment of higher-order programming skills—is a prime PhD research opportunity. It motivates the development of automated tools, potentially using LLMs, for assessing decomposition, abstraction, and other metacognitive programming skills at scale in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 63.76100158691406,
+        "y1": 422.7247314453125,
+        "x2": 221.90187072753906,
+        "y2": 431.7799377441406
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) highlight that while 'researchers proposed several methods to assess students' decomposition abilities,' traditional approaches cannot scale, identifying a significant research gap that motivates AI/LLM-based automated assessment tools in CS education."
+    },
+    {
+      "page": 1,
+      "text": "Decomposition is a higher-layer cognitive process that interacts with other cognitive processes such as abstraction, decision-making, inference, analysis, and synthesis. Therefore, it is perceived as one of the most challenging programming skills for learners to master.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Framing decomposition as a metacognitive, higher-order cognitive process directly connects to metacognitive scaffolding research in STEM education and requirements engineering pedagogy, where breaking down complex system requirements parallels functional decomposition in programming.",
+      "importance": 7,
+      "rect": {
+        "x1": 317.9549865722656,
+        "y1": 201.0997314453125,
+        "x2": 558.1934204101562,
+        "y2": 210.1549530029297
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) establish that 'decomposition is a higher-layer cognitive process that interacts with other cognitive processes such as abstraction, decision-making, inference, analysis, and synthesis,' framing it as one of the hardest skills for novices to master—a key motivation for scaffolded instructional interventions."
+    },
+    {
+      "page": 2,
+      "text": "it explores how the factors that drive decomposition relate to code complexity and student performance, 2) it delves into subtle concepts and addresses threats to the method's reliability, and 3) it discusses the implications for computing education.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The explicit connection between decomposition drivers, code complexity metrics, and student performance establishes a foundation for developing automated feedback tools—including LLM-based systems—that can identify when and why students need intervention during programming tasks.",
+      "importance": 7,
+      "rect": {
+        "x1": 76.92959594726562,
+        "y1": 554.3663330078125,
+        "x2": 294.0309143066406,
+        "y2": 563.2422485351562
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) contribute by exploring 'how the factors that drive decomposition relate to code complexity and student performance,' providing empirical groundwork that could inform LLM-based automated feedback systems in CS1 education."
+    },
+    {
+      "page": 1,
+      "text": "Decomposition is considered one of the four cornerstones of computational thinking, which is essential to software development. It requires the ability to assess a problem at a high level, develop a strategy to combat it, and then design a solution.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Framing decomposition within computational thinking and software development connects this work directly to requirements engineering pedagogy, where high-level problem assessment and solution strategy design mirror requirements elicitation and specification processes.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 201.17005920410156,
+        "x2": 277.0968322753906,
+        "y2": 210.13157653808594
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) position decomposition as 'one of the four cornerstones of computational thinking...essential to software development,' requiring 'the ability to assess a problem at a high level, develop a strategy to combat it, and then design a solution'—skills central to both CS and requirements engineering education."
+    },
+    {
+      "page": 2,
+      "text": "Haglund et al. emphasize controlling complexity and investigate how well students in CS1 create and maintain abstractions through user-defined functions.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The focus on abstraction through user-defined functions connects to end-user programming research and accessibility, where managing complexity through abstraction is a key barrier for non-expert programmers. This citation points to related literature valuable for end-user programming researchers.",
+      "importance": 6,
+      "rect": {
+        "x1": 120.6406478881836,
+        "y1": 313.1357421875,
+        "x2": 276.79693603515625,
+        "y2": 322.1909484863281
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) cite work investigating 'how well students in CS1 create and maintain abstractions through user-defined functions,' a skill directly relevant to end-user programming accessibility research and the design of programming environments for non-experts."
+    },
+    {
+      "page": 2,
+      "text": "Yadav et al. study the relationship between computational thinking and metacognition in K-12 classrooms. Parham et al. explore how computer science students solve problems to understand the relationship between metacognition and schemata.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "These citations situate the paper within the metacognitive scaffolding literature across educational levels, providing PhD students with key references connecting computational thinking, problem-solving, and metacognition in CS education—a rich area for further research.",
+      "importance": 6,
+      "rect": {
+        "x1": 136.3455352783203,
+        "y1": 367.9832763671875,
+        "x2": 294.0401611328125,
+        "y2": 376.9671936035156
+      },
+      "snippet_for_email": "Charitsis et al. (SIGCSE 2023) position their work within research on 'the relationship between computational thinking and metacognition' and 'how computer science students solve problems,' offering a literature foundation for PhD research on metacognitive scaffolding in STEM contexts."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 5,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

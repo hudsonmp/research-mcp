@@ -1,0 +1,209 @@
+{
+  "filename": "On the Influence of Test-Driven Development on Software Design.pdf",
+  "title": "Test-Driven",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Results from this study indicate that TDD can be an effective software design approach improving both code-centric aspects such as object decomposition, test coverage, and external quality, and developer-centric aspects including productivity and confidence.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This core finding directly supports research into software testing education, showing TDD improves both technical and developer-centric outcomes — relevant for designing CS education curricula around testing practices.",
+      "importance": 9,
+      "rect": {
+        "x1": 292.739013671875,
+        "y1": 312.156982421875,
+        "x2": 326.66680908203125,
+        "y2": 323.1661071777344
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) found that 'TDD can be an effective software design approach improving both code-centric aspects such as object decomposition, test coverage, and external quality, and developer-centric aspects including productivity and confidence.' This suggests TDD instruction has measurable pedagogical value worth integrating into software engineering courses."
+    },
+    {
+      "page": 2,
+      "text": "despite TDD being primarily a design mechanism, none of the studies to date examined the internal quality of software developed with TDD. Perhaps this is because TDD also produces tests which are generally associated with external quality, or simply because external quality is easier to measure",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a clear research gap around measuring internal software quality in TDD contexts, which is relevant to PhD researchers seeking open problems in software engineering education and testing pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 236.09991455078125,
+        "y1": 557.3070068359375,
+        "x2": 269.4130859375,
+        "y2": 568.1900634765625
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) identified that 'none of the studies to date examined the internal quality of software developed with TDD,' highlighting a persistent research gap that remains relevant for PhD-level investigations into design quality metrics in educational settings."
+    },
+    {
+      "page": 1,
+      "text": "This study demonstrates the viability of teaching TDD with minimal effort in the context of a relatively traditional development approach. Potential dangers with TDD are identified regarding programmer motivation and discipline.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly relevant to CS education research — confirms TDD can be taught with low instructional overhead while flagging metacognitive factors (motivation, discipline) as critical variables, opening doors for scaffolding research.",
+      "importance": 8,
+      "rect": {
+        "x1": 121.42637634277344,
+        "y1": 380.5235290527344,
+        "x2": 142.8236541748047,
+        "y2": 391.53265380859375
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) demonstrate that 'teaching TDD with minimal effort in the context of a relatively traditional development approach' is viable, while noting 'potential dangers regarding programmer motivation and discipline' — a clear signal that metacognitive scaffolding research is warranted in this space."
+    },
+    {
+      "page": 3,
+      "text": "The total time spent on JUnit and Test-First/Test-Last programming was less than one and a half hours. Students were then divided into three groups: two groups were to complete the project with a Test-First approach and the third group was to use a Test-Last approach.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The controlled three-group experimental design with minimal instructional intervention is a replicable methodology relevant to researchers designing low-cost educational interventions in software testing or TDD pedagogy.",
+      "importance": 8,
+      "rect": {
+        "x1": 504.09918212890625,
+        "y1": 284.439208984375,
+        "x2": 523.0568237304688,
+        "y2": 295.4483337402344
+      },
+      "snippet_for_email": "In Janzen & Saiedian (CSEET'06), the experimental design allocated 'less than one and a half hours' to TDD instruction before comparing Test-First vs. Test-Last groups — a lean, replicable methodology that researchers in CS education can build upon for scaled or LLM-assisted variants."
+    },
+    {
+      "page": 2,
+      "text": "Edwards [4] conducted studies with beginning programmers and found a significant reduction in defects. This study utilized a web-based program submission system that factored student-written tests and test coverage into an automated grading process that apparently provided significant motivation for early programmers to write tests.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The automated grading system with test-coverage feedback is a precursor to adaptive learning and automated assessment tools, directly relevant to researchers exploring LLM-assisted code review and automated feedback systems in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 103.13026428222656,
+        "y1": 489.7229309082031,
+        "x2": 144.1922149658203,
+        "y2": 500.6060485839844
+      },
+      "snippet_for_email": "Citing Edwards (referenced in Janzen & Saiedian, CSEET'06), a 'web-based program submission system that factored student-written tests and test coverage into an automated grading process' significantly motivated novice programmers — a finding that resonates strongly with current research into AI/LLM-based automated feedback in programming education."
+    },
+    {
+      "page": 1,
+      "text": "iterative development approaches that include automated testing demonstrated benefits over a more traditional linear approach with manual tests.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Supports the case for teaching iterative, test-integrated development workflows in CS courses, relevant to curriculum designers and researchers comparing agile vs. traditional pedagogy in software engineering education.",
+      "importance": 8,
+      "rect": {
+        "x1": 298.99212646484375,
+        "y1": 353.1769104003906,
+        "x2": 337.9819030761719,
+        "y2": 364.18603515625
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) found that 'iterative development approaches that include automated testing demonstrated benefits over a more traditional linear approach with manual tests,' providing empirical grounding for integrating agile testing practices into undergraduate software engineering curricula."
+    },
+    {
+      "page": 1,
+      "text": "when writing a test prior to code, the programmer contemplates and decides not only the software's interface (e.g. class/method names, parameters, return types, and exceptions thrown), but also on the software's behavior (e.g. expected results given certain inputs).",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This description of TDD as a requirements-and-design reasoning activity closely mirrors requirements elicitation and specification tasks, making it directly relevant to requirement engineering pedagogy researchers.",
+      "importance": 8,
+      "rect": {
+        "x1": 460.8931884765625,
+        "y1": 643.6728515625,
+        "x2": 485.971923828125,
+        "y2": 654.6819458007812
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) describe how TDD forces programmers to contemplate 'the software's interface... and the software's behavior,' essentially performing informal requirements specification before coding — a compelling bridge between TDD pedagogy and requirements engineering education research."
+    },
+    {
+      "page": 1,
+      "text": "Pedagogical implications and instructional techniques which may foster TDD adoption will also be referenced.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Signals the paper engages with educational methodology around TDD adoption, making it directly relevant to researchers designing instructional frameworks for software testing education.",
+      "importance": 7,
+      "rect": {
+        "x1": 383.2557678222656,
+        "y1": 407.8701477050781,
+        "x2": 438.0149230957031,
+        "y2": 418.8792724609375
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) explicitly address 'pedagogical implications and instructional techniques which may foster TDD adoption,' making this paper a foundational reference for researchers developing curricula around test-driven approaches in undergraduate CS courses."
+    },
+    {
+      "page": 2,
+      "text": "Internal quality is somewhat more subjective and prone to much debate. However, many internal metrics do exist that can provide insight on the quality of a software design or at least lack of quality in software.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Points to the subjectivity problem in assessing software design quality — a methodological challenge highly relevant to researchers building automated or LLM-assisted code review and design feedback tools.",
+      "importance": 7,
+      "rect": {
+        "x1": 103.08670043945312,
+        "y1": 611.374267578125,
+        "x2": 140.61924743652344,
+        "y2": 622.25732421875
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) note that 'internal quality is somewhat more subjective and prone to much debate,' a tension that makes automated assessment of design quality — potentially via LLMs — a compelling open research direction for CS education researchers."
+    },
+    {
+      "page": 1,
+      "text": "TDD is considered an essential strategy in such an emergent design because when writing a test prior to code, the programmer contemplates and decides not only the software's interface... but also on the software's behavior",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames TDD as a metacognitive design reasoning process, which connects to metacognitive scaffolding research in STEM education — students who write tests first must explicitly articulate expected behavior before implementation.",
+      "importance": 7,
+      "rect": {
+        "x1": 100.84062194824219,
+        "y1": 643.6728515625,
+        "x2": 125.61109161376953,
+        "y2": 654.6819458007812
+      },
+      "snippet_for_email": "According to Janzen & Saiedian (CSEET'06), 'TDD is considered an essential strategy in emergent design' because it requires programmers to reason about behavior before implementation — a form of metacognitive scaffolding with implications for STEM education researchers studying self-regulated learning in programming contexts."
+    },
+    {
+      "page": 2,
+      "text": "Two industry case studies [8, 15] report reductions in defect density with minimal impact on programmer productivity with TDD. Erdogmus [5] on the other hand identified productivity improvements with no significant change in external quality",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The mixed results across studies highlight an unresolved tension between quality and productivity outcomes from TDD, representing an open empirical question relevant to PhD researchers designing new controlled studies in SE education.",
+      "importance": 7,
+      "rect": {
+        "x1": 103.15206146240234,
+        "y1": 435.6556701660156,
+        "x2": 124.00408172607422,
+        "y2": 446.5387878417969
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) document that prior TDD studies show 'mixed results' — some finding defect reduction, others productivity gains, but rarely both — a persistent empirical gap that presents clear opportunities for PhD-level research combining modern measurement tools and educational interventions."
+    },
+    {
+      "page": 3,
+      "text": "Students were taught a simplified form of the Unified Process including inception, elaboration, construction, and transition stages. The project schedule was divided into two iterations with the first focusing on a text-based user interface and a partial set of features.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The scaffolded iterative project structure (Unified Process with two iterations) offers a concrete instructional design model relevant to researchers in educational technology studying worked examples and scaffolding in software engineering courses.",
+      "importance": 6,
+      "rect": {
+        "x1": 100.7918701171875,
+        "y1": 216.0727996826172,
+        "x2": 142.76626586914062,
+        "y2": 227.08189392089844
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) scaffolded student learning through 'a simplified form of the Unified Process' with iterative project delivery — a structured pedagogical approach that researchers in educational technology can analyze for its scaffolding effectiveness in software engineering education."
+    },
+    {
+      "page": 1,
+      "text": "The experiment was conducted during the summer of 2005 with upper-level undergraduate students in a software engineering course consisting of junior and senior computer science and computer engineering students with at least two previous programming courses.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Defines the participant population for this controlled experiment, important context for researchers seeking to replicate, extend, or contrast findings with novice programmers or graduate students in SE education research.",
+      "importance": 5,
+      "rect": {
+        "x1": 348.3569030761719,
+        "y1": 271.1370544433594,
+        "x2": 366.9336242675781,
+        "y2": 282.14617919921875
+      },
+      "snippet_for_email": "Janzen & Saiedian (CSEET'06) conducted their experiment with 'upper-level undergraduate students in a software engineering course... with at least two previous programming courses,' providing an important baseline population for researchers designing comparative studies with novice or graduate-level participants."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 4,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

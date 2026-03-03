@@ -1,0 +1,194 @@
+{
+  "filename": "clarifyGPT.pdf",
+  "title": "ClarifyGPT: A Framework for Enhancing LLM-Based",
+  "annotations": [
+    {
+      "page": 2,
+      "text": "ClarifyGPT elevates the performance (Pass@1) of GPT-4 from 70.96% to 80.80% on MBPP-sanitized. Furthermore, to conduct large-scale automated evaluations of ClarifyGPT across different LLMs and benchmarks without requiring user participation, we introduce a high-fidelity simulation method to simulate user responses.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Demonstrates measurable improvement when LLMs are equipped with requirements clarification capabilities, directly relevant to AI/LLMs in CS education and how interactive clarification can improve code generation quality for students and developers.",
+      "importance": 9,
+      "rect": {
+        "x1": 248.75881958007812,
+        "y1": 357.5832824707031,
+        "x2": 296.5452575683594,
+        "y2": 366.6388854980469
+      },
+      "snippet_for_email": "Mu et al. (2024) report that 'ClarifyGPT elevates the performance (Pass@1) of GPT-4 from 70.96% to 80.80% on MBPP-sanitized,' suggesting that equipping LLMs with requirements clarification mechanisms significantly improves code generation outcomes relevant to educational scaffolding contexts."
+    },
+    {
+      "page": 3,
+      "text": "Current LLMs do not handle such ambiguous requirements: they rarely ask users to clarify these requirements and instead directly generate programs that may deviate from the users' needs. Current LLMs-based code generation approaches lack the mechanism of clarifying unclear requirements, i.e., they directly generate programs according to those unclear requirements regardless of interactive clarification.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies a critical gap in LLM-based tools relevant to CS education: the absence of interactive requirements clarification, which mirrors how students struggle with underspecified problem statements and could inform pedagogical tool design.",
+      "importance": 9,
+      "rect": {
+        "x1": 320.9401550292969,
+        "y1": 372.9929504394531,
+        "x2": 440.1688537597656,
+        "y2": 383.53338623046875
+      },
+      "snippet_for_email": "Mu et al. (2024) identify that 'Current LLMs-based code generation approaches lack the mechanism of clarifying unclear requirements,' a gap with direct implications for AI tutoring systems in CS education where student-provided problem descriptions are frequently ambiguous."
+    },
+    {
+      "page": 2,
+      "text": "we introduce a novel framework named ClarifyGPT, which aims to enhance code generation by empowering LLMs with the ability to identify ambiguous requirements and ask targeted clarifying questions. Specifically, ClarifyGPT first detects whether a given requirement is ambiguous by performing a code consistency check.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The code consistency check mechanism is a novel automated approach to ambiguity detection that could be adapted as a pedagogical tool for teaching requirements validation and specification quality, relevant to both RE pedagogy and educational technology research.",
+      "importance": 9,
+      "rect": {
+        "x1": 263.7159423828125,
+        "y1": 282.4465637207031,
+        "x2": 413.6692199707031,
+        "y2": 291.9330139160156
+      },
+      "snippet_for_email": "Mu et al. (2024) introduce a methodology where 'ClarifyGPT first detects whether a given requirement is ambiguous by performing a code consistency check'—a novel automated ambiguity detection technique with potential applications in requirements engineering education and adaptive learning systems."
+    },
+    {
+      "page": 2,
+      "text": "in real-world practice, due to the diversity of user experience and perspective, it is inevitable that the requirements written by users might be ambiguous or insufficient. For example, the requirement 'Write a function to sort a list of elements' does not specify whether the user intends for the list to be sorted in ascending or descending order.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Directly connects to requirements engineering pedagogy by illustrating how ambiguity in natural language requirements is a fundamental problem, offering a concrete teachable example for elicitation and specification courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 308.7721862792969,
+        "y1": 249.56954956054688,
+        "x2": 378.2604675292969,
+        "y2": 259.0559997558594
+      },
+      "snippet_for_email": "Mu et al. (2024) observe that 'requirements written by users might be ambiguous or insufficient,' using sorting order as a canonical example—a finding that parallels core challenges taught in requirements engineering courses and suggests LLM-based clarification tools could scaffold student learning."
+    },
+    {
+      "page": 2,
+      "text": "ClarifyGPT improves the average performance of GPT-4 and ChatGPT across five benchmarks from 62.43% to 69.60% and from 54.32% to 62.37%, respectively. A human evaluation also confirms the effectiveness of ClarifyGPT in detecting ambiguous requirements and generating high-quality clarifying questions.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Cross-benchmark validation with human evaluation confirms robustness of the approach, providing evidence that LLM-based interactive clarification systems can generalize—important for researchers considering deployment in diverse CS education contexts.",
+      "importance": 8,
+      "rect": {
+        "x1": 392.65460205078125,
+        "y1": 401.4183044433594,
+        "x2": 440.4410400390625,
+        "y2": 410.4739074707031
+      },
+      "snippet_for_email": "Mu et al. (2024) demonstrate that ClarifyGPT 'improves the average performance of GPT-4 and ChatGPT across five benchmarks' with human evaluation confirming quality of clarifying questions, providing strong empirical grounding for LLM-based interactive tools in educational software engineering contexts."
+    },
+    {
+      "page": 3,
+      "text": "it is quite challenging to empower LLMs with this ability due to the following barriers. (1) When to Ask Clarifying Questions? In practical development environments, numerous requirements exist, including both ambiguous and unambiguous ones. Failure to concentrate on questioning",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Identifies the open research challenge of adaptive question-asking—knowing when to intervene—which maps directly onto adaptive learning and metacognitive scaffolding research, representing a PhD-worthy research direction in educational AI systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 208.9292755126953,
+        "y1": 504.4986267089844,
+        "x2": 440.431396484375,
+        "y2": 515.0390625
+      },
+      "snippet_for_email": "Mu et al. (2024) highlight the open challenge of 'When to Ask Clarifying Questions?' as a key barrier, noting the difficulty of selectively intervening in ambiguous cases—a research gap with direct implications for adaptive scaffolding systems in CS education and PhD research opportunities."
+    },
+    {
+      "page": 2,
+      "text": "to conduct large-scale automated evaluations of ClarifyGPT across different LLMs and benchmarks without requiring user participation, we introduce a high-fidelity simulation method to simulate user responses.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The high-fidelity user response simulation method is a novel contribution enabling scalable evaluation without human participants, which could be adapted for automated assessment in CS education research, reducing reliance on costly human studies.",
+      "importance": 8,
+      "rect": {
+        "x1": 276.234619140625,
+        "y1": 370.1175537109375,
+        "x2": 440.1759033203125,
+        "y2": 379.60400390625
+      },
+      "snippet_for_email": "Mu et al. (2024) introduce 'a high-fidelity simulation method to simulate user responses' enabling large-scale automated evaluation—a methodological innovation with potential for scalable assessment in AI-driven CS education research without requiring constant human participant involvement."
+    },
+    {
+      "page": 3,
+      "text": "In contrast, when human developers encounter ambiguous requirements, they seek additional information by interactively asking clarifying questions to the users. For the above example, a simple clarifying question such as 'Should the sorting be in ascending or descending order?' could help disambiguate the requirement.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames the clarification behavior as mimicking expert developer practice, which aligns with worked examples and metacognitive scaffolding in STEM education—teaching students to model expert elicitation behavior through AI-mediated dialogue.",
+      "importance": 7,
+      "rect": {
+        "x1": 99.4007568359375,
+        "y1": 432.7676696777344,
+        "x2": 440.43096923828125,
+        "y2": 443.30810546875
+      },
+      "snippet_for_email": "Mu et al. (2024) note that their system emulates how 'human developers encounter ambiguous requirements, they seek additional information by interactively asking clarifying questions'—a pedagogically significant insight for designing worked-example-based instruction in requirements elicitation courses."
+    },
+    {
+      "page": 3,
+      "text": "Code generation aims to produce a code snippet that satisfies the user's intent expressed in a natural language requirement. This task, offering potential cost savings, acceleration of programming activities, and facilitation of software development, has consequently garnered attention across various domains, e.g., natural language processing, artificial intelligence, and software engineering.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Frames code generation from natural language as a cross-domain problem relevant to end-user programming and accessibility, where non-expert users express intent in natural language—directly relevant to end-user programming and accessibility research interests.",
+      "importance": 7,
+      "rect": {
+        "x1": 45.82809829711914,
+        "y1": 241.4856719970703,
+        "x2": 209.11044311523438,
+        "y2": 252.02609252929688
+      },
+      "snippet_for_email": "Mu et al. (2024) frame code generation as satisfying 'the user's intent expressed in a natural language requirement,' positioning the work at the intersection of NLP and software engineering in ways directly relevant to end-user programming accessibility research."
+    },
+    {
+      "page": 2,
+      "text": "After receiving question responses, ClarifyGPT refines the ambiguous requirement and inputs it into the same LLM to generate a final code solution.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The iterative refinement loop—clarify, refine, generate—mirrors scaffolded learning cycles in educational technology and could serve as a model for intelligent tutoring systems that guide students through requirements specification progressively.",
+      "importance": 7,
+      "rect": {
+        "x1": 231.72496032714844,
+        "y1": 326.28155517578125,
+        "x2": 362.91064453125,
+        "y2": 335.76800537109375
+      },
+      "snippet_for_email": "Mu et al. (2024) describe how 'ClarifyGPT refines the ambiguous requirement and inputs it into the same LLM to generate a final code solution,' an iterative refinement loop that parallels scaffolded learning cycles and could inform intelligent tutoring system design for programming education."
+    },
+    {
+      "page": 2,
+      "text": "we invite ten participants to use ClarifyGPT for code generation on two benchmarks: MBPP-sanitized and MBPP-ET.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The user study design with human participants evaluating LLM-generated clarifying questions provides a methodological template for educational technology researchers studying human-AI interaction in programming learning environments.",
+      "importance": 6,
+      "rect": {
+        "x1": 113.69143676757812,
+        "y1": 348.1995544433594,
+        "x2": 235.35655212402344,
+        "y2": 357.6860046386719
+      },
+      "snippet_for_email": "Mu et al. (2024) employ a user study design inviting 'ten participants to use ClarifyGPT for code generation,' offering a replicable human-in-the-loop evaluation methodology applicable to educational technology research involving LLM-based programming assistants."
+    },
+    {
+      "page": 3,
+      "text": "We believe that ClarifyGPT can effectively facilitate the practical application of LLMs in real-world development environments.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The authors' stated belief in practical deployment opens research directions around integrating such frameworks into CS education platforms, IDEs used in programming courses, and end-user programming environments for non-expert users.",
+      "importance": 6,
+      "rect": {
+        "x1": 338.2970275878906,
+        "y1": 98.25155639648438,
+        "x2": 392.7857666015625,
+        "y2": 107.73800659179688
+      },
+      "snippet_for_email": "Mu et al. (2024) conclude that 'ClarifyGPT can effectively facilitate the practical application of LLMs in real-world development environments,' pointing toward future integration into educational IDEs and end-user programming tools as a productive research direction."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 2,
+    "METHODOLOGY": 4,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

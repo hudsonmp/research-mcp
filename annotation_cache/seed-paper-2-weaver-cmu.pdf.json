@@ -1,0 +1,194 @@
+{
+  "filename": "seed-paper-2-weaver-cmu.pdf",
+  "title": "arXiv:2310.09668v1  [cs.CL]  14 Oct 2023",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "prior work has focused on how to write test cases, not what tests to write. In software engineering, tests are fundamentally grounded in requirements and design work, as commonly expressed in the V-model (Sommerville, 2015, Figure 1). Ideally, each test can be traced back to a requirement and all requirements are tested.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This directly identifies a critical gap bridging requirements engineering pedagogy and software testing education — the 'what to test' problem is under-studied and connects RE to testing in a novel way. Highly relevant for PhD students interested in both RE pedagogy and testing education.",
+      "importance": 9,
+      "rect": {
+        "x1": 364.15283203125,
+        "y1": 585.8230590820312,
+        "x2": 524.4118041992188,
+        "y2": 597.0330200195312
+      },
+      "snippet_for_email": "Yang et al. (2023) note that 'prior work has focused on how to write test cases, not what tests to write. In software engineering, tests are fundamentally grounded in requirements and design work.' This gap between requirements elicitation and systematic test design is directly relevant to our research agenda."
+    },
+    {
+      "page": 1,
+      "text": "WEAVER, an interactive tool that supports requirements elicitation for guiding model testing. WEAVER uses large language models to generate knowledge bases and recommends concepts from them interactively, allowing testers to elicit requirements for any use cases",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "WEAVER's LLM-driven requirements elicitation approach is directly relevant to both RE pedagogy and AI/LLMs in CS education — it demonstrates how LLMs can scaffold the requirements elicitation process, a key teaching challenge in software engineering courses.",
+      "importance": 9,
+      "rect": {
+        "x1": 172.31700134277344,
+        "y1": 273.8453063964844,
+        "x2": 181.9097900390625,
+        "y2": 283.90704345703125
+      },
+      "snippet_for_email": "In their 2023 paper, Yang et al. describe 'WEAVER, an interactive tool that supports requirements elicitation for guiding model testing,' using LLMs to scaffold the elicitation process — a methodology with direct implications for teaching requirements engineering and model testing in CS curricula."
+    },
+    {
+      "page": 1,
+      "text": "In comparison, little work has explicitly supported identifying what to test in model testing. Researchers and practitioners seem to rely mostly on intuition and generic domain knowledge",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap — the lack of systematic support for test planning and requirements identification — represents a significant PhD research opportunity at the intersection of requirements engineering pedagogy and software testing education.",
+      "importance": 9,
+      "rect": {
+        "x1": 317.0509948730469,
+        "y1": 735.5693969726562,
+        "x2": 497.13494873046875,
+        "y2": 746.5870361328125
+      },
+      "snippet_for_email": "Yang et al. (2023) identify that 'little work has explicitly supported identifying what to test in model testing,' with practitioners relying 'mostly on intuition.' This gap represents a compelling PhD research opportunity connecting requirements elicitation pedagogy to modern ML testing practice."
+    },
+    {
+      "page": 2,
+      "text": "we contribute the concept and method of requirements engineering ('what to test') for improving model testing. We connect testing to requirements with WEAVER, an interactive tool that supports requirements elicitation for guiding model testing.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Explicitly framing model testing as a requirements engineering problem is a conceptual bridge highly relevant to RE pedagogy research — it provides a real-world context for teaching requirements elicitation that is more engaging than traditional specification exercises.",
+      "importance": 9,
+      "rect": {
+        "x1": 145.24501037597656,
+        "y1": 336.6727600097656,
+        "x2": 289.1358947753906,
+        "y2": 347.791015625
+      },
+      "snippet_for_email": "Yang et al. (2023) explicitly 'contribute the concept and method of requirements engineering for improving model testing,' connecting RE to AI testing. This framing offers a compelling, authentic context for teaching requirements elicitation in modern software engineering curricula."
+    },
+    {
+      "page": 1,
+      "text": "WEAVER provides rich external knowledge to testers, and encourages testers to systematically explore diverse concepts beyond their own biases. In a user study, we show that both NLP experts and non-experts identified more, as well as more diverse concepts worth testing when using WEAVER.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The finding that LLM-generated knowledge bases help both experts and non-experts overcome bias in testing is significant for end-user programming and accessibility research, suggesting LLMs can democratize systematic testing practices.",
+      "importance": 8,
+      "rect": {
+        "x1": 164.62899780273438,
+        "y1": 345.5837707519531,
+        "x2": 174.20297241210938,
+        "y2": 355.6356506347656
+      },
+      "snippet_for_email": "Yang et al. (2023) demonstrate that 'both NLP experts and non-experts identified more, as well as more diverse concepts worth testing when using WEAVER,' suggesting LLM-scaffolded tools can make rigorous software testing practices accessible to broader audiences."
+    },
+    {
+      "page": 2,
+      "text": "Such approaches are often shaped heavily by individual knowledge and biases (Rastogi et al., 2023; Lam et al., 2023), driving practitioners to focus on local areas of a few related concepts where they find problems, while neglecting the larger space",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This passage identifies cognitive bias as a core problem in model testing, directly relevant to metacognitive scaffolding research in STEM education — tools that help learners and practitioners recognize and overcome their own blind spots.",
+      "importance": 8,
+      "rect": {
+        "x1": 70.86599731445312,
+        "y1": 127.73628997802734,
+        "x2": 253.86810302734375,
+        "y2": 138.6617431640625
+      },
+      "snippet_for_email": "Yang et al. (2023) identify that testing 'approaches are often shaped heavily by individual knowledge and biases,' causing practitioners to neglect large portions of the testing space. This motivates metacognitive scaffolding interventions, a promising direction for educational technology research."
+    },
+    {
+      "page": 2,
+      "text": "WEAVER systematically generates knowledge bases (KB) by querying large language models (LLMs) with well-defined relations from ConceptNet, allowing testers to elicit requirements for any use cases (as opposed to being limited by pre-built KBs).",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The methodology of combining LLMs with structured ontologies (ConceptNet) to dynamically generate domain knowledge bases is a novel approach applicable to adaptive learning systems and scaffolded CS education tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 103.375,
+        "y1": 485.8153381347656,
+        "x2": 113.879150390625,
+        "y2": 496.8330078125
+      },
+      "snippet_for_email": "Yang et al. (2023) propose a novel methodology where 'WEAVER systematically generates knowledge bases by querying large language models with well-defined relations from ConceptNet,' enabling dynamic, domain-agnostic knowledge scaffolding — a technique transferable to adaptive educational technology."
+    },
+    {
+      "page": 1,
+      "text": "WEAVER has three primary building blocks: (1) An LLM-generated knowledge base for a given testing task, for encouraging more systematic and diverse requirement elicitation beyond individual biases; (2) a graph-inspired recommendation paradigm that prioritizes diverse yet relevant concepts for user inspection; and (3) an intuitive interface",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The three-component architecture (LLM knowledge base, graph-based recommendation, intuitive interface) mirrors best practices in educational scaffolding design — structured support, adaptive recommendations, and low cognitive load interface — offering a transferable framework for CS education tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Yang et al. (2023) describe WEAVER's architecture combining 'an LLM-generated knowledge base, a graph-inspired recommendation paradigm, and an intuitive interface' — a scaffolding design pattern directly applicable to intelligent tutoring systems for requirements engineering and software testing education."
+    },
+    {
+      "page": 2,
+      "text": "Collectively, they found more than 200 failing test cases for stance detection with zero-shot ChatGPT (gpt-turbo-3.5). Our case studies further show that WEAVER can help practitioners test models in real-world settings, from transcript summarization to code understanding.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The application to code understanding as a real-world case study directly connects to AI/LLMs in CS education research, demonstrating that LLM-based testing tools can be applied to code comprehension tasks relevant to programming education.",
+      "importance": 8,
+      "rect": {
+        "x1": 117.60662078857422,
+        "y1": 722.0655517578125,
+        "x2": 289.1331481933594,
+        "y2": 733.0236206054688
+      },
+      "snippet_for_email": "Yang et al. (2023) report that WEAVER facilitated discovery of 'more than 200 failing test cases' and was applied to 'code understanding' scenarios — directly relevant to research on using LLMs for programming education and automated code review."
+    },
+    {
+      "page": 2,
+      "text": "Local exploitation (left) vs. global exploration (right). Most model testing is opportunistic in terms of what to test, often 'hill-climbing' by searching near existing problems, with the risk of getting stuck in local areas. In contrast, WEAVER supports exploring concepts globally across the entire space.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The local exploitation vs. global exploration framing provides a conceptual model directly applicable to scaffolding design in education — learners similarly get stuck in local knowledge areas, and this framework could inform adaptive learning system design.",
+      "importance": 7,
+      "rect": {
+        "x1": 344.1116638183594,
+        "y1": 147.1953887939453,
+        "x2": 524.4113159179688,
+        "y2": 157.057861328125
+      },
+      "snippet_for_email": "Yang et al. (2023) frame the core problem as 'local exploitation vs. global exploration,' noting that testing is often opportunistic and 'hill-climbing.' This conceptual framing has direct implications for designing scaffolded learning environments that prevent similar cognitive tunneling in student programmers."
+    },
+    {
+      "page": 1,
+      "text": "in their CheckList framework, Ribeiro et al. (2020) used templates to form minimal functionality test cases, which was inspired by unit tests. Morris et al. (2020)'s work on editing inputs (e.g., synonym swap) for testing model invariances is akin to metamorphic testing.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This passage explicitly maps NLP model testing frameworks to classical software testing concepts (unit tests, metamorphic testing), which is highly relevant for software testing education — showing students how traditional testing theory applies to modern ML systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 350.17266845703125,
+        "y1": 463.559326171875,
+        "x2": 524.414794921875,
+        "y2": 474.5769958496094
+      },
+      "snippet_for_email": "Yang et al. (2023) draw explicit parallels between NLP model testing and classical software testing approaches, noting that prior frameworks are 'inspired by unit tests' and 'akin to metamorphic testing.' This cross-domain mapping offers rich pedagogical material for software testing education courses."
+    },
+    {
+      "page": 2,
+      "text": "to not overwhelm users and encourage iterative exploration, WEAVER shows only a subset of the concepts from the KBs, balancing relevance and diversity, while allowing users to still explore more concepts on demand.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This design choice — showing a curated subset to prevent cognitive overload while enabling deeper exploration on demand — is a direct implementation of worked examples and scaffolding principles from educational technology, relevant to adaptive learning system design.",
+      "importance": 7,
+      "rect": {
+        "x1": 120.48204803466797,
+        "y1": 594.3404541015625,
+        "x2": 289.1393127441406,
+        "y2": 605.1838989257812
+      },
+      "snippet_for_email": "Yang et al. (2023) design WEAVER to show 'only a subset of concepts, balancing relevance and diversity, while allowing users to explore more on demand' — an instantiation of scaffolding and cognitive load management principles with direct relevance to adaptive educational technology research."
+    }
+  ],
+  "total_annotations": 12,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 3,
+    "FUTURE_WORK": 0
+  }
+}

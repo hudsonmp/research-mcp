@@ -1,0 +1,209 @@
+{
+  "filename": "The_Role_of_the_Testers_Knowledge_in_Exploratory_Software_Testing.pdf",
+  "title": "Exploratory",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "testers applied their knowledge either as a test oracle to determine whether a result was correct or not, or for test design, to guide them in selecting objects for test and designing tests",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The dual role of knowledge (oracle vs. design guidance) maps onto metacognitive scaffolding theory in STEM education, offering a framework for designing educational interventions that teach students when and how to apply different knowledge types.",
+      "importance": 9,
+      "rect": {
+        "x1": 185.94784545898438,
+        "y1": 215.70306396484375,
+        "x2": 457.43017578125,
+        "y2": 223.6732635498047
+      },
+      "snippet_for_email": "Itkonen et al. (2013) demonstrate that testers apply knowledge in two distinct modes: 'as a test oracle to determine whether a result was correct or not, or for test design.' This dual-role framework could inform LLM-based tutoring systems for software testing education."
+    },
+    {
+      "page": 1,
+      "text": "exploratory testing (ET) approach differs significantly from traditional software testing in that it is not based on predesigned test cases. Instead, it is a creative, experience-based approach in which test design, execution, and learning are parallel activities",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This defines exploratory testing's core paradigm, directly relevant to software testing education research. The parallel nature of design, execution, and learning mirrors constructivist pedagogical frameworks applicable to CS education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 59.41423797607422,
+        "y1": 608.1066284179688,
+        "x2": 238.4589080810547,
+        "y2": 617.6469116210938
+      },
+      "snippet_for_email": "Itkonen et al. (2013) find that 'exploratory testing...is a creative, experience-based approach in which test design, execution, and learning are parallel activities.' This has direct implications for how we scaffold software testing education using adaptive learning environments."
+    },
+    {
+      "page": 1,
+      "text": "the way exploratory testers apply their knowledge for test design and failure recognition differs clearly from the test-case-based paradigm and is one of the explanatory factors of the effectiveness of the exploratory testing approach",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This conclusion challenges the dominance of test-case-based instruction in CS education curricula, opening a research gap around how to teach exploratory testing strategies alongside traditional structured approaches.",
+      "importance": 8,
+      "rect": {
+        "x1": 472.46441650390625,
+        "y1": 236.6224365234375,
+        "x2": 500.234130859375,
+        "y2": 244.59263610839844
+      },
+      "snippet_for_email": "Itkonen et al. (2013) conclude that 'exploratory testers apply their knowledge...differently from the test-case-based paradigm,' identifying this as 'one of the explanatory factors of the effectiveness of the exploratory testing approach'—a compelling argument for rethinking testing curricula."
+    },
+    {
+      "page": 1,
+      "text": "The knowledge is classified under the categories of domain knowledge, system knowledge, and general software engineering knowledge.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "This three-part knowledge taxonomy provides a structured framework that could be operationalized in requirements engineering pedagogy and LLM-based tutoring systems to assess and scaffold student knowledge during testing tasks.",
+      "importance": 8,
+      "rect": {
+        "x1": 97.22595977783203,
+        "y1": 205.27166748046875,
+        "x2": 394.2577209472656,
+        "y2": 213.2418670654297
+      },
+      "snippet_for_email": "Itkonen et al. (2013) classify tester knowledge into 'domain knowledge, system knowledge, and general software engineering knowledge'—a taxonomy with direct utility for designing adaptive scaffolding in AI-assisted CS education tools."
+    },
+    {
+      "page": 1,
+      "text": "studies on industrial practice report that real-world testing seldom is based on rigorous, systematic, and thoroughly documented test cases",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This gap between academic testing instruction (which emphasizes formal test case design) and industrial practice creates a direct research opportunity for PhD students studying how to better align software testing education with real-world needs.",
+      "importance": 8,
+      "rect": {
+        "x1": 104.31525421142578,
+        "y1": 456.1136474609375,
+        "x2": 277.24578857421875,
+        "y2": 465.6539611816406
+      },
+      "snippet_for_email": "Itkonen et al. (2013) highlight that 'real-world testing seldom is based on rigorous, systematic, and thoroughly documented test cases,' exposing a persistent gap between how testing is taught and how it is practiced—a productive area for educational research."
+    },
+    {
+      "page": 1,
+      "text": "knowledge can be used to recognize failures, i.e., as an oracle to distinguish between a correct, expected outcome and an incorrect, defective outcome",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The concept of a human knowledge-based oracle is highly relevant to end-user programming and accessibility research, where non-expert users must judge correctness without formal specifications—connecting to both requirements validation and end-user testing.",
+      "importance": 8,
+      "rect": {
+        "x1": 289.2458801269531,
+        "y1": 655.8367309570312,
+        "x2": 540.2698974609375,
+        "y2": 665.3770141601562
+      },
+      "snippet_for_email": "Itkonen et al. (2013) describe testers using personal knowledge 'as an oracle to distinguish between a correct, expected outcome and an incorrect, defective outcome'—a concept directly applicable to end-user programming contexts and AI-assisted validation tools."
+    },
+    {
+      "page": 1,
+      "text": "a large number of failures, windfall failures, were found outside the actual focus areas of testing as a result of exploratory investigation",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The 'windfall failures' phenomenon suggests that unscripted, knowledge-driven exploration is a productive testing strategy, which has implications for teaching end-user testing and for designing open-ended programming assignments that reward curiosity.",
+      "importance": 7,
+      "rect": {
+        "x1": 397.5732421875,
+        "y1": 226.1910400390625,
+        "x2": 516.4095458984375,
+        "y2": 234.16123962402344
+      },
+      "snippet_for_email": "Itkonen et al. (2013) identify 'windfall failures' found 'outside the actual focus areas of testing as a result of exploratory investigation,' suggesting that unstructured, knowledge-driven exploration yields significant quality benefits—a key insight for testing pedagogy."
+    },
+    {
+      "page": 1,
+      "text": "We video recorded 12 testing sessions in four industrial organizations, having our subjects think aloud while performing their usual functional testing work. Using applied grounded theory, we analyzed how the subjects performed tests",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The think-aloud protocol combined with grounded theory is a methodological model transferable to studies of student programmers using LLMs or performing requirements elicitation, offering a rigorous qualitative research design for PhD-level CS education studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 81.91999053955078,
+        "y1": 173.86431884765625,
+        "x2": 359.6822814941406,
+        "y2": 181.8345184326172
+      },
+      "snippet_for_email": "Itkonen et al. (2013) employed think-aloud protocols across 12 industrial testing sessions analyzed via 'applied grounded theory'—a methodology directly adaptable for studying how students interact with LLM-based debugging or requirements tools."
+    },
+    {
+      "page": 1,
+      "text": "manual testing is still widely utilized and appreciated in the software industry, and is unlikely to be replaced by automated testing in the foreseeable future",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This finding justifies continued investment in teaching manual and exploratory testing skills, directly relevant to curriculum design research and to understanding which testing competencies remain important even as AI/LLM code generation tools proliferate.",
+      "importance": 7,
+      "rect": {
+        "x1": 99.1561050415039,
+        "y1": 502.2621154785156,
+        "x2": 277.2439270019531,
+        "y2": 511.80242919921875
+      },
+      "snippet_for_email": "Itkonen et al. (2013) affirm that 'manual testing is still widely utilized and appreciated in the software industry, and is unlikely to be replaced by automated testing'—underscoring the continued educational importance of exploratory and human-centered testing skills."
+    },
+    {
+      "page": 1,
+      "text": "the experience and especially the application domain knowledge of testers have been recognized as important aspects affecting the tester's behavior and results",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Domain knowledge as a critical factor in testing effectiveness connects to requirements engineering pedagogy, where elicitation quality similarly depends on domain understanding—suggesting shared instructional strategies across testing and RE education.",
+      "importance": 7,
+      "rect": {
+        "x1": 329.1600646972656,
+        "y1": 504.63970947265625,
+        "x2": 540.3453979492188,
+        "y2": 514.1800537109375
+      },
+      "snippet_for_email": "Itkonen et al. (2013) note that 'application domain knowledge of testers have been recognized as important aspects affecting the tester's behavior and results,' a finding with direct implications for both testing education and requirements elicitation pedagogy."
+    },
+    {
+      "page": 2,
+      "text": "researchers in the empirical software engineering research community have called for research on 'testing as it is carried out in real-life circumstances' and studies that focus on how testing unfolds in industrial practice",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This explicit call for naturalistic testing research represents a clear PhD research opportunity, particularly for studies combining educational interventions with real-world industrial testing contexts or LLM-assisted testing workflows.",
+      "importance": 7,
+      "rect": {
+        "x1": 79.42668151855469,
+        "y1": 257.2950439453125,
+        "x2": 247.8199005126953,
+        "y2": 266.8353576660156
+      },
+      "snippet_for_email": "Itkonen et al. (2013) cite community calls for research on 'testing as it is carried out in real-life circumstances'—an open invitation for PhD-level studies examining how educational approaches translate to authentic industrial software testing practice."
+    },
+    {
+      "page": 1,
+      "text": "knowledge, together with the observed actual behavior of the tested system, can be used to create new, better tests during exploratory testing",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This adaptive, observation-driven test generation process mirrors adaptive learning system design, where learner responses inform subsequent instructional content—suggesting cross-disciplinary insights between exploratory testing and educational technology research.",
+      "importance": 7,
+      "rect": {
+        "x1": 491.2962646484375,
+        "y1": 679.1934814453125,
+        "x2": 540.2662353515625,
+        "y2": 688.7337646484375
+      },
+      "snippet_for_email": "Itkonen et al. (2013) show that 'knowledge, together with the observed actual behavior of the tested system, can be used to create new, better tests'—an adaptive loop analogous to adaptive learning systems, with implications for AI-driven testing education tools."
+    },
+    {
+      "page": 1,
+      "text": "we include both topic, i.e., meaning of words, and episodic, i.e., experience with knowledge, types of knowledge, and, to some extent, tacit knowledge",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Incorporating tacit and episodic knowledge types into the analytical framework connects directly to metacognitive scaffolding research in STEM, where making implicit expert knowledge explicit is a core instructional design challenge.",
+      "importance": 6,
+      "rect": {
+        "x1": 432.1113586425781,
+        "y1": 574.427001953125,
+        "x2": 540.2689208984375,
+        "y2": 583.96728515625
+      },
+      "snippet_for_email": "Itkonen et al. (2013) analyze tester knowledge including 'episodic...and tacit knowledge types'—a framework that aligns with metacognitive scaffolding research in STEM education and could inform how LLMs are designed to externalize expert reasoning for learners."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 0
+  }
+}

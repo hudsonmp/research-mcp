@@ -1,0 +1,105 @@
+ANALYZING RESEARCH NETWORK WITH CLAUDE
+============================================================
+
+/Users/hudsonmitchell-pullman/research-mcp/citation_miner.py:251: DeprecationWarning: The model 'claude-3-7-sonnet-20250219' is deprecated and will reach end-of-life on February 19th, 2026.
+Please migrate to a newer model. Visit https://docs.anthropic.com/en/docs/resources/model-deprecations for more information.
+  message = self.client.messages.create(
+
+Identified 20 promising researchers:
+
+1. Tongshuang Wu - Score: 10/10
+   Carnegie Mellon University
+   requirement engineering, AI education, HCI, software engineering
+   Citations in corpus: 11
+   Why: Directly works on requirement-driven LLM use and has substantial expertise in AI education and HCI, making her ideal for AI-assisted requirement engineering education research.
+
+2. Paul Denny - Score: 9/10
+   The University of Auckland
+   CS education, AI education, educational technology
+   Citations in corpus: 63
+   Why: Leading researcher on computing education in the era of generative AI with substantial citation count and recent publications on AI's impact on CS education.
+
+3. Brett A. Becker - Score: 9/10
+   University College Dublin
+   CS education, AI education, educational technology
+   Citations in corpus: 33
+   Why: Extensive work on computing education in the AI era and compiler error messages for novices, bridging technical aspects with educational approaches.
+
+4. James Prather - Score: 9/10
+   Abilene Christian University
+   CS education, AI education, automated assessment
+   Citations in corpus: 41
+   Why: Work on automated assessment tools and metacognitive difficulties faced by novice programmers is directly relevant to AI-assisted learning.
+
+5. Andrew Luxton-Reilly - Score: 8/10
+   University of Auckland
+   CS education, programming pedagogy, educational technology
+   Citations in corpus: 34
+   Why: Expertise in introductory programming education and systematic literature reviews provides valuable perspective on current educational practices that could be enhanced by AI.
+
+6. Juho Leinonen - Score: 8/10
+   University of Helsinki (likely)
+   AI education, CS education, educational technology
+   Citations in corpus: 29
+   Why: Recent focus on the generative AI revolution in computing education with multiple publications directly addressing the integration of AI tools.
+
+7. James Finnie-Ansley - Score: 8/10
+   University of Auckland
+   AI education, CS education, AI tools for programming
+   Citations in corpus: 20
+   Why: Pioneering work on OpenAI Codex and GitHub Copilot with novice programmers offers insights into AI tool integration in CS education.
+
+8. Sami Sarsa - Score: 8/10
+   University of Helsinki (likely)
+   AI education, CS education, LLMs for programming
+   Citations in corpus: 19
+   Why: Research on using LLMs to enhance programming error messages and generate programming exercises directly aligns with AI-assisted learning goals.
+
+9. Philip J. Guo - Score: 8/10
+   UC San Diego
+   AI education, CS education, educational technology
+   Citations in corpus: 12
+   Why: Research on how university programming instructors adapt to student use of AI tools provides practical insights for implementation strategies.
+
+10. Dastyni Loksa - Score: 7/10
+   University of Washington
+   CS education, self-regulated learning, problem solving
+   Citations in corpus: 16
+   Why: Work on self-regulation in programming problem solving offers cognitive frameworks that could be enhanced with AI support.
+
+11. Stephen MacNeil - Score: 7/10
+   University of North Carolina Charlotte (likely)
+   AI education, CS education, code explanations
+   Citations in corpus: 11
+   Why: Research on generating diverse code explanations using LLMs directly addresses how AI can enhance programming education.
+
+12. Eddie Antonio Santos - Score: 7/10
+   University College Dublin
+   AI education, CS education, novice programming
+   Citations in corpus: 14
+   Why: Research on how novices interact with AI tools like Copilot provides insights into usability and learning interactions.
+
+13. van Lamsweerde, A. - Score: 7/10
+   Université catholique de Louvain (likely)
+   requirement engineering, goal-directed acquisition
+   Citations in corpus: 14
+   Why: Pioneer in goal-directed requirements acquisition with frameworks that could be adapted to educational contexts with AI assistance.
+
+14. Juha Sorva - Score: 7/10
+   Aalto University
+   CS education, cognitive aspects of programming, educational technology
+   Citations in corpus: 11
+   Why: Work on program complexity from a cognitive perspective offers theoretical foundations for understanding how AI can assist learning.
+
+15. Stephen H. Edwards - Score: 6/10
+   Virginia Tech
+   CS education, software testing, educational technology
+   Citations in corpus: 11
+   Why: Experience with visualizations to help students find bugs could inform AI-assisted debugging tools for educational contexts.
+
+Traceback (most recent call last):
+  File "/Users/hudsonmitchell-pullman/research-mcp/citation_miner.py", line 353, in <module>
+    main()
+  File "/Users/hudsonmitchell-pullman/research-mcp/citation_miner.py", line 340, in main
+    with open(output_dir / 'researcher_analysis.json', 'w') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/hudsonmitchell-pullman/research-mcp/citation_data/researcher_analysis.json'

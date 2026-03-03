@@ -1,0 +1,209 @@
+{
+  "filename": "test-analysis.pdf",
+  "title": "Do Student Programmers All Tend to Write the Same",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "students achieved an average branch coverage of 95.4% on their own solutions, their test suites were only able to detect an average of 13.6% of the faults present in the entire program population.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This striking gap between coverage metrics and actual fault detection is a critical empirical finding for software testing education research, directly challenging how instructors assess student test quality.",
+      "importance": 10,
+      "rect": {
+        "x1": 100.26898193359375,
+        "y1": 373.2270812988281,
+        "x2": 131.99400329589844,
+        "y2": 383.1900939941406
+      },
+      "snippet_for_email": "According to Edwards & Shams (ITiCSE 2014), 'students achieved an average branch coverage of 95.4% on their own solutions, their test suites were only able to detect an average of 13.6% of the faults present in the entire program population.' This suggests that coverage-based grading may be deeply misleading as a proxy for test quality."
+    },
+    {
+      "page": 1,
+      "text": "there was a high degree of similarity among 90% of the student test suites. Analysis of the suites suggest that students were following naïve, \"happy path\" testing, writing basic test cases covering mainstream expected behavior rather than writing tests designed to detect hidden bugs.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The convergence of student test strategies toward 'happy path' testing reveals a metacognitive gap — students lack awareness of adversarial or edge-case thinking, which is directly relevant to metacognitive scaffolding research in STEM education.",
+      "importance": 9,
+      "rect": {
+        "x1": 179.2386016845703,
+        "y1": 404.3041076660156,
+        "x2": 199.4976043701172,
+        "y2": 414.2671203613281
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) found that 'there was a high degree of similarity among 90% of the student test suites,' with students following naïve 'happy path' testing. This opens significant research questions about how scaffolding interventions might shift student mental models toward fault-seeking test design."
+    },
+    {
+      "page": 1,
+      "text": "educators should strive to reinforce test design techniques intended to find bugs, rather than simply confirming that features work as expected.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This pedagogical recommendation directly frames a research opportunity around instructional design for software testing education, including potential LLM-based tools that could scaffold adversarial thinking.",
+      "importance": 9,
+      "rect": {
+        "x1": 150.28468322753906,
+        "y1": 456.0271301269531,
+        "x2": 296.3826599121094,
+        "y2": 465.9901428222656
+      },
+      "snippet_for_email": "The authors conclude that 'educators should strive to reinforce test design techniques intended to find bugs, rather than simply confirming that features work as expected' (Edwards & Shams, ITiCSE 2014). This creates a clear design space for novel educational technology interventions, including AI-assisted scaffolding."
+    },
+    {
+      "page": 2,
+      "text": "coverage metrics can overestimate test quality. Even if all branches in the solution are executed, some bugs may be invisible for the specific data values used in the tests.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This identified limitation of standard coverage-based assessment is a foundational research gap motivating alternative assessment methodologies, including mutation testing and AI-driven test evaluation approaches.",
+      "importance": 8,
+      "rect": {
+        "x1": 111.67560577392578,
+        "y1": 198.1440887451172,
+        "x2": 146.41378784179688,
+        "y2": 208.10708618164062
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) demonstrate that 'coverage metrics can overestimate test quality,' as bugs may remain invisible even at full branch coverage. This gap motivates research into richer automated assessment techniques, potentially augmented by LLMs for test quality feedback."
+    },
+    {
+      "page": 2,
+      "text": "Mutation analysis involves systematically injecting artificial defects into a program, then measuring how many of these changes are detected by a test suite. Mutation analysis was created as an artificial analog of the true task of any test suite: finding real",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The paper's use of mutation analysis as a methodology for assessing student test quality represents a novel and reproducible approach relevant to researchers designing automated assessment tools and software testing education systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 190.5570068359375,
+        "y1": 369.7471618652344,
+        "x2": 225.7974090576172,
+        "y2": 379.7101745605469
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) employ mutation analysis — 'systematically injecting artificial defects into a program, then measuring how many of these changes are detected by a test suite' — as a scalable classroom assessment methodology, offering a template for PhD-level research in automated testing education."
+    },
+    {
+      "page": 1,
+      "text": "By applying the student-written tests to a large collection of naturally occurring (human-written) bugs, it was possible to determine how many of the bugs were detected by each student's tests.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Using authentic human-written bugs rather than synthetic mutations is a methodologically important distinction that increases ecological validity, offering a model for empirical studies in software testing education research.",
+      "importance": 8,
+      "rect": {
+        "x1": 439.9830017089844,
+        "y1": 549.93017578125,
+        "x2": 560.2672119140625,
+        "y2": 559.8931274414062
+      },
+      "snippet_for_email": "A key methodological strength in Edwards & Shams (ITiCSE 2014) is their use of 'naturally occurring (human-written) bugs' to evaluate student tests, grounding the study in realistic fault detection rather than synthetic proxies — a design worth replicating or extending in PhD-level research."
+    },
+    {
+      "page": 1,
+      "text": "this small-scale experiment showed the opposite: there was a surprisingly large degree of similarity between the test suites written by different students, in terms of the bugs detected.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The unexpected uniformity of independently written student test suites challenges assumptions about test diversity and raises important questions about cognitive scaffolding, group dynamics, and curriculum design in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 405.8251647949219,
+        "y1": 601.7071533203125,
+        "x2": 421.0837707519531,
+        "y2": 611.6701049804688
+      },
+      "snippet_for_email": "Contrary to expectations, Edwards & Shams (ITiCSE 2014) found 'a surprisingly large degree of similarity between the test suites written by different students.' This finding raises important research questions about whether adaptive learning systems or worked examples could effectively diversify student testing strategies."
+    },
+    {
+      "page": 1,
+      "text": "An experiment was conducted using 101 programs written for a CS2 data structures assignment where students implemented a queue two ways, using both an array-based and a link-based representation. Students were required to write their own software tests and graded in part on the branch coverage they achieved.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The experimental design provides a replicable classroom research methodology relevant to researchers studying software testing pedagogy, offering a concrete template for empirical CS education studies at the CS2 level.",
+      "importance": 7,
+      "rect": {
+        "x1": 140.06881713867188,
+        "y1": 280.1040344238281,
+        "x2": 296.3429260253906,
+        "y2": 290.0670471191406
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) conducted a controlled experiment using '101 programs written for a CS2 data structures assignment,' graded partly on branch coverage. This methodology is directly replicable for PhD research examining testing pedagogy across different programming contexts or with AI-assisted feedback."
+    },
+    {
+      "page": 1,
+      "text": "students have already had almost two semesters of experience writing unit tests for their own code, and where they have been graded on the quality of their tests as measured by a combination of statement coverage and branch coverage.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The finding that even experienced students default to happy-path testing despite prior training and coverage-based grading highlights a persistent metacognitive gap, directly relevant to scaffolding and adaptive learning research.",
+      "importance": 7,
+      "rect": {
+        "x1": 506.1912536621094,
+        "y1": 508.5301208496094,
+        "x2": 537.9342651367188,
+        "y2": 518.4931030273438
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) studied students with 'almost two semesters of experience writing unit tests,' yet still found critical quality gaps. This persistence of naïve testing strategies despite prior instruction is a compelling motivation for metacognitive scaffolding interventions in STEM computing education."
+    },
+    {
+      "page": 1,
+      "text": "Automated assessment tools have grown to support assessing how well students test their own code. More recently, however, some education researchers have begun investigating the quality of student-written tests, as well as techniques to evaluate this quality.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "This framing identifies a shift from quantity-based (coverage) to quality-based test assessment as an emerging research frontier, directly relevant to researchers designing next-generation automated educational tools including LLM-based feedback systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 361.4137878417969,
+        "y1": 299.9010314941406,
+        "x2": 403.68402099609375,
+        "y2": 309.8640441894531
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) note that while automated tools assess coverage, 'some education researchers have begun investigating the quality of student-written tests' — an emerging research gap well-suited to LLM-enhanced feedback systems that could explain why a test fails to detect specific fault classes."
+    },
+    {
+      "page": 1,
+      "text": "How good are student-written tests at finding real bugs? And, how much variation is there in the software tests written by students? This paper presents a preliminary investigation of these questions in the context of CS2",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "These explicitly posed research questions identify open empirical problems in software testing education, providing clear entry points for PhD research extending this work to other languages, levels, or AI-assisted contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 468.7019958496094,
+        "y1": 467.1300964355469,
+        "x2": 488.4264221191406,
+        "y2": 477.0931091308594
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) pose foundational open questions: 'How good are student-written tests at finding real bugs? And, how much variation is there in the software tests written by students?' — questions that remain underexplored, especially in the context of LLM-assisted programming environments."
+    },
+    {
+      "page": 2,
+      "text": "the programmer may have written too few assertions, or assertions that are weaker than necessary. Finally, coverage metrics only check tests with respect to the code that was written, and do not take into account any code that is missing.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The identification of weak assertions and missing code as blind spots of coverage metrics points to specific deficiencies that LLM-based tools or worked-example scaffolding could potentially address in future educational systems.",
+      "importance": 7,
+      "rect": {
+        "x1": 215.66070556640625,
+        "y1": 270.5671081542969,
+        "x2": 296.3924255371094,
+        "y2": 280.5301208496094
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) identify that students may write 'assertions that are weaker than necessary' and that coverage metrics ignore missing code entirely — two gaps that AI-assisted code review tools could be specifically designed to surface and remediate in programming education."
+    },
+    {
+      "page": 1,
+      "text": "By test quality—for a single test case, or an entire test suite—we mean its ability to detect bugs or faults in the software under construction. While most grading tools use some form of code coverage metric...this metric may overestimate test quality.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This operational definition of test quality grounded in fault detection rather than coverage is foundational for researchers designing assessment rubrics, automated grading systems, or LLM-based test review tools.",
+      "importance": 6,
+      "rect": {
+        "x1": 451.11871337890625,
+        "y1": 347.3040466308594,
+        "x2": 560.2294921875,
+        "y2": 357.2670593261719
+      },
+      "snippet_for_email": "Edwards & Shams (ITiCSE 2014) define test quality as 'its ability to detect bugs or faults in the software under construction,' explicitly rejecting coverage as a sufficient proxy. This definition should ground the design of any AI or LLM-based tool aimed at giving students meaningful feedback on their testing practices."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 0
+  }
+}

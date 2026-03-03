@@ -1,0 +1,59 @@
+{
+  "filename": "Cognitive_Tutors_Lessons_Learned.pdf",
+  "title": "Cognitive Tutors: Lessons Learned",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Cognitive Tutors: Lessons Learned",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This foundational 1995 paper by Koedinger et al. on Cognitive Tutors is a seminal reference for anyone studying adaptive learning systems, intelligent tutoring, and scaffolding in STEM education. It directly informs modern AI/LLM-based tutoring system design.",
+      "importance": 7,
+      "rect": {
+        "x1": 39.86970138549805,
+        "y1": 91.03842163085938,
+        "x2": 266.4981384277344,
+        "y2": 112.45281219482422
+      },
+      "snippet_for_email": "Koedinger et al. (1995) in 'Cognitive Tutors: Lessons Learned' (Journal of the Learning Sciences, DOI: 10.1207/s15327809jls0402_2) established foundational principles for adaptive intelligent tutoring that remain highly relevant to current LLM-based CS education tool design."
+    },
+    {
+      "page": 1,
+      "text": "Journal of the Learning Sciences · April 1995",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Published in the Journal of the Learning Sciences, this paper carries strong academic credibility and is highly cited (1,934 citations), making it an essential reference for PhD students grounding new research in adaptive educational technology and metacognitive scaffolding.",
+      "importance": 6,
+      "rect": {
+        "x1": 68.83753204345703,
+        "y1": 126.57203674316406,
+        "x2": 190.5501708984375,
+        "y2": 135.44927978515625
+      },
+      "snippet_for_email": "With 1,934 citations, Koedinger et al.'s 'Cognitive Tutors: Lessons Learned' (Journal of the Learning Sciences, 1995) represents a cornerstone reference for research into intelligent tutoring systems and scaffolded STEM learning environments."
+    },
+    {
+      "page": 1,
+      "text": "Kenneth R. Koedinger Carnegie Mellon University 555 PUBLICATIONS   30,717 CITATIONS",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Koedinger is one of the most influential researchers in intelligent tutoring systems and educational technology; his work is directly foundational for PhD students studying adaptive learning, scaffolding, and AI in education.",
+      "importance": 5,
+      "rect": {
+        "x1": 66.44950866699219,
+        "y1": 222.92381286621094,
+        "x2": 126.5605697631836,
+        "y2": 231.80105590820312
+      },
+      "snippet_for_email": "The lead author, Kenneth R. Koedinger of Carnegie Mellon University (30,717 citations), is a foundational figure in intelligent tutoring and adaptive learning — directly relevant to ongoing research on AI/LLM scaffolding in CS education."
+    }
+  ],
+  "total_annotations": 3,
+  "categories": {
+    "KEY_FINDING": 0,
+    "METHODOLOGY": 0,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 0,
+    "FUTURE_WORK": 0
+  }
+}

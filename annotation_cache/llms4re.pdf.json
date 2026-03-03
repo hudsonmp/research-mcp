@@ -1,0 +1,209 @@
+{
+  "filename": "llms4re.pdf",
+  "title": "arXiv:2509.11446v1  [cs.SE]  14 Sep 2025",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Most of the studies focus on using LLMs for requirements elicitation and validation, rather than defect detection and classification, which were dominant in the past. Researchers have also broadened their focus and addressed novel tasks, e.g., test generation, exploring the integration of RE with other software engineering (SE) disciplines.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding directly connects RE pedagogy with LLM capabilities and software testing education, showing a shift toward elicitation/validation tasks that mirrors what educators need to teach. The mention of test generation opens interdisciplinary research opportunities for PhD students bridging RE and testing.",
+      "importance": 9,
+      "rect": {
+        "x1": 368.3929138183594,
+        "y1": 522.0191040039062,
+        "x2": 499.4339599609375,
+        "y2": 533.9743041992188
+      },
+      "snippet_for_email": "In their 2025 SLR on LLMs for Requirements Engineering, Zadenoori et al. note that 'Most of the studies focus on using LLMs for requirements elicitation and validation...Researchers have also broadened their focus and addressed novel tasks, e.g., test generation.' This suggests rich opportunities for integrating LLM-assisted RE and testing tasks into CS education curricula."
+    },
+    {
+      "page": 3,
+      "text": "Evaluation still relies heavily on Laboratory Experiments (75%), which highlights the need for real-world validations and field studies. Underexplored areas (e.g., Requirements Retrieval, Terminology Extraction), more diverse models, advanced prompting methods, as well as deeper practitioner collaboration, present key opportunities for further advancing LLM4RE",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "The over-reliance on controlled lab evaluations and lack of real-world validation is a critical gap that mirrors challenges in CS education research. PhD students could design authentic classroom or industry-facing studies to validate LLM tools for RE pedagogy in realistic contexts.",
+      "importance": 9,
+      "rect": {
+        "x1": 348.3918151855469,
+        "y1": 561.7701416015625,
+        "x2": 499.42181396484375,
+        "y2": 573.725341796875
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) identify that 'Evaluation still relies heavily on Laboratory Experiments (75%), which highlights the need for real-world validations and field studies.' This gap is directly actionable for CS education researchers seeking to situate LLM-for-RE tools in authentic learning environments."
+    },
+    {
+      "page": 3,
+      "text": "Prompt engineering strategies—particularly Zero-shot (44%) and Few-shot (29%) prompting—dominate the field, while emerging techniques like RAG (6%) and Interactive prompting (5%) remain under-explored.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Zero-shot and few-shot prompting map directly onto scaffolding and worked-example methodologies in educational technology. The dominance of these strategies in RE research suggests their applicability for designing LLM-based tutoring systems for requirements and programming education.",
+      "importance": 8,
+      "rect": {
+        "x1": 249.22352600097656,
+        "y1": 475.0950622558594,
+        "x2": 461.559814453125,
+        "y2": 487.0502624511719
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) find that 'Prompt engineering strategies—particularly Zero-shot (44%) and Few-shot (29%) prompting—dominate the field, while emerging techniques like RAG (6%) and Interactive prompting (5%) remain under-explored.' This has direct implications for designing scaffolded LLM interactions in educational settings."
+    },
+    {
+      "page": 3,
+      "text": "Underexplored areas (e.g., Requirements Retrieval, Terminology Extraction), more diverse models, advanced prompting methods, as well as deeper practitioner collaboration, present key opportunities for further advancing LLM4RE, and broaden its impact on the Software Engineering (SE) field and beyond.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "These underexplored tasks represent concrete PhD research opportunities, especially for students interested in developing novel educational tools for teaching RE sub-skills like terminology extraction or requirements retrieval using LLMs.",
+      "importance": 8,
+      "rect": {
+        "x1": 267.70623779296875,
+        "y1": 590.662109375,
+        "x2": 481.93145751953125,
+        "y2": 602.646728515625
+      },
+      "snippet_for_email": "According to Zadenoori et al. (2025), 'Underexplored areas (e.g., Requirements Retrieval, Terminology Extraction)...present key opportunities for further advancing LLM4RE.' These gaps are fertile ground for PhD research in both RE pedagogy and applied AI in software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "our study outlines important future directions, such as leveraging the potential to expand the influence of RE in SE, exploring less-studied tasks, improving prompting methods, and testing in real-world environments, considering the usefulness of these tools, besides their performance.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The emphasis on 'usefulness besides performance' directly aligns with educational technology research values, where learning outcomes and usability matter as much as technical accuracy. This framing supports user-centered and pedagogically grounded evaluation methodologies for LLM-RE tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 401.6045227050781,
+        "y1": 200.6249237060547,
+        "x2": 499.4458923339844,
+        "y2": 212.5801239013672
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) call for 'testing in real-world environments, considering the usefulness of these tools, besides their performance.' This future direction aligns well with educational technology research that prioritizes user experience and learning outcomes alongside technical benchmarks."
+    },
+    {
+      "page": 3,
+      "text": "Many studies (61%) share their source code and prompts, indicating a move toward open science, but shared datasets are still scarce.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The scarcity of shared datasets is a significant barrier for educational researchers wanting to build or evaluate LLM-based teaching tools for RE. This gap also presents an opportunity for the CS education community to contribute curated, pedagogically annotated RE datasets.",
+      "importance": 7,
+      "rect": {
+        "x1": 430.2372741699219,
+        "y1": 532.879150390625,
+        "x2": 499.4339904785156,
+        "y2": 544.8343505859375
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) note that while '61% share their source code and prompts, indicating a move toward open science, but shared datasets are still scarce.' Researchers in CS education could contribute reusable, pedagogically framed datasets to advance both the RE and educational technology communities."
+    },
+    {
+      "page": 3,
+      "text": "GPT-based models lead adoption (90%), accompanied by a smaller but growing interest in alternatives such as LLaMA (15%).",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The near-total dominance of GPT models in RE research has direct implications for CS educators choosing LLM platforms for teaching requirements engineering. The growing interest in open-source alternatives like LLaMA is relevant to accessibility and end-user programming contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 162.3570098876953,
+        "y1": 518.4331665039062,
+        "x2": 499.44586181640625,
+        "y2": 530.4177856445312
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) report that 'GPT-based models lead adoption (90%), accompanied by a smaller but growing interest in alternatives such as LLaMA (15%).' For educators designing LLM-assisted RE instruction, this signals both dominant tooling choices and accessible open-source alternatives worth exploring."
+    },
+    {
+      "page": 3,
+      "text": "The analysis focuses on core RE tasks such as Requirements Elicitation and Validation...identified 74 primary studies published mostly in conferences (66%) and workshops (23%), reflecting a collaborative, early-stage research landscape.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The SLR methodology covering 74 studies across elicitation and validation provides a comprehensive evidence base for educators designing curricula around LLM-supported RE tasks. The early-stage characterization signals that pedagogical applications remain wide open for novel research.",
+      "importance": 7,
+      "rect": {
+        "x1": 202.96884155273438,
+        "y1": 460.6490478515625,
+        "x2": 499.41009521484375,
+        "y2": 472.6336669921875
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) conducted a systematic review of 74 primary studies, finding the field is 'an early-stage research landscape' focused on 'Requirements Elicitation and Validation.' This positions CS education researchers as early contributors to a rapidly forming interdisciplinary space."
+    },
+    {
+      "page": 2,
+      "text": "other artifacts are increasingly considered, including issues from issue tracking systems, regulations, and technical manuals.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "The expansion of RE artifact types beyond formal specifications to include issue trackers and technical manuals is highly relevant to software testing education and end-user programming, where requirements are often informal and distributed across multiple document types.",
+      "importance": 7,
+      "rect": {
+        "x1": 110.85399627685547,
+        "y1": 142.8409881591797,
+        "x2": 405.6572265625,
+        "y2": 154.7961883544922
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) note that 'other artifacts are increasingly considered, including issues from issue tracking systems, regulations, and technical manuals.' This expansion of RE scope opens instructional design opportunities for teaching students to elicit and validate requirements from diverse, real-world artifact types."
+    },
+    {
+      "page": 2,
+      "text": "Our contribution also helps researchers and practitioners use LLMs more effectively in RE, by providing a list of identified tools leveraging LLMs for RE, as well as datasets.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The curated list of tools and datasets is a direct resource for CS educators and PhD students wanting to adopt or build on existing LLM-RE infrastructure, reducing the barrier to developing instructional tools or conducting replication studies.",
+      "importance": 7,
+      "rect": {
+        "x1": 336.293212890625,
+        "y1": 258.4078674316406,
+        "x2": 443.3998718261719,
+        "y2": 270.3630676269531
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) note their work 'helps researchers and practitioners use LLMs more effectively in RE, by providing a list of identified tools leveraging LLMs for RE, as well as datasets.' This practical contribution is immediately useful for educators and PhD students designing LLM-based RE learning environments."
+    },
+    {
+      "page": 2,
+      "text": "traditional NLP approaches—those preceding the advent of deep learning, such as rule-based systems and statistical methods—often struggled to handle the nuances, ambiguities, and complexities inherent in real-world requirements documents. These limitations stemmed from their reliance on predefined rules or shallow statistical models, which lacked the ability to deeply contextualize language.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "This historical framing establishes why LLMs represent a pedagogically meaningful advance for teaching RE: the ambiguity and context-dependence of natural language requirements is precisely what students struggle with. LLMs' contextual understanding can scaffold this learning more effectively than prior tools.",
+      "importance": 6,
+      "rect": {
+        "x1": 221.52330017089844,
+        "y1": 442.25604248046875,
+        "x2": 330.18414306640625,
+        "y2": 454.21124267578125
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) note that 'traditional NLP approaches...often struggled to handle the nuances, ambiguities, and complexities inherent in real-world requirements documents.' This motivates LLM-based educational tools that can help students navigate the same ambiguities they will face as practitioners."
+    },
+    {
+      "page": 2,
+      "text": "Generative Large Language Models (LLMs) made another step forward. These models are designed to create new content, such as text, by predicting and generating sequences of words based on vast training data...BERT analyzes and interprets, while generative LLMs synthesize and create, leveraging patterns learned from diverse datasets to mimic human-like text production.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "The distinction between encoder-only models and generative LLMs is foundational for CS educators designing LLM-based tools, clarifying which model classes are appropriate for interactive, generative educational tasks like RE feedback or specification drafting assistance.",
+      "importance": 6,
+      "rect": {
+        "x1": 329.2754211425781,
+        "y1": 615.6061401367188,
+        "x2": 439.6219177246094,
+        "y2": 627.5613403320312
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) distinguish that 'BERT analyzes and interprets, while generative LLMs synthesize and create.' This conceptual distinction is important for CS educators and EdTech developers choosing appropriate LLM architectures for interactive RE learning tools."
+    },
+    {
+      "page": 1,
+      "text": "This paper presents a systematic literature review of 74 primary studies published between 2023 and 2024, examining how LLMs are being applied in RE.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The temporal scope (2023-2024) ensures the review captures the most current LLM capabilities relevant to CS educators, making it a timely reference for designing up-to-date RE pedagogy and identifying active research communities for PhD students to engage with.",
+      "importance": 6,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Zadenoori et al. (2025) present 'a systematic literature review of 74 primary studies published between 2023 and 2024, examining how LLMs are being applied in RE.' This timely synthesis provides CS education researchers with a current map of the LLM-RE landscape to inform curriculum design and research agendas."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 5,
+    "METHODOLOGY": 2,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 1,
+    "FUTURE_WORK": 2
+  }
+}

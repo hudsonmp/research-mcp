@@ -1,0 +1,209 @@
+{
+  "filename": "cs50-ai-harvard.pdf",
+  "title": "Teaching CS50 with AI",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "Our goal was to approximate a 1:1 teacher-to-student ratio through software, thereby equipping students with a pedagogically-minded subject-matter expert by their side at all times, designed to guide students toward solutions rather than offer them outright.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This directly addresses AI/LLM-based pedagogical scaffolding in CS education, mirroring metacognitive scaffolding principles by guiding rather than giving answers—highly relevant to both LLM-in-education and scaffolding methodology research interests.",
+      "importance": 10,
+      "rect": {
+        "x1": 123.92743682861328,
+        "y1": 335.5768737792969,
+        "x2": 278.471923828125,
+        "y2": 344.54327392578125
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) report that their goal was 'to approximate a 1:1 teacher-to-student ratio through software, thereby equipping students with a pedagogically-minded subject-matter expert by their side at all times, designed to guide students toward solutions rather than offer them outright.' This framing has direct implications for scaffolding design in CS education research."
+    },
+    {
+      "page": 1,
+      "text": "integrating AI thoughtfully into educational settings enhances the learning experience by providing continuous, customized support and enabling human educators to address more complex pedagogical issues.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "This finding is directly relevant to AI/LLM integration in CS education and adaptive learning research, suggesting a division of labor between AI and human instructors that could inform novel EdTech methodologies.",
+      "importance": 9,
+      "rect": {
+        "x1": 100.70303344726562,
+        "y1": 401.33087158203125,
+        "x2": 294.0420227050781,
+        "y2": 410.2972717285156
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) find that 'integrating AI thoughtfully into educational settings enhances the learning experience by providing continuous, customized support and enabling human educators to address more complex pedagogical issues,' offering a compelling model for AI-augmented instruction in introductory programming courses."
+    },
+    {
+      "page": 1,
+      "text": "AI tools have augmented teaching and learning in CS50, specifically in explaining code snippets, improving code style, and accurately responding to curricular and administrative queries on the course's discussion forum.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Directly relevant to AI/LLMs in CS education, covering code explanation, style improvement (analogous to code review), and automated Q&A—all core use cases for LLM deployment in programming pedagogy.",
+      "importance": 9,
+      "rect": {
+        "x1": 264.7680969238281,
+        "y1": 434.2068786621094,
+        "x2": 294.0424499511719,
+        "y2": 443.17327880859375
+      },
+      "snippet_for_email": "In their SIGCSE 2024 paper, Liu et al. demonstrate that 'AI tools have augmented teaching and learning in CS50, specifically in explaining code snippets, improving code style, and accurately responding to curricular and administrative queries,' providing an empirical basis for LLM deployment across multiple CS instructional tasks."
+    },
+    {
+      "page": 1,
+      "text": "our goal was to approximate a 1:1 teacher-to-student ratio, providing each student with a personal subject-matter expert by using generative LLMs like OpenAI's GPT-4 to emulate a good teacher: guiding students, not disclosing answers directly, and staying up-to-date with course changes.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Operationalizes Socratic/scaffolding pedagogy via LLM prompt engineering—'guiding not disclosing'—directly relevant to worked examples and metacognitive scaffolding methodologies in STEM education research.",
+      "importance": 9,
+      "rect": {
+        "x1": 123.92743682861328,
+        "y1": 335.5768737792969,
+        "x2": 278.471923828125,
+        "y2": 344.54327392578125
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) operationalize scaffolding theory through LLMs, aiming 'to emulate a good teacher: guiding students, not disclosing answers directly,' providing a concrete, replicable methodology for AI-driven metacognitive scaffolding in introductory CS courses."
+    },
+    {
+      "page": 1,
+      "text": "We actively tested an AI-powered chatbot, implemented as a virtual rubber duck (a la rubber-duck debugging), developed specifically for CS50.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The rubber-duck debugging metaphor as an AI interface is a novel methodological framing that connects to metacognitive scaffolding and debugging pedagogy, offering a creative design pattern for future EdTech tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 438.5824890136719,
+        "y1": 521.1419067382812,
+        "x2": 558.2008666992188,
+        "y2": 530.1082763671875
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) describe 'an AI-powered chatbot, implemented as a virtual rubber duck (a la rubber-duck debugging), developed specifically for CS50,' presenting a novel interface metaphor that bridges metacognitive scaffolding theory with practical LLM deployment in introductory programming education."
+    },
+    {
+      "page": 2,
+      "text": "we felt that it would be a missed opportunity if we did not leverage the newfound power of AI to enhance students' learning... we quickly implemented policies that banned tools such as ChatGPT, GitHub Copilot, and other AI-based software that suggest or complete answers.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "The policy design—banning general AI while deploying course-specific AI with guardrails—is a novel methodological approach to academic integrity in AI-enhanced CS education, relevant to anyone designing LLM-based educational tools.",
+      "importance": 8,
+      "rect": {
+        "x1": 209.8175811767578,
+        "y1": 130.31088256835938,
+        "x2": 294.0436706542969,
+        "y2": 139.27728271484375
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) describe a dual-policy methodology where they 'implemented policies that banned tools such as ChatGPT, GitHub Copilot' while simultaneously deploying course-specific AI, offering a replicable governance framework for LLM integration in formal CS education settings."
+    },
+    {
+      "page": 1,
+      "text": "in CS50's massive open online course (MOOC) – which has more than 5 million registrants as of writing – it is often the case that the only humans a student may turn to for help are other students.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Highlights the scalability gap in CS education support, directly motivating AI/LLM solutions; this gap is equally relevant for end-user programming accessibility and reaching non-traditional learners at scale.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) identify a critical support gap in large-scale CS education, noting that in a MOOC with 'more than 5 million registrants,' students 'may turn to for help are other students,' underscoring the urgent need for scalable AI tutoring solutions in introductory programming contexts."
+    },
+    {
+      "page": 2,
+      "text": "If an AI assistant could respond with more expertise than students and behave like a good tutor might, it would be a breakthrough for students who otherwise might never interact with a course instructor.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Frames AI tutoring as a breakthrough opportunity for underserved learners, connecting to end-user programming accessibility and the democratization of CS education—a strong motivator for PhD-level research proposals.",
+      "importance": 8,
+      "rect": {
+        "x1": 206.8883056640625,
+        "y1": 382.3658752441406,
+        "x2": 294.0470275878906,
+        "y2": 391.332275390625
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) argue that an AI tutor 'would be a breakthrough for students who otherwise might never interact with a course instructor,' framing scalable AI mentorship as a major open research problem with direct relevance to accessibility and equity in CS education."
+    },
+    {
+      "page": 2,
+      "text": "Researchers at Stanford University have demonstrated the use of AI in education through a meta-learning ProtoTransformer, which provided feedback on student code with a precision higher than that of teaching assistants.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Situates the paper within a broader research landscape where AI outperforms human TAs on code feedback tasks, directly relevant to software testing education and automated code review research directions.",
+      "importance": 7,
+      "rect": {
+        "x1": 145.212890625,
+        "y1": 174.14688110351562,
+        "x2": 294.0415954589844,
+        "y2": 183.11328125
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) cite prior work showing that 'a meta-learning ProtoTransformer...provided feedback on student code with a precision higher than that of teaching assistants,' contextualizing CS50's AI tools within a growing body of evidence for LLM superiority in automated code assessment."
+    },
+    {
+      "page": 2,
+      "text": "Reis et al. conducted a study showing that AI-generated personalized hints significantly reduced student effort in deriving correct solutions.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Personalized AI hints relate to adaptive learning and scaffolding methodologies; this reference points to a growing evidence base that PhD researchers could build upon for requirements elicitation or testing education contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 53.79800033569336,
+        "y1": 217.98287963867188,
+        "x2": 276.6453857421875,
+        "y2": 226.94927978515625
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) reference evidence that 'AI-generated personalized hints significantly reduced student effort in deriving correct solutions,' suggesting that adaptive hint systems represent a productive research direction for scaffolding in both programming and software engineering education."
+    },
+    {
+      "page": 2,
+      "text": "Emerging evidence suggests a potential for AI to improve the learning feedback process, promote critical thinking, and bolster problem-solving skills.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Broadly relevant to metacognitive scaffolding in STEM education; the promotion of critical thinking and problem-solving skills aligns with requirements engineering pedagogy goals and end-user programming accessibility research.",
+      "importance": 7,
+      "rect": {
+        "x1": 109.88805389404297,
+        "y1": 239.89987182617188,
+        "x2": 294.0463562011719,
+        "y2": 248.86627197265625
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) summarize that 'emerging evidence suggests a potential for AI to improve the learning feedback process, promote critical thinking, and bolster problem-solving skills,' a finding with clear implications for AI-assisted pedagogy in software engineering and requirements engineering courses."
+    },
+    {
+      "page": 1,
+      "text": "students, who noted that they felt like they had 'a personal tutor.'",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Student perception of AI as a personal tutor validates the 1:1 scaffolding hypothesis and provides qualitative evidence relevant to adaptive learning and educational technology effectiveness research.",
+      "importance": 7,
+      "rect": {
+        "x1": 243.9766387939453,
+        "y1": 379.4128723144531,
+        "x2": 294.04541015625,
+        "y2": 388.3792724609375
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) report that students 'felt like they had a personal tutor' when using the AI tools, providing early qualitative validation for the pedagogical effectiveness of LLM-based adaptive support in CS1 courses."
+    },
+    {
+      "page": 1,
+      "text": "we present our methodological approach, implementation details, and guidance for those considering using these tools or AI generally in education.",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "The explicit offer of replication guidance makes this paper a practical resource for PhD researchers designing their own AI-enhanced CS or software engineering education studies.",
+      "importance": 6,
+      "rect": {
+        "x1": 169.01890563964844,
+        "y1": 478.0428771972656,
+        "x2": 248.72361755371094,
+        "y2": 487.00927734375
+      },
+      "snippet_for_email": "Liu et al. (SIGCSE 2024) explicitly provide 'methodological approach, implementation details, and guidance for those considering using these tools or AI generally in education,' making this paper an actionable blueprint for researchers designing LLM-integrated CS education interventions."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 4,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 3,
+    "RESEARCH_GAP": 2,
+    "FUTURE_WORK": 1
+  }
+}

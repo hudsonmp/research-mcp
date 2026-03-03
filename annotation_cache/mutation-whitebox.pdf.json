@@ -1,0 +1,209 @@
+{
+  "filename": "mutation-whitebox.pdf",
+  "title": "Toward Practical Mutation Analysis for Evaluating the",
+  "annotations": [
+    {
+      "page": 1,
+      "text": "mutation analysis involves creating a collection of 'buggy' versions of a complete solution by injecting errors, and then running software tests against this collection in order to determine how many of the bugs are actually detected by the tests. This produces a measure in terms of 'bugs detected' rather than 'statements executed,' which is arguably more meaningful in evaluating the quality of tests.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Describes the core novel methodology — mutation analysis as a pedagogically richer assessment tool — directly relevant to researchers developing novel educational technology and software testing education approaches.",
+      "importance": 10,
+      "rect": {
+        "x1": 347.513427734375,
+        "y1": 423.19207763671875,
+        "x2": 496.5660705566406,
+        "y2": 433.15509033203125
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) describe their approach: 'mutation analysis involves creating a collection of buggy versions of a complete solution by injecting errors...This produces a measure in terms of bugs detected rather than statements executed, which is arguably more meaningful in evaluating the quality of tests.' This methodology could inform new directions in automated assessment research."
+    },
+    {
+      "page": 1,
+      "text": "Software testing is being added to programming courses at many schools, but current assessment techniques for evaluating student-written tests are imperfect. Code coverage measures are typically used in practice, but they have limitations and sometimes overestimate the true quality of tests.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Directly identifies a gap in software testing education assessment, relevant to researchers studying testing pedagogy and automated grading in CS courses. Establishes the core problem motivating the paper.",
+      "importance": 9,
+      "rect": {
+        "x1": 54.0,
+        "y1": 211.64097595214844,
+        "x2": 290.294921875,
+        "y2": 221.60397338867188
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) note that 'Software testing is being added to programming courses at many schools, but current assessment techniques for evaluating student-written tests are imperfect. Code coverage measures are typically used in practice, but they have limitations and sometimes overestimate the true quality of tests.' This finding challenges common assumptions in CS education assessment design."
+    },
+    {
+      "page": 1,
+      "text": "The student's own solution cannot be used for mutation analysis, since it may be incomplete or buggy. The student's software tests may not compile against an alternative (correct) reference implementation for the problem. When automatically injecting faults in a solution to generate buggy versions, the problem of determining whether an injected fault results in a true bug...is not computable.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Enumerates three unresolved practical obstacles to classroom mutation testing, representing an explicit research gap of high interest to PhD students working on software testing education or automated assessment infrastructure.",
+      "importance": 9,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) enumerate three key obstacles to mutation testing in classrooms: student solutions may be buggy, tests may not compile against reference implementations, and determining true bugs from injected faults 'is not computable.' These represent open engineering and pedagogical challenges for CS education researchers."
+    },
+    {
+      "page": 1,
+      "text": "the evaluation results also raise questions of concern for CS educators regarding the relative value of more comprehensive assessment of test quality, the value of more open-ended assignments that offer significant design freedom for students, the cost of providing higher-quality reference solutions in order to support better quality assessment",
+      "category": "FUTURE_WORK",
+      "color": "#DA70D6",
+      "comment": "Explicitly surfaces open questions for the CS education community regarding tradeoffs in assessment design, assignment openness, and resource investment — rich territory for PhD research in software engineering education and educational technology.",
+      "importance": 9,
+      "rect": {
+        "x1": 166.64764404296875,
+        "y1": 356.5410461425781,
+        "x2": 179.8695526123047,
+        "y2": 366.5040588378906
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) highlight that their evaluation 'raise[s] questions of concern for CS educators regarding the relative value of more comprehensive assessment of test quality, the value of more open-ended assignments...and the cost of providing higher-quality reference solutions.' These open questions present clear opportunities for follow-on dissertation research."
+    },
+    {
+      "page": 1,
+      "text": "Code coverage measurements sometimes overestimate test quality for three reasons. First, a software test may cause a bug to be executed, but contain insufficient confirmation of expected behavior (e.g., assertion statements about resulting changes in program state) to detect that the code did not behave as intended.",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Pinpoints specific, concrete limitations of current assessment methods in software testing education, providing clear research gaps for PhD students studying testing pedagogy or automated grading systems.",
+      "importance": 8,
+      "rect": {
+        "x1": 324.0,
+        "y1": 253.57798767089844,
+        "x2": 345.3138122558594,
+        "y2": 263.5409851074219
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) identify that 'Code coverage measurements sometimes overestimate test quality for three reasons. First, a software test may cause a bug to be executed, but contain insufficient confirmation of expected behavior...to detect that the code did not behave as intended.' This gap points to fertile ground for improved assessment methodology research."
+    },
+    {
+      "page": 1,
+      "text": "The new mutation approach presented here cleanly solves all three of these problems, allowing mutation analysis to be applied to student programs. An evaluation in the context of CS1 and CS2 assignments is presented, comparing the results of mutation analysis to code coverage analysis.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Claims a novel, practical solution to longstanding barriers in mutation-based testing assessment, directly relevant to researchers designing scalable educational technology for introductory programming courses.",
+      "importance": 8,
+      "rect": {
+        "x1": 323.99102783203125,
+        "y1": 625.440185546875,
+        "x2": 340.24951171875,
+        "y2": 635.4031372070312
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) report that their 'new mutation approach...cleanly solves all three of these problems, allowing mutation analysis to be applied to student programs,' with an evaluation spanning CS1 and CS2 courses. This practical solution could be adapted or extended in new research on automated assessment platforms."
+    },
+    {
+      "page": 1,
+      "text": "These questions merit a broader discussion among CS educators regarding the community view on the benefits and costs: the relative benefit of more comprehensive assessment of test quality, in contrast to the benefit of more open-ended assignments that offer significant design freedom for students",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Calls for community-level discourse on assessment vs. design freedom tradeoffs, a pedagogically nuanced gap relevant to researchers studying scaffolding, adaptive learning, and instructional design in CS education.",
+      "importance": 8,
+      "rect": {
+        "x1": 72,
+        "y1": 72,
+        "x2": 400,
+        "y2": 90
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) argue these questions 'merit a broader discussion among CS educators regarding the community view on the benefits and costs: the relative benefit of more comprehensive assessment of test quality, in contrast to the benefit of more open-ended assignments that offer significant design freedom for students.' This framing invites empirical and theoretical research contributions."
+    },
+    {
+      "page": 1,
+      "text": "This approach combines several techniques to produce a novel solution that addresses the shortcomings raised by more traditional mutation analysis.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Signals a combined-technique methodological contribution, relevant to researchers interested in novel educational technology methodologies and how multiple approaches can be integrated to address complex assessment challenges.",
+      "importance": 7,
+      "rect": {
+        "x1": 180.824462890625,
+        "y1": 304.8180236816406,
+        "x2": 262.57598876953125,
+        "y2": 314.7810363769531
+      },
+      "snippet_for_email": "According to Shams & Edwards (ICER 2013), their approach 'combines several techniques to produce a novel solution that addresses the shortcomings raised by more traditional mutation analysis.' This integration strategy may inspire similar hybrid approaches in educational technology design."
+    },
+    {
+      "page": 2,
+      "text": "Students often consider software testing to be boring. They may instead focus on output correctness on provided sample data and do less testing on their own.",
+      "category": "KEY_FINDING",
+      "color": "#FFD700",
+      "comment": "Identifies a motivational and metacognitive challenge in software testing education, relevant to researchers studying metacognitive scaffolding and student engagement strategies in STEM computing contexts.",
+      "importance": 7,
+      "rect": {
+        "x1": 54.0,
+        "y1": 136.04087829589844,
+        "x2": 290.2454833984375,
+        "y2": 146.00387573242188
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) note that 'Students often consider software testing to be boring. They may instead focus on output correctness on provided sample data and do less testing on their own.' This motivational finding motivates research into scaffolded and engaging assessment designs."
+    },
+    {
+      "page": 2,
+      "text": "Web-CAT executes instructor-provided reference tests, and for some programming languages, such as Java, provides static analysis tools that can assess code style, adherence to coding standards, and some structural aspects of commenting conventions. It calculates a student's score based on three factors: percentage of instructor's reference tests passed, percentage of the student's own tests passed, and code coverage achieved.",
+      "category": "METHODOLOGY",
+      "color": "#4A90D9",
+      "comment": "Details the multi-factor scoring methodology of Web-CAT, offering a concrete benchmark for researchers designing richer or AI-augmented automated assessment systems in programming education.",
+      "importance": 7,
+      "rect": {
+        "x1": 54.0,
+        "y1": 256.7610168457031,
+        "x2": 290.2482604980469,
+        "y2": 266.7240295410156
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) describe Web-CAT's scoring: 'It calculates a student's score based on three factors: percentage of instructor's reference tests passed, percentage of the student's own tests passed, and code coverage achieved by the student's tests.' This established baseline is useful for benchmarking novel assessment methodologies including LLM-based code review."
+    },
+    {
+      "page": 1,
+      "text": "the cost of supporting assignments that require more intensive testing, such as GUI assignments",
+      "category": "RESEARCH_GAP",
+      "color": "#FF8C69",
+      "comment": "Highlights GUI and end-user programming contexts as particularly costly and challenging for mutation-based assessment, pointing toward a gap relevant to researchers in end-user programming and accessibility-focused CS education.",
+      "importance": 7,
+      "rect": {
+        "x1": 70.01190948486328,
+        "y1": 418.6410827636719,
+        "x2": 216.37802124023438,
+        "y2": 428.6040954589844
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) flag 'the cost of supporting assignments that require more intensive testing, such as GUI assignments' as an open concern. This gap is particularly relevant for researchers working on end-user programming environments and accessible CS education tools."
+    },
+    {
+      "page": 2,
+      "text": "Widely used automated assessment tools (e.g., Web-CAT, ASSYST and Marmoset) evaluate students' code along with their software tests.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Situates the work within the landscape of automated grading platforms, providing essential context for researchers building on or comparing against existing CS education infrastructure — relevant to LLM-augmented or adaptive assessment research.",
+      "importance": 6,
+      "rect": {
+        "x1": 261.4176330566406,
+        "y1": 187.76390075683594,
+        "x2": 290.22845458984375,
+        "y2": 197.72689819335938
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) survey the state of practice: 'Widely used automated assessment tools (e.g., Web-CAT, ASSYST and Marmoset) evaluate students' code along with their software tests.' Understanding these baselines is essential for researchers designing next-generation LLM-assisted or adaptive grading systems."
+    },
+    {
+      "page": 1,
+      "text": "Testing accounts for 50% cost of software development. Because of the necessity of testing, more educators are including software testing in programming and software engineering courses.",
+      "category": "RELEVANCE",
+      "color": "#50C878",
+      "comment": "Provides industry-grounded justification for software testing education as a core curriculum priority, useful for researchers making the case for new testing pedagogy research or requirement engineering courses that include verification.",
+      "importance": 6,
+      "rect": {
+        "x1": 54.0,
+        "y1": 602.1210327148438,
+        "x2": 83.25630187988281,
+        "y2": 612.083984375
+      },
+      "snippet_for_email": "Shams & Edwards (ICER 2013) motivate their work by noting that 'Testing accounts for 50% cost of software development...more educators are including software testing in programming and software engineering courses.' This economic grounding strengthens the case for continued investment in testing pedagogy research."
+    }
+  ],
+  "total_annotations": 13,
+  "categories": {
+    "KEY_FINDING": 3,
+    "METHODOLOGY": 3,
+    "RELEVANCE": 2,
+    "RESEARCH_GAP": 4,
+    "FUTURE_WORK": 1
+  }
+}
